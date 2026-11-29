@@ -224,6 +224,14 @@
   examples: [Guiyu, early bony fish]
   source: Zhu et al., Nature 458, 2009
 
+- id: lobe-finned-fish
+  title: Lobe-finned fishes appear
+  summary: Lobe-finned fishes (sarcopterygians) appear, a lineage whose later members develop robust paired fins supported by internal bones and muscles. Some lineages eventually give rise to tetrapods.
+  start: ~-419000000
+  note: Guiyu is the oldest articulated lobe-finned fish, at least about 419 million years old in the original description and about 425 million in later estimates; well-known robust-finned forms such as Eusthenopteron are Late Devonian
+  examples: [Guiyu, Eusthenopteron, other sarcopterygians]
+  source: Zhu et al., Nature 458, 2009  # VERIFY the age comes from a search summary, not the paper
+
 - id: first-tetrapods
   title: The first tetrapods emerge
   summary: Vertebrates with limbs and digits evolve from aquatic ancestors. Early forms remain strongly associated with water, and tetrapods then diversify on land.
@@ -231,14 +239,6 @@
   note: trackways from Poland date to about 395 million years ago (Niedzwiedzki et al. 2010), though their identification is contested; the oldest tetrapod body fossils are about 375 to 360 million years old
   examples: [Acanthostega, Ichthyostega]
   source: Niedzwiedzki et al., Nature 463, 2010
-
-- id: lobe-finned-fish
-  title: Lobe-finned fish diversify
-  summary: Lobe-finned fishes develop robust paired fins supported by internal bones and muscles. Some lineages eventually give rise to tetrapods.
-  start: ~-390000000
-  note: fossils date to about 390 to 380 million years ago
-  examples: [Eusthenopteron, other sarcopterygians]
-  source: Jarvik, Basic Structure and Evolution of Vertebrates, 1980  # VERIFY a morphology monograph that does not support the date; sarcopterygians are older
 
 - id: early-forests
   title: Early forests develop on land
