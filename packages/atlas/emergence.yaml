@@ -182,8 +182,8 @@
   capability: body
   role: precondition
   basis: debated
-  contribution: "Start of the genus, defined by a package of body, diet and locomotor adaptations; which early species belong in it is debated"
-  source: Wood & Collard, Science 284, 1999  # VERIFY
+  contribution: "Start of the genus, defined by a package of adaptations; which early species belong in it is debated (Wood & Collard put the earliest true Homo near 1.9 million years ago)"
+  source: Wood & Collard, Science 284, 1999
 
 - event: oldowan-tools-gona
   track: human
@@ -220,8 +220,8 @@
   capability: energy
   role: amplifier
   basis: debated
-  contribution: "Burned flint across several occupation layers suggests repeated fire use about 790,000 years ago; whether fire was made or only kept, and whether it was used for cooking, is debated"
-  source: Alperson-Afil, Quaternary Science Reviews 27, 2008  # VERIFY
+  contribution: "Burned flint across several occupation layers is argued to show repeated fire-making about 790,000 years ago; whether fire was made or only kept is debated"
+  source: Alperson-Afil, Quaternary Science Reviews 27, 2008  # VERIFY abstract not read
 
 - event: early-symbolic-behavior
   track: human
@@ -316,7 +316,7 @@
   role: amplifier
   basis: debated
   contribution: "New practices of observation, experiment and mathematical modeling; whether it was one coherent event is disputed"
-  source: Cohen, The Scientific Revolution, University of Chicago Press, 1994  # VERIFY
+  source: "Cohen, The Scientific Revolution: A Historiographical Inquiry, University of Chicago Press, 1994"
 
 - event: mechanical-computation
   track: science
@@ -330,8 +330,8 @@
   capability: learning
   role: step
   basis: hypothesis
-  contribution: "Mechanistic account of the body and animal behavior; separates thought from body"
-  source: Hatfield, in The Cambridge Companion to Descartes, 1992  # VERIFY
+  contribution: "Mechanistic account of the body and of animal behavior; distinguishes bodily mechanism from the rational mind"
+  source: Hatfield, in The Cambridge Companion to Descartes, 1992
 
 - event: boole-laws-of-thought
   track: science
@@ -472,7 +472,7 @@
   role: amplifier
   basis: debated
   contribution: "Reframes mind as information processing, though whether it was a true revolution is debated"
-  source: Leahey, American Psychologist 47, 1992  # VERIFY
+  source: Leahey, The Mythical Revolutions of American Psychology, American Psychologist 47, 1992
 
 - event: symbolic-ai
   track: machine

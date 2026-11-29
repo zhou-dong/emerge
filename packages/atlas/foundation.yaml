@@ -134,9 +134,9 @@
   title: Sexual reproduction becomes established in eukaryotes
   summary: Sexual reproduction and genetic recombination contribute to genetic variation and evolutionary diversification.
   start: ?~-1050000000
-  note: Bangiomorpha was first dated to about 1.2 billion years ago (Butterfield 2000) and later re-dated to about 1.05 billion; the origin of sex is probably older
+  note: Bangiomorpha was first dated to about 1.2 billion years ago (Butterfield 2000) and re-dated to about 1.05 billion (Gibson et al. 2018, which supports the date only); the origin of sex is probably older
   examples: [Bangiomorpha, early eukaryotes]
-  source: Gibson et al., Geology 46, 2018  # VERIFY
+  source: Gibson et al., Geology 46, 2018
 
 - id: cryogenian-glaciations
   title: Cryogenian global glaciations occur
@@ -238,7 +238,7 @@
   start: ~-390000000
   note: fossils date to about 390 to 380 million years ago
   examples: [Eusthenopteron, other sarcopterygians]
-  source: Jarvik, Basic Structure and Evolution of Vertebrates, 1980  # VERIFY
+  source: Jarvik, Basic Structure and Evolution of Vertebrates, 1980  # VERIFY a morphology monograph that does not support the date; sarcopterygians are older
 
 - id: early-forests
   title: Early forests develop on land
@@ -260,17 +260,17 @@
   title: The first amniotes emerge
   summary: Vertebrates evolve the amniotic egg and other reproductive adaptations that reduce dependence on water. This lineage gives rise to reptiles, birds and mammals.
   start: ?~-320000000
-  note: Hylonomus sets a minimum age of about 312 million years (Benton & Donoghue 2007); Long et al. 2025 interpret Australian trackways as a crown amniote 35 to 40 million years older, though the trackmaker is contested
+  note: Hylonomus is the calibration fossil for this node, with a minimum age of about 312 million years and a soft maximum of about 330 million (Benton & Donoghue 2007); Long et al. 2025 interpret Australian trackways as a crown amniote 35 to 40 million years older, though the trackmaker is contested
   examples: [Hylonomus]
-  source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007  # VERIFY
+  source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007
 
 - id: synapsid-sauropsid-split
   title: Amniotes split into synapsid and sauropsid lineages
   summary: Amniotes divide into synapsids, which later give rise to mammals, and sauropsids, which give rise to reptiles and birds. Early synapsids diversify.
   start: ?~-320000000
-  note: minimum age about 312 million years (Benton & Donoghue 2007), the same node as the origin of amniotes; Long et al. 2025 suggest a much older origin, though their trackmaker is contested
+  note: minimum age about 312 million years and soft maximum about 330 million (Benton & Donoghue 2007), the same node as the origin of amniotes; Long et al. 2025 suggest a much older origin, though their trackmaker is contested
   examples: [Early synapsids, Dimetrodon, early sauropsids]
-  source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007  # VERIFY
+  source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007
 
 - id: cephalopod-intelligence
   title: Cephalopods evolve complex brains
@@ -278,7 +278,7 @@
   start: ?~-300000000
   note: the coleoid lineage is established by roughly this time; when complex brains evolved is uncertain
   examples: [Octopuses, cuttlefish, squid]
-  source: Godfrey-Smith, Other Minds, 2016  # VERIFY
+  source: Godfrey-Smith, Other Minds, Farrar, Straus and Giroux, 2016  # VERIFY the coleoid date is not confirmed in the book
 
 - id: permian-triassic-extinction
   title: The Permian-Triassic mass extinction
@@ -291,9 +291,9 @@
   title: Early dinosaurs emerge
   summary: Dinosaurs evolve within the archosaur lineage and begin diversifying in terrestrial ecosystems.
   start: ~-231000000
-  note: the Ischigualasto beds that yield Eoraptor (Sereno et al. 1993) are about 231 to 229 million years old; older dinosauromorphs are debated
+  note: Martinez et al. place the earliest dinosaurs in the mid-Carnian of the Late Triassic, about 230 million years ago, in the Ischigualasto beds that also yield Eoraptor (Sereno et al. 1993); older dinosauromorphs are debated
   examples: [Eoraptor, Herrerasaurus]
-  source: Martinez et al., Science 331, 2011  # VERIFY
+  source: Martinez et al., Science 331, 2011
 
 - id: early-mammaliaforms
   title: Early mammaliaforms emerge
@@ -491,7 +491,7 @@
   start: ?~-100000
   note: highly uncertain; Berwick et al. argue for roughly 100,000 years ago, while other proposals are much older or younger
   examples: [Homo sapiens]
-  source: Berwick et al., Trends in Cognitive Sciences 17, 2013  # VERIFY
+  source: Berwick et al., Trends in Cognitive Sciences 17, 2013
 
 - id: blombos-engraved-ochre
   title: Engraved ochre at Blombos Cave
@@ -506,7 +506,7 @@
   end: ~-48000
   note: major expansions; earlier dispersals also occurred
   examples: [Homo sapiens, Neanderthals, Denisovans]
-  source: Nielsen et al., Nature 541, 2017  # VERIFY
+  source: Nielsen et al., Nature 541, 2017  # VERIFY the 68,000 to 48,000 year range is not in the abstract
 
 - id: neanderthal-cave-art
   title: Possible Neanderthal cave art in Iberia
@@ -529,15 +529,15 @@
   start: ~-48000
   note: regional variation; Klein argues for an abrupt change around this time, but others contest it because modern behaviors appear earlier in Africa
   examples: [Homo sapiens]
-  source: Klein, The Human Career, 2009  # VERIFY
+  source: Klein, The Human Career, University of Chicago Press, 2009  # VERIFY the start year is not confirmed in the book
 
 - id: animal-domestication
   title: Animal domestication expands
   summary: Humans selectively breed animals for food, labor, transport and companionship, creating long-term relationships between human societies and other species.
   start: ?~-13000
-  note: dogs are at least about 15,000 years old and possibly much older; several livestock species were domesticated about 11,000 years ago; Frantz et al. date the split between East and West Eurasian dog lineages to about 14,000 to 6,400 years ago
+  note: dogs are at least about 15,000 years old and possibly much older; several livestock species were domesticated about 11,000 years ago; Frantz et al. find that dogs derive from at least two separate wolf populations
   examples: [Dogs, sheep, goats, cattle, pigs]
-  source: Frantz et al., Science 352, 2016  # VERIFY
+  source: Frantz et al., Science 352, 2016  # VERIFY it covers dog origins only, not the dog and livestock ages in the note
 
 - id: agriculture-emerges
   title: Agriculture emerges independently in different regions
@@ -568,7 +568,7 @@
   end: ~-1050
   note: Darnell et al. date the Wadi el-Hol inscriptions to the late Middle Kingdom, about 1850 to 1700 BCE, with an invention around 1900 BCE proposed; the Phoenician alphabet is from about 1050 BCE
   examples: [Early Semitic-speaking communities, Phoenicians, Greeks]
-  source: Darnell et al., Annual of the American Schools of Oriental Research 59, 2005  # VERIFY
+  source: Darnell et al., Annual of the American Schools of Oriental Research 59, 2005, pp. 63-124  # VERIFY the dates in the note are not confirmed against the paper
 
 - id: plimpton-322
   title: Plimpton 322 tablet
@@ -618,7 +618,7 @@
   end: ~1843
   note: Schickard built a calculating clock in 1623, earlier than Pascal's machine of 1642
   examples: [Wilhelm Schickard, Pascal, Leibniz, Charles Babbage, Ada Lovelace]
-  source: Swade, The Cogwheel Brain, 2000  # VERIFY
+  source: Swade, The Cogwheel Brain, Little, Brown, 2000  # VERIFY the book covers Babbage; the Schickard date needs another source
 
 - id: descartes-discourse-on-method
   title: Descartes publishes Discourse on Method
@@ -679,7 +679,7 @@
   start: 1888
   note: Cajal's 1888 article on bird cerebellum is an early statement; Waldeyer coined the term neuron in 1891; Golgi and Cajal share the 1906 Nobel Prize while disagreeing about this view
   examples: [Santiago Ramón y Cajal, Camillo Golgi, Wilhelm von Waldeyer-Hartz]
-  source: Ramon y Cajal, Revista Trimestral de Histologia Normal y Patologica 1, 1888  # VERIFY
+  source: Ramon y Cajal, Revista Trimestral de Histologia Normal y Patologica 1, 1888, pp. 1-10
 
 - id: spearman-general-intelligence
   title: Spearman proposes general intelligence (g)
@@ -746,7 +746,7 @@
   title: Wiener publishes Cybernetics
   summary: Wiener presents feedback and control as a common framework for communication in animals and machines.
   start: 1948
-  source: Wiener, Cybernetics, 1948  # VERIFY
+  source: Wiener, Cybernetics, Hermann and Technology Press, 1948
 
 - id: hebb-organization-of-behavior
   title: Hebb publishes The Organization of Behavior
@@ -765,7 +765,7 @@
   title: Hodgkin and Huxley model the action potential
   summary: A quantitative model of ion currents explains how nerve fibers conduct electrical impulses.
   start: 1952
-  source: Hodgkin & Huxley, Journal of Physiology 117, 1952  # VERIFY
+  source: Hodgkin & Huxley, Journal of Physiology 117, 1952
 
 - id: dartmouth-workshop
   title: Dartmouth summer workshop on artificial intelligence
@@ -805,7 +805,7 @@
   title: Scoville and Milner report memory loss after hippocampal removal
   summary: Patient H.M. loses the ability to form new long-term memories after bilateral removal of the medial temporal lobes, linking the hippocampus to memory.
   start: 1957
-  source: Scoville & Milner, Journal of Neurology, Neurosurgery and Psychiatry 20, 1957  # VERIFY
+  source: Scoville & Milner, Journal of Neurology, Neurosurgery and Psychiatry 20, 1957
 
 - id: rosenblatt-perceptron
   title: Rosenblatt introduces the perceptron
