@@ -12,7 +12,8 @@
     }
   },
   "scripts": {
-    "validate": "tsc -b && node dist/validate.js"
+    "validate": "tsc -b && node dist/validate.js",
+    "print": "tsc -b && node dist/print.js"
   },
   "dependencies": {
     "yaml": "^2.8.0"

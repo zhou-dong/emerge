@@ -1,0 +1,36 @@
+# @emerge/atlas
+
+A foundation layer of dated, sourced facts: Earth's history, the evolution of life, the emergence of intelligence, human civilization, and artificial intelligence. Curated timelines pick events out of it by `id`.
+
+First understand what happened in the natural world. Then see how intelligence emerged from it. Finally, see how humans recreate intelligence artificially.
+
+All events live in [`events.yaml`](events.yaml). The field reference is at the top of that file.
+
+```bash
+pnpm --filter @emerge/atlas validate   # check ids, fields, dates and ordering
+pnpm --filter @emerge/atlas print      # human-readable list
+```
+
+## Principles
+
+- Events are the primary records. Organisms, people and systems appear as `examples`.
+- Include important environmental and geological changes, even when they are not directly about intelligence.
+- Don't force every biological event to correspond to an AI algorithm.
+- Dates are approximate and follow current scientific evidence. Use `~` for approximate dates and `note` for uncertainty.
+- Evolution is a branching process, not a linear progression toward humans.
+- Every event needs a datable `start` and a `source`. Themes and slow processes without a datable first appearance don't belong here.
+
+## Notes on interpretation
+
+- Dates are not equally certain. Geological dates may be well established, while the origins of life, nervous systems, language and some behavioral capabilities remain uncertain.
+- An event is not necessarily a single moment. Many evolutionary transitions occurred gradually across populations and millions of years. Use `end` for spans.
+- `examples` are illustrations, not necessarily direct ancestors.
+- Intelligence is not a single trait. Sensing, movement, learning, memory, planning, social behavior and language evolved in different forms and at different times.
+- The AI section records humanity's attempts to understand and recreate aspects of intelligence. It is not the final stage of biological evolution.
+
+## Conventions
+
+- Position in the list is the index. No index number is stored, so events can be inserted or removed freely.
+- `id` is a stable slug. Curated timelines reference events by `id`, never by position.
+- The list is ordered by `start`. The validator enforces this.
+- A trailing `# VERIFY` on a source means it was written from memory and needs checking.
