@@ -72,8 +72,8 @@ export const CAPABILITIES = [
 export const ROLES = ["precondition", "step", "amplifier"] as const;
 export const BASES = ["consensus", "hypothesis", "debated"] as const;
 
-/** An interpretation of one Layer 1 event; see emergence.yaml for the field reference. */
-export interface EmergenceEntry {
+/** An interpretation of one Layer 1 event; see pathways.yaml for the field reference. */
+export interface PathwayEntry {
   /** id of an event in foundation.yaml. */
   event: string;
   track: (typeof TRACKS)[number];
@@ -85,9 +85,9 @@ export interface EmergenceEntry {
   source?: string;
 }
 
-export const emergencePath = new URL("../emergence.yaml", import.meta.url);
+export const pathwaysPath = new URL("../pathways.yaml", import.meta.url);
 
-/** Loads emergence entries in file order, which follows the order of foundation.yaml. */
-export function loadEmergence(): EmergenceEntry[] {
-  return parse(readFileSync(emergencePath, "utf8")) as EmergenceEntry[];
+/** Loads pathway entries in file order, which follows the order of foundation.yaml. */
+export function loadPathways(): PathwayEntry[] {
+  return parse(readFileSync(pathwaysPath, "utf8")) as PathwayEntry[];
 }

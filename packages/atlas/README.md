@@ -11,9 +11,9 @@ pnpm --filter @emerge/atlas validate   # check ids, fields, dates and ordering
 pnpm --filter @emerge/atlas print      # human-readable list
 ```
 
-## Emergence layer
+## Pathways layer
 
-[`emergence.yaml`](emergence.yaml) picks events from `foundation.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `foundation.yaml`. The field reference is at the top of that file.
+[`pathways.yaml`](pathways.yaml) picks events from `foundation.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `foundation.yaml`. The field reference is at the top of that file.
 
 An event is included when at least one of these holds, and the reason fits in one line:
 

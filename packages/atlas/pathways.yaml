@@ -1,4 +1,4 @@
-# Emergence layer: which Layer 1 events mattered for the emergence of intelligence.
+# Pathways layer: which Layer 1 events mattered for the emergence of intelligence.
 #
 # This file only interprets. It never repeats or changes facts; those live in foundation.yaml.
 # Entries are in the same order as foundation.yaml. Run `pnpm --filter @emerge/atlas validate`

@@ -1,4 +1,4 @@
-import { BASES, CAPABILITIES, loadEmergence, loadEvents, parseYear, ROLES, TRACKS } from "./index.js";
+import { BASES, CAPABILITIES, loadPathways, loadEvents, parseYear, ROLES, TRACKS } from "./index.js";
 
 const REQUIRED = ["id", "title", "summary", "source"] as const;
 const OPTIONAL_STRING = ["note"] as const;
@@ -56,17 +56,17 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-// ---- emergence.yaml (interpretation layer)
+// ---- pathways.yaml (interpretation layer)
 const position = new Map(events.map((e, i) => [e.id, i]));
-const emergence = loadEmergence();
+const pathways = loadPathways();
 const E_KNOWN = new Set(["event", "track", "capability", "role", "basis", "contribution", "source"]);
 const E_ENUMS = { track: TRACKS, capability: CAPABILITIES, role: ROLES, basis: BASES } as const;
 const eErrors: string[] = [];
 const eSeen = new Set<string>();
 let ePrev = -1;
 
-emergence.forEach((x, i) => {
-  const where = `emergence #${i + 1} (${x?.event ?? "?"})`;
+pathways.forEach((x, i) => {
+  const where = `pathways #${i + 1} (${x?.event ?? "?"})`;
   for (const key of Object.keys(x ?? {})) {
     if (!E_KNOWN.has(key)) eErrors.push(`${where}: unknown field "${key}"`);
   }
@@ -101,4 +101,4 @@ if (eErrors.length) {
   process.exit(1);
 }
 console.log(`atlas: ${events.length} events OK`);
-console.log(`emergence: ${emergence.length} entries OK`);
+console.log(`pathways: ${pathways.length} entries OK`);
