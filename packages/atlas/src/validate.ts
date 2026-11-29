@@ -1,4 +1,4 @@
-import { loadEvents, parseYear } from "./index.js";
+import { BASES, CAPABILITIES, loadEmergence, loadEvents, parseYear, ROLES, TRACKS } from "./index.js";
 
 const REQUIRED = ["id", "title", "summary", "source"] as const;
 const OPTIONAL_STRING = ["note"] as const;
@@ -56,4 +56,49 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
+// ---- emergence.yaml (interpretation layer)
+const position = new Map(events.map((e, i) => [e.id, i]));
+const emergence = loadEmergence();
+const E_KNOWN = new Set(["event", "track", "capability", "role", "basis", "contribution", "source"]);
+const E_ENUMS = { track: TRACKS, capability: CAPABILITIES, role: ROLES, basis: BASES } as const;
+const eErrors: string[] = [];
+const eSeen = new Set<string>();
+let ePrev = -1;
+let uncited = 0;
+
+emergence.forEach((x, i) => {
+  const where = `emergence #${i + 1} (${x?.event ?? "?"})`;
+  for (const key of Object.keys(x ?? {})) {
+    if (!E_KNOWN.has(key)) eErrors.push(`${where}: unknown field "${key}"`);
+  }
+  for (const [f, allowed] of Object.entries(E_ENUMS)) {
+    if (!(allowed as readonly string[]).includes((x as unknown as Record<string, string>)?.[f])) {
+      eErrors.push(`${where}: "${f}" must be one of ${allowed.join(", ")}`);
+    }
+  }
+  if (typeof x?.contribution !== "string" || x.contribution.trim() === "") {
+    eErrors.push(`${where}: missing "contribution"`);
+  }
+  if (x?.source !== undefined && (typeof x.source !== "string" || x.source.trim() === "")) {
+    eErrors.push(`${where}: "source" must be a non-empty string`);
+  }
+  if (x?.basis !== "consensus" && !x?.source) uncited++;
+
+  const at = position.get(x?.event);
+  if (at === undefined) {
+    eErrors.push(`${where}: no such event in foundation.yaml`);
+    return;
+  }
+  if (eSeen.has(x.event)) eErrors.push(`${where}: duplicate event`);
+  eSeen.add(x.event);
+  if (at < ePrev) eErrors.push(`${where}: out of order, not in foundation.yaml order`);
+  ePrev = at;
+});
+
+if (eErrors.length) {
+  console.error(eErrors.join("\n"));
+  process.exit(1);
+}
 console.log(`atlas: ${events.length} events OK`);
+console.log(`emergence: ${emergence.length} entries OK`);
+if (uncited) console.warn(`emergence: ${uncited} hypothesis/debated entries still need a source`);

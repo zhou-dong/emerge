@@ -4,12 +4,16 @@ A foundation layer of dated, sourced facts: Earth's history, the evolution of li
 
 First understand what happened in the natural world. Then see how intelligence emerged from it. Finally, see how humans recreate intelligence artificially.
 
-All events live in [`events.yaml`](events.yaml). The field reference is at the top of that file.
+All events live in [`foundation.yaml`](foundation.yaml). The field reference is at the top of that file.
 
 ```bash
 pnpm --filter @emerge/atlas validate   # check ids, fields, dates and ordering
 pnpm --filter @emerge/atlas print      # human-readable list
 ```
+
+## Emergence layer
+
+[`emergence.yaml`](emergence.yaml) picks events from `foundation.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `foundation.yaml`. The field reference is at the top of that file, and `layer2-review.md` records the selection.
 
 ## Principles
 
