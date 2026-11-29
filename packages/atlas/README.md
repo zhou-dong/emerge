@@ -16,14 +16,14 @@ pnpm --filter @emerge/atlas print      # human-readable list
 - Events are the primary records. Organisms, people and systems appear as `examples`.
 - Include important environmental and geological changes, even when they are not directly about intelligence.
 - Don't force every biological event to correspond to an AI algorithm.
-- Dates are approximate and follow current scientific evidence. Use `~` for approximate dates and `note` for uncertainty.
+- Dates follow current scientific evidence. Prefix `start` with `~` when it is known only roughly, `?` when the date itself is doubtful or disputed, and `?~` for both. Put the range of published estimates in `note`.
 - Evolution is a branching process, not a linear progression toward humans.
 - Every event needs a datable `start` and a `source`. Themes and slow processes without a datable first appearance don't belong here.
 
 ## Notes on interpretation
 
 - Dates are not equally certain. Geological dates may be well established, while the origins of life, nervous systems, language and some behavioral capabilities remain uncertain.
-- An event is not necessarily a single moment. Many evolutionary transitions occurred gradually across populations and millions of years. Use `end` for spans.
+- An event is not necessarily a single moment. Many evolutionary transitions occurred gradually across populations and millions of years. Use `end` only when the event itself lasted that long, not when its date is merely uncertain.
 - `examples` are illustrations, not necessarily direct ancestors.
 - Intelligence is not a single trait. Sensing, movement, learning, memory, planning, social behavior and language evolved in different forms and at different times.
 - The AI section records humanity's attempts to understand and recreate aspects of intelligence. It is not the final stage of biological evolution.

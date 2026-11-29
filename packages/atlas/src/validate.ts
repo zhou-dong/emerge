@@ -38,7 +38,7 @@ events.forEach((e, i) => {
 
   const start = parseYear(e?.start);
   if (!start) {
-    errors.push(`${where}: bad start "${e?.start}" (use 1943, -3300 or ~-2400000000)`);
+    errors.push(`${where}: bad start "${e?.start}" (use 1943, -3300, ~-2400000000, ?1450 or ?~-2400000000)`);
     return;
   }
   if (e.end !== undefined) {

@@ -5,10 +5,16 @@
 #   title    short name of the event
 #   summary  one or two sentences
 #   start    signed calendar year: -4540000000 = 4.54 billion years BCE, 1943 = 1943 CE
-#            a "~" prefix means approximate, e.g. ~-2400000000
-#   end      optional, same format; use for spans such as glaciations or periods
+#            optional prefix (borrowed from EDTF, ISO 8601-2):
+#              ~   approximate: the date is known only roughly, e.g. ~-2400000000
+#              ?   uncertain: the date itself is doubtful or disputed, e.g. ?1450
+#              ?~  both, e.g. ?~-4200000000
+#            no prefix means the year is exact
+#   end      optional, same format. Only for an event's real duration, such as a
+#            glaciation or a period of development. NOT for "we are not sure when":
+#            put the range of estimates in `note` and use the ? prefix instead.
 #   source   one reference supporting the event
-#   note     optional hedge, e.g. "timing debated"
+#   note     optional hedge, e.g. the range of published estimates
 #   examples optional list of organisms, people, systems
 #
 # A trailing "# VERIFY" after a source means it was written from memory and
@@ -51,17 +57,15 @@
 - id: early-oceans
   title: Early oceans develop
   summary: Water accumulates on Earth's surface, creating aquatic environments that may have supported the chemistry associated with the origin of life.
-  start: ~-4400000000
-  end: ~-4000000000
-  note: zircons suggest liquid water as early as 4.4 billion years ago; widespread oceans by about 4.0
+  start: ?~-4400000000
+  note: zircons show liquid-water evidence from about 4.4 billion years ago; widespread oceans by about 4.0 billion years ago
   source: Wilde et al., Nature 409, 2001
 
 - id: last-universal-common-ancestor
   title: The last universal common ancestor lives
   summary: All living cells descend from a common ancestral population, often called LUCA. It is inferred from genes shared across life today, not from fossils.
-  start: ~-4200000000
-  end: ~-3500000000
-  note: estimates of when it lived vary widely
+  start: ?~-4200000000
+  note: inferred from genetics; published estimates range from about 4.2 to 3.5 billion years ago
   examples: [Inferred ancestral population of Bacteria and Archaea]
   source: Moody et al., Nature Ecology & Evolution 8, 2024
 
@@ -76,7 +80,7 @@
 - id: early-photosynthesis
   title: Early forms of photosynthesis evolve
   summary: Some microorganisms capture energy from sunlight using photosynthesis that does not release oxygen.
-  start: ~-3400000000
+  start: ?~-3400000000
   note: anoxygenic photosynthesis; timing debated
   examples: [Early photosynthetic bacteria]
   source: Tice & Lowe, Nature 431, 2004
@@ -84,7 +88,7 @@
 - id: oxygenic-photosynthesis
   title: Oxygen-producing photosynthesis evolves
   summary: Cyanobacteria and their ancestors develop oxygenic photosynthesis, releasing oxygen as a by-product.
-  start: ~-2400000000
+  start: ?~-2400000000
   note: by this date; geochemical evidence suggests it may be much earlier
   examples: [Cyanobacteria]
   source: Planavsky et al., Nature Geoscience 7, 2014
@@ -100,7 +104,7 @@
 - id: mitochondria-endosymbiosis
   title: Mitochondria become established in eukaryotic cells
   summary: A host cell and a bacterial partner enter a lasting relationship that gives rise to mitochondria, enabling new forms of cellular energy metabolism.
-  start: ~-2000000000
+  start: ?~-2000000000
   note: exact timing uncertain
   examples: [Early eukaryotes]
   source: Sagan, Journal of Theoretical Biology 14, 1967  # VERIFY
@@ -108,16 +112,15 @@
 - id: eukaryotes-emerge
   title: Eukaryotic cells emerge
   summary: Cells with nuclei and complex internal structures evolve. Their origin involves a major evolutionary transition, including endosymbiosis.
-  start: ~-1800000000
-  end: ~-1600000000
-  note: fossil evidence; the origin is likely earlier
+  start: ?~-1800000000
+  note: oldest widely accepted fossil evidence is about 1.8 to 1.6 billion years old; the origin is likely earlier
   examples: [Early eukaryotes]
   source: Knoll et al., Philosophical Transactions of the Royal Society B 361, 2006
 
 - id: multicellularity-evolves
   title: Multicellularity evolves independently
   summary: Multiple eukaryotic lineages evolve multicellular organization, with cells cooperating and becoming specialized. It arises independently in different groups and diversifies over time.
-  start: ~-1200000000
+  start: ?~-1200000000
   note: at least this old; multiple independent origins and earlier fossil claims
   examples: [Multicellular algae and other eukaryotes]
   source: Grosberg & Strathmann, Annual Review of Ecology, Evolution, and Systematics 38, 2007  # VERIFY
@@ -125,7 +128,7 @@
 - id: sexual-reproduction
   title: Sexual reproduction becomes established in eukaryotes
   summary: Sexual reproduction and genetic recombination contribute to genetic variation and evolutionary diversification.
-  start: ~-1050000000
+  start: ?~-1050000000
   note: earliest fossil evidence (Bangiomorpha); the origin is ancient and hard to date
   examples: [Bangiomorpha, early eukaryotes]
   source: Butterfield, Paleobiology 26, 2000
@@ -141,7 +144,7 @@
 - id: early-animals
   title: Early animal lineages emerge
   summary: Animals evolve from ancestral eukaryotic lineages and develop multicellular bodies with specialized cells. Early sponges and other simple animals diversify.
-  start: ~-600000000
+  start: ?~-600000000
   note: timing and relationships among the earliest groups debated
   examples: [Early sponges, early animal relatives]
   source: Erwin et al., Science 334, 2011
@@ -149,7 +152,7 @@
 - id: nervous-systems-evolve
   title: Early nervous systems evolve
   summary: Neurons and nerve-like signaling systems emerge in animal evolution. Different animal lineages have different neural organizations.
-  start: ~-600000000
+  start: ?~-600000000
   note: origin debated, including whether nervous systems evolved once or more than once
   examples: [Cnidarians, comb jellies]
   source: Moroz et al., Nature 510, 2014
@@ -181,7 +184,7 @@
   title: Early vertebrates emerge
   summary: Animals with a vertebral column or its evolutionary precursors appear, with a more centralized nervous system and a distinct head region.
   start: ~-520000000
-  end: ~-500000000
+  note: fossils date to about 520 to 500 million years ago
   examples: [Haikouichthys, Myllokunmingia]
   source: Shu et al., Nature 402, 1999
 
@@ -189,8 +192,7 @@
   title: Jaws evolve in vertebrates
   summary: Jaws develop from structures associated with the ancestral gill arches, transforming feeding strategies and contributing to vertebrate diversification.
   start: ~-430000000
-  end: ~-420000000
-  note: earlier fossil teeth have been reported
+  note: dated to about 430 to 420 million years ago; earlier fossil teeth have been reported
   examples: [Early jawed fish, placoderms, early sharks]
   source: Zhu et al., Nature 502, 2013
 
@@ -220,7 +222,7 @@
   title: Lobe-finned fish diversify
   summary: Lobe-finned fishes develop robust paired fins supported by internal bones and muscles. Some lineages eventually give rise to tetrapods.
   start: ~-390000000
-  end: ~-380000000
+  note: fossils date to about 390 to 380 million years ago
   examples: [Eusthenopteron, other sarcopterygians]
   source: Jarvik, Basic Structure and Evolution of Vertebrates, 1980  # VERIFY
 
@@ -235,8 +237,7 @@
   title: The first tetrapods emerge
   summary: Vertebrates with limbs and digits evolve from aquatic ancestors. Early forms remain strongly associated with water, and tetrapods then diversify on land.
   start: ~-375000000
-  end: ~-360000000
-  note: fossil trackways from Poland suggest tetrapods may be about 395 million years old
+  note: fossils date to about 375 to 360 million years ago; trackways from Poland suggest tetrapods may be about 395 million years old
   examples: [Acanthostega, Ichthyostega]
   source: Niedzwiedzki et al., Nature 463, 2010
 
@@ -257,7 +258,7 @@
 - id: cephalopod-intelligence
   title: Cephalopods evolve complex brains
   summary: Coleoid cephalopods such as octopuses, squid and cuttlefish evolve large, centralized nervous systems and flexible behavior. This intelligence evolves independently of vertebrates, from a distant common ancestor with a much simpler nervous system.
-  start: ~-300000000
+  start: ?~-300000000
   note: the coleoid lineage is established by roughly this time; when complex brains evolved is uncertain
   examples: [Octopuses, cuttlefish, squid]
   source: Godfrey-Smith, Other Minds, 2016  # VERIFY
@@ -296,7 +297,7 @@
   title: Early birds evolve from theropod dinosaurs
   summary: Birds emerge from feathered theropod dinosaur lineages. Flight-related adaptations evolve over an extended period.
   start: ~-160000000
-  end: ~-150000000
+  note: earliest bird-line fossils date to about 160 to 150 million years ago
   examples: [Archaeopteryx, other early avialans]
   source: Xu et al., Nature 475, 2011
 
@@ -304,8 +305,7 @@
   title: Flowering plants emerge
   summary: Angiosperms evolve and diversify, eventually transforming terrestrial ecosystems and creating new relationships with insects and other animals.
   start: ~-140000000
-  end: ~-130000000
-  note: by this date; the origin may be earlier
+  note: earliest pollen and fossils date to about 140 to 130 million years ago; the origin may be earlier
   examples: [Early flowering plants]
   source: Hochuli & Feist-Burkhardt, Frontiers in Plant Science 4, 2013  # VERIFY
 
@@ -327,16 +327,15 @@
   title: Early primates emerge
   summary: Early primates develop grasping hands and feet, visual adaptations and other traits associated with life in trees, then diversify into varied habitats and diets.
   start: ~-56000000
-  end: ~-55000000
+  note: earliest fossils date to about 56 to 55 million years ago
   examples: [Teilhardina, early monkeys, tarsier relatives]
   source: Smith, Rose & Gingerich, PNAS 103, 2006
 
 - id: bird-intelligence-corvids-parrots
   title: Corvids and parrots evolve advanced cognition
   summary: Several bird lineages, notably corvids and parrots, evolve large forebrains and flexible behavior, including tool use and planning. Their neural organization differs from the mammalian cortex, so this intelligence evolves independently of primate intelligence.
-  start: ~-55000000
-  end: ~-10000000
-  note: lineages diversify over this interval; timing of advanced cognition uncertain
+  start: ?~-55000000
+  note: bird lineages diversify over about 55 to 10 million years ago; when advanced cognition evolved is uncertain
   examples: [Crows, ravens, jays, parrots]
   source: Emery & Clayton, Science 306, 2004  # VERIFY
 
@@ -351,7 +350,7 @@
   title: Human and chimpanzee lineages diverge
   summary: The ancestral populations leading to humans and chimpanzees separate. This is a population-level divergence, not a split between two individuals.
   start: ~-7000000
-  end: ~-6000000
+  note: estimates range from about 7 to 6 million years ago
   examples: [Ancestral African apes]
   source: Patterson et al., Nature 441, 2006
 
@@ -367,7 +366,7 @@
   title: Habitual bipedalism becomes established
   summary: Upright walking becomes a regular form of locomotion in some hominin lineages, with changes in the pelvis, legs, feet and spine.
   start: ~-4200000
-  end: ~-3700000
+  note: the strongest evidence dates to about 4.2 to 3.7 million years ago
   examples: [Australopithecus afarensis]
   source: Leakey & Hay, Nature 278, 1979
 
@@ -451,7 +450,7 @@
 - id: language-origin
   title: Complex language and cultural transmission develop
   summary: Human communication and cultural learning support the accumulation and transmission of increasingly complex knowledge. When language emerged is hard to establish archaeologically.
-  start: ~-100000
+  start: ?~-100000
   note: highly uncertain; proposals range from several hundred thousand to about fifty thousand years ago
   examples: [Homo sapiens]
   source: Hauser, Chomsky & Fitch, Science 298, 2002  # VERIFY
