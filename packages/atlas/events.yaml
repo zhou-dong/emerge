@@ -1,0 +1,229 @@
+# Atlas foundation layer: established facts, in chronological order.
+#
+# - Position in this list is the index; there is no stored index number.
+# - Curated timelines reference events by `id` (a stable slug), never by position.
+# - date: "1956", "1956-07", negative = BCE ("-387"), "~" = approximate ("~-3300000").
+#   Always quote dates so YAML keeps them as strings.
+# - Run `pnpm --filter @emerge/atlas validate` after editing.
+
+- id: lomekwi-stone-tools
+  date: "~-3300000"
+  title: Earliest known stone tools made at Lomekwi
+  summary: Knapped stone tools at Lomekwi 3, Kenya, predate the genus Homo.
+  source: Harmand et al., Nature 521, 2015
+
+- id: oldowan-tools-gona
+  date: "~-2600000"
+  title: Oldowan stone tools at Gona
+  summary: Systematically flaked stone tools appear in Ethiopia, showing planned toolmaking.
+  source: Semaw et al., Nature 385, 1997
+
+- id: acheulean-handaxes
+  date: "~-1760000"
+  title: Earliest Acheulean handaxes
+  summary: Symmetrical, shaped handaxes at Kokiselei, Kenya, indicate forward planning and form imposed on stone.
+  source: Lepre et al., Nature 477, 2011
+
+- id: controlled-fire-gesher
+  date: "~-790000"
+  title: Earliest evidence of controlled fire use
+  summary: Burned flint and wood at Gesher Benot Ya'aqov, Israel, indicate repeated use of fire.
+  source: Goren-Inbar et al., Science 304, 2004
+
+- id: jebel-irhoud-sapiens
+  date: "~-315000"
+  title: Earliest known Homo sapiens fossils
+  summary: Fossils and tools from Jebel Irhoud, Morocco, push back the origin of our species.
+  source: Hublin et al., Nature 546, 2017
+
+- id: blombos-engraved-ochre
+  date: "~-77000"
+  title: Engraved ochre at Blombos Cave
+  summary: Deliberate abstract engravings on ochre are among the earliest evidence of symbolic behavior.
+  source: Henshilwood et al., Science 295, 2002
+
+- id: sulawesi-figurative-art
+  date: "~-45500"
+  title: Earliest dated figurative cave art
+  summary: A painted warty pig in Leang Tedongnge, Sulawesi, is at least 45,500 years old.
+  source: Brumm et al., Science Advances 7, 2021
+
+- id: proto-cuneiform-uruk
+  date: "~-3300"
+  title: Earliest writing in Uruk
+  summary: Proto-cuneiform tablets record accounting in Mesopotamia, the first widely accepted writing system.
+  source: Nissen, Damerow & Englund, Archaic Bookkeeping, 1993
+
+- id: plimpton-322
+  date: "~-1800"
+  title: Plimpton 322 tablet
+  summary: A Babylonian clay tablet lists Pythagorean triples, evidence of advanced mathematics.
+  source: Neugebauer & Sachs, Mathematical Cuneiform Texts, 1945
+
+- id: plato-academy
+  date: "~-387"
+  title: Plato founds the Academy in Athens
+  summary: A lasting institution for philosophy and mathematics, often called the first European school of higher learning.
+  source: Diogenes Laertius, Lives of the Eminent Philosophers, bk. 3
+
+- id: aristotle-syllogistic-logic
+  date: "~-350"
+  title: Aristotle formalizes logic
+  summary: The Prior Analytics sets out syllogistic reasoning, the first formal system of logic.
+  source: Aristotle, Prior Analytics
+
+- id: euclid-elements
+  date: "~-300"
+  title: Euclid's Elements
+  summary: Geometry is built deductively from axioms, a model of proof for centuries.
+  source: Euclid, Elements
+
+- id: gutenberg-printing-press
+  date: "~1450"
+  title: Gutenberg develops movable-type printing in Europe
+  summary: Mechanical printing sharply lowers the cost of copying text and spreads knowledge.
+  source: Eisenstein, The Printing Press as an Agent of Change, 1979
+
+- id: descartes-discourse-on-method
+  date: "1637"
+  title: Descartes publishes Discourse on Method
+  summary: Argues for reason as the basis of knowledge and frames the mind-body distinction.
+  source: Descartes, Discours de la méthode, 1637
+
+- id: newton-principia
+  date: "1687"
+  title: Newton publishes Principia
+  summary: Mathematical laws of motion and gravitation become the model of scientific explanation.
+  source: Newton, Philosophiae Naturalis Principia Mathematica, 1687
+
+- id: boole-laws-of-thought
+  date: "1854"
+  title: Boole publishes The Laws of Thought
+  summary: Reasoning is expressed as algebra over true and false, the basis of digital logic.
+  source: Boole, An Investigation of the Laws of Thought, 1854
+
+- id: broca-language-area
+  date: "1861"
+  title: Broca links a brain region to speech
+  summary: Studying the patient "Tan", Broca ties articulate speech to the left frontal lobe.
+  source: Broca, Bulletin de la Société d'anthropologie de Paris, 1861
+
+- id: wundt-psychology-lab
+  date: "1879"
+  title: Wundt founds the first psychology laboratory
+  summary: The Leipzig lab begins experimental psychology as a discipline separate from philosophy.
+  source: Boring, A History of Experimental Psychology, 1929
+
+- id: spearman-general-intelligence
+  date: "1904"
+  title: Spearman proposes general intelligence (g)
+  summary: Factor analysis of test scores suggests a common factor underlying mental abilities.
+  source: Spearman, American Journal of Psychology 15, 1904
+
+- id: binet-simon-test
+  date: "1905"
+  title: Binet and Simon publish the first practical intelligence test
+  summary: A scale for measuring children's mental level, the ancestor of modern IQ tests.
+  source: Binet & Simon, L'Année psychologique 11, 1905
+
+- id: turing-computable-numbers
+  date: "1936"
+  title: Turing publishes "On Computable Numbers"
+  summary: Defines the Turing machine and formalizes computation.
+  source: Turing, Proc. London Mathematical Society 42, 1936
+
+- id: piaget-origins-of-intelligence
+  date: "1936"
+  title: Piaget publishes The Origins of Intelligence in Children
+  summary: Describes intelligence as developing through stages in childhood.
+  source: Piaget, La naissance de l'intelligence chez l'enfant, 1936
+
+- id: mcculloch-pitts-neuron
+  date: "1943"
+  title: McCulloch and Pitts propose the artificial neuron
+  summary: A logical model of neurons shows networks of simple units can compute.
+  source: McCulloch & Pitts, Bulletin of Mathematical Biophysics 5, 1943
+
+- id: hebb-organization-of-behavior
+  date: "1949"
+  title: Hebb publishes The Organization of Behavior
+  summary: Proposes that connections strengthen with joint activity, a basis for learning.
+  source: Hebb, The Organization of Behavior, 1949
+
+- id: turing-computing-machinery
+  date: "1950"
+  title: Turing publishes "Computing Machinery and Intelligence"
+  summary: Poses the question "Can machines think?" and proposes the imitation game.
+  source: Turing, Mind 59, 1950
+
+- id: dartmouth-workshop
+  date: "1956"
+  title: Dartmouth summer workshop on artificial intelligence
+  summary: McCarthy, Minsky, Rochester and Shannon bring researchers together and the term "artificial intelligence" is adopted.
+  source: McCarthy et al., A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, 1955
+
+- id: miller-magical-number-seven
+  date: "1956"
+  title: Miller publishes "The Magical Number Seven, Plus or Minus Two"
+  summary: Short-term memory capacity is shown to be limited, an early cognitive-science result.
+  source: Miller, Psychological Review 63, 1956
+
+- id: chomsky-syntactic-structures
+  date: "1957"
+  title: Chomsky publishes Syntactic Structures
+  summary: Argues language rests on innate formal structure, shifting linguistics and psychology.
+  source: Chomsky, Syntactic Structures, 1957
+
+- id: rosenblatt-perceptron
+  date: "1958"
+  title: Rosenblatt introduces the perceptron
+  summary: A trainable neural-network model that learns from examples.
+  source: Rosenblatt, Psychological Review 65, 1958
+
+- id: hubel-wiesel-visual-cortex
+  date: "1959"
+  title: Hubel and Wiesel record from visual cortex neurons
+  summary: Neurons respond to oriented edges, revealing hierarchical visual processing.
+  source: Hubel & Wiesel, Journal of Physiology 148, 1959
+
+- id: flynn-effect
+  date: "1984"
+  title: Flynn documents rising IQ scores
+  summary: Average IQ test scores increased across generations in many countries during the 20th century.
+  source: Flynn, Psychological Bulletin 95, 1984
+
+- id: backpropagation-paper
+  date: "1986"
+  title: Rumelhart, Hinton and Williams popularize backpropagation
+  summary: Shows multi-layer networks can learn internal representations by gradient descent.
+  source: Rumelhart, Hinton & Williams, Nature 323, 1986
+
+- id: deep-blue-beats-kasparov
+  date: "1997-05"
+  title: Deep Blue defeats Kasparov
+  summary: A computer beats the reigning world chess champion in a match.
+  source: Campbell, Hoane & Hsu, Artificial Intelligence 134, 2002
+
+- id: alexnet
+  date: "2012"
+  title: AlexNet wins ImageNet
+  summary: A deep convolutional network trained on GPUs sharply beats prior image-recognition methods.
+  source: Krizhevsky, Sutskever & Hinton, NeurIPS 2012
+
+- id: alphago-beats-lee-sedol
+  date: "2016-03"
+  title: AlphaGo defeats Lee Sedol
+  summary: A deep-learning system beats a top human Go player in a five-game match.
+  source: Silver et al., Nature 529, 2016
+
+- id: transformer-architecture
+  date: "2017"
+  title: '"Attention Is All You Need" introduces the Transformer'
+  summary: An attention-based architecture that became the basis of modern large language models.
+  source: Vaswani et al., NeurIPS 2017
+
+- id: chatgpt-release
+  date: "2022-11"
+  title: OpenAI releases ChatGPT
+  summary: A conversational large language model reaches the general public at scale.
+  source: OpenAI, "Introducing ChatGPT", 2022

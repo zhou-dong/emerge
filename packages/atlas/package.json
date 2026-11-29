@@ -1,0 +1,20 @@
+{
+  "name": "@emerge/atlas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "validate": "tsc -b && node dist/validate.js"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
+  }
+}

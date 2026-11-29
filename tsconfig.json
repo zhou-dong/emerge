@@ -2,6 +2,7 @@
   "files": [],
   "references": [
     { "path": "packages/models" },
-    { "path": "packages/core" }
+    { "path": "packages/core" },
+    { "path": "packages/atlas" }
   ]
 }
