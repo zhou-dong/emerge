@@ -46,7 +46,7 @@ An event is **IN** when at least one of these holds, and the reason can be state
 | bilaterians-diversify | IN | animal | body | step | hypothesis | bilateral body plan goes with head-end concentration of neurons |
 | cambrian-explosion | IN | animal | sensing | amplifier | debated | eyes and predator-prey arms race (Parker's light-switch hypothesis is debated) |
 | early-vertebrates | IN | animal | body | step | consensus | vertebrate brain with its main divisions |
-| jaws-evolve | IN | animal | body | amplifier | debated | active predation raised demands on sensing and control |
+| jaws-evolve | OUT | | | | | dropped in review: no citable link between jaw origin and sensing or control demands |
 | arthropods-colonize-land | OUT | | | | | no link |
 | bony-fish | OUT | | | | | no link |
 | first-tetrapods | OUT | | | | | no link |
@@ -158,7 +158,7 @@ An event is **IN** when at least one of these holds, and the reason can be state
 | hm-memory-loss | IN | science | memory | step | consensus | hippocampus and memory |
 | dunbar-social-brain | IN | science | social | step | debated | neocortex size and group size |
 
-Count: 128 rows. After review: 85 IN, 43 OUT, 0 BORDER.
+Count: 128 rows. After review: 84 IN, 44 OUT, 0 BORDER.
 
 ## Gaps: facts missing from Layer 1 that Layer 2 would want
 

@@ -15,8 +15,10 @@
 #                 amplifier: made it grow or spread
 #   basis         consensus | hypothesis | debated
 #   contribution  one line: what this event added
-#   source        citation for the interpretation; required in the end for
-#                 hypothesis and debated entries (the validator counts the missing ones)
+#   source        citation for the interpretation; required for
+#                 hypothesis and debated entries (the validator requires it).
+#                 A trailing "# VERIFY" means the citation was seen only in search results
+#                 or does not fit the claim closely, and needs checking.
 
 - event: last-universal-common-ancestor
   track: life
@@ -30,14 +32,16 @@
   capability: energy
   role: precondition
   basis: hypothesis
-  contribution: "Oxygen enables high-energy metabolism, but the link to intelligence is indirect"
+  contribution: "Oxygen makes high-energy aerobic metabolism possible, a permissive condition for large, active animals; the link to intelligence is indirect"
+  source: Catling et al., Astrobiology 5, 2005
 
 - event: mitochondria-endosymbiosis
   track: life
   capability: energy
   role: precondition
   basis: hypothesis
-  contribution: "Energy per gene makes large, complex cells possible (Lane & Martin)"
+  contribution: "Mitochondria raise the energy available per gene, which Lane & Martin argue made large genomes and complex cells possible"
+  source: Lane & Martin, Nature 467, 2010
 
 - event: eukaryotes-emerge
   track: life
@@ -58,21 +62,24 @@
   capability: signaling
   role: step
   basis: debated
-  contribution: "First dedicated fast cell-to-cell signaling; single versus multiple origins is debated"
+  contribution: "First dedicated fast cell-to-cell signaling; whether neurons arose once or independently in ctenophores is debated"
+  source: Moroz & Kohn, Philosophical Transactions of the Royal Society B 371, 2016
 
 - event: bilaterians-diversify
   track: animal
   capability: body
   role: step
-  basis: hypothesis
-  contribution: "Bilateral body plan goes with head-end concentration of neurons"
+  basis: debated
+  contribution: "Bilateral body plans are associated with head-end concentration of neurons; whether the ancestral bilaterian already had a centralized nervous system is debated"
+  source: Holland et al., EvoDevo 4, 2013
 
 - event: cambrian-explosion
   track: animal
   capability: sensing
   role: amplifier
   basis: debated
-  contribution: "Eyes and predator-prey arms race (Parker's light-switch hypothesis is debated)"
+  contribution: "Predation and a more complex environment favored eyes and other sense organs; Parker's light-switch hypothesis for the role of vision is debated"
+  source: Plotnick, Dornbos & Chen, Paleobiology 36, 2010
 
 - event: early-vertebrates
   track: animal
@@ -88,13 +95,6 @@
   basis: consensus
   contribution: "Detailed image-forming vision"
 
-- event: jaws-evolve
-  track: animal
-  capability: body
-  role: amplifier
-  basis: debated
-  contribution: "Active predation raised demands on sensing and control"
-
 - event: cephalopod-intelligence
   track: animal
   capability: learning
@@ -107,14 +107,16 @@
   capability: sensing
   role: step
   basis: hypothesis
-  contribution: "Endothermy, enlarged olfactory and sensory brain regions (Rowe et al.)"
+  contribution: "Enlarged olfactory and sensory brain regions in small mammaliaforms, with improved smell, touch and motor coordination"
+  source: Rowe, Macrini & Luo, Science 332, 2011
 
 - event: mammaliaform-brain-expansion
   track: animal
   capability: sensing
   role: step
   basis: hypothesis
-  contribution: "Enlarged neocortex, inferred from endocasts"
+  contribution: "Endocasts show brain size, olfactory regions, neocortex and cerebellum enlarging in stages; inferred from skull casts, not brain tissue"
+  source: Rowe, Macrini & Luo, Science 332, 2011
 
 - event: early-primates
   track: animal
@@ -135,7 +137,8 @@
   capability: body
   role: precondition
   basis: hypothesis
-  contribution: "Larger brains and flexible locomotion in the ape line"
+  contribution: "Diverse Miocene ape radiation; hominins arose from apes unlike any living species, with varied locomotion"
+  source: Almecija et al., Science 372, 2021
 
 - event: human-chimp-divergence
   track: human
@@ -149,7 +152,8 @@
   capability: tools
   role: precondition
   basis: debated
-  contribution: "Freed hands; bipedalism of earliest candidates is debated"
+  contribution: "Upright posture freed the hands for carrying (Lovejoy hypothesis); bipedality of the earliest candidates is debated"
+  source: Lovejoy, Science 211, 1981
 
 - event: habitual-bipedalism
   track: human
@@ -163,7 +167,8 @@
   capability: tools
   role: step
   basis: debated
-  contribution: "Earliest known tools; toolmaker identity debated"
+  contribution: "Earliest known knapped tools, before Homo; toolmaker unknown; cognitive implications tentative"
+  source: Lewis & Harmand, Philosophical Transactions of the Royal Society B 371, 2016
 
 - event: hominin-brain-expansion
   track: human
@@ -176,8 +181,9 @@
   track: human
   capability: body
   role: precondition
-  basis: hypothesis
-  contribution: "Start of the genus, but no single capability attached"
+  basis: debated
+  contribution: "Start of the genus, defined by a package of body, diet and locomotor adaptations; which early species belong in it is debated"
+  source: Wood & Collard, Science 284, 1999  # VERIFY
 
 - event: oldowan-tools-gona
   track: human
@@ -198,21 +204,24 @@
   capability: planning
   role: step
   basis: hypothesis
-  contribution: "Shaped, symmetric tools imply planning and social learning"
+  contribution: "Shaped, symmetric handaxes need multi-step action sequences, read as evidence of planning and skill learning (interpretive)"
+  source: Stout, Philosophical Transactions of the Royal Society B 366, 2011
 
 - event: fire-evidence
   track: human
   capability: energy
   role: amplifier
   basis: debated
-  contribution: "Cooking may have raised energy for brains (Wrangham); timing disputed"
+  contribution: "Wrangham and Carmody hypothesize that cooking raised the energy yield of food and helped support larger brains; early fire evidence is sparse, so timing is disputed"
+  source: Wrangham & Carmody, Evolutionary Anthropology 19, 2010
 
 - event: controlled-fire-gesher
   track: human
   capability: energy
   role: amplifier
   basis: debated
-  contribution: "Same claim as fire-evidence; keep one or both"
+  contribution: "Burned flint across several occupation layers suggests repeated fire use about 790,000 years ago; whether fire was made or only kept, and whether it was used for cooking, is debated"
+  source: Alperson-Afil, Quaternary Science Reviews 27, 2008  # VERIFY
 
 - event: early-symbolic-behavior
   track: human
@@ -226,7 +235,8 @@
   capability: language
   role: step
   basis: debated
-  contribution: "Date and mode highly uncertain"
+  contribution: "Berwick et al. argue a uniquely human computational capacity emerged about 100,000 years ago; date and mode are contested"
+  source: Berwick et al., Trends in Cognitive Sciences 17, 2013
 
 - event: blombos-engraved-ochre
   track: human
@@ -240,7 +250,8 @@
   capability: symbols
   role: step
   basis: debated
-  contribution: "Minimum ages, attribution contested"
+  contribution: "Possible Neanderthal symbolic behavior, if the minimum ages and attribution hold; both are contested"
+  source: Slimak et al., Science 361, 2018; reply Hoffmann et al., Science 362, 2018
 
 - event: sulawesi-figurative-art
   track: human
@@ -254,7 +265,8 @@
   capability: tools
   role: amplifier
   basis: debated
-  contribution: "Diversified toolkits and cultural accumulation; \"revolution\" is contested"
+  contribution: "Gradual accumulation of modern behaviors, with the sudden Upper Paleolithic revolution contested"
+  source: McBrearty & Brooks, Journal of Human Evolution 39, 2000
 
 - event: agriculture-emerges
   track: human
@@ -303,7 +315,8 @@
   capability: learning
   role: amplifier
   basis: debated
-  contribution: "Method of systematic inquiry; whether a single event is debated"
+  contribution: "New practices of observation, experiment and mathematical modeling; whether it was one coherent event is disputed"
+  source: Cohen, The Scientific Revolution, University of Chicago Press, 1994  # VERIFY
 
 - event: mechanical-computation
   track: science
@@ -317,7 +330,8 @@
   capability: learning
   role: step
   basis: hypothesis
-  contribution: "Mechanistic view of the body, mind-body question"
+  contribution: "Mechanistic account of the body and animal behavior; separates thought from body"
+  source: Hatfield, in The Cambridge Companion to Descartes, 1992  # VERIFY
 
 - event: boole-laws-of-thought
   track: science
@@ -457,7 +471,8 @@
   capability: learning
   role: amplifier
   basis: debated
-  contribution: "Reframes mind as information processing"
+  contribution: "Reframes mind as information processing, though whether it was a true revolution is debated"
+  source: Leahey, American Psychologist 47, 1992  # VERIFY
 
 - event: symbolic-ai
   track: machine
@@ -471,7 +486,8 @@
   capability: language
   role: step
   basis: debated
-  contribution: "Formal theory of syntax, influential and contested"
+  contribution: "Formal generative theory of syntax; its claims about innate universal grammar are contested"
+  source: Evans & Levinson, Behavioral and Brain Sciences 32, 2009
 
 - event: hm-memory-loss
   track: science
@@ -534,7 +550,8 @@
   capability: social
   role: step
   basis: debated
-  contribution: "Neocortex size and group size"
+  contribution: "Neocortex size correlates with group size across primates; a social cause is debated, with diet as the rival explanation"
+  source: DeCasien et al., Nature Ecology & Evolution 1, 2017
 
 - event: statistical-machine-learning
   track: machine

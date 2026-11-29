@@ -866,7 +866,7 @@
   summary: Dunbar reports that the relative size of the neocortex across primates correlates with the size of the social group, a basis for the social brain hypothesis.
   start: 1992
   note: the causal interpretation is debated
-  source: Dunbar, Journal of Human Evolution 22, 1992  # VERIFY
+  source: Dunbar, Journal of Human Evolution 22, 1992
 
 - id: statistical-machine-learning
   title: Support vector machines advance statistical machine learning

@@ -64,7 +64,6 @@ const E_ENUMS = { track: TRACKS, capability: CAPABILITIES, role: ROLES, basis: B
 const eErrors: string[] = [];
 const eSeen = new Set<string>();
 let ePrev = -1;
-let uncited = 0;
 
 emergence.forEach((x, i) => {
   const where = `emergence #${i + 1} (${x?.event ?? "?"})`;
@@ -82,7 +81,9 @@ emergence.forEach((x, i) => {
   if (x?.source !== undefined && (typeof x.source !== "string" || x.source.trim() === "")) {
     eErrors.push(`${where}: "source" must be a non-empty string`);
   }
-  if (x?.basis !== "consensus" && !x?.source) uncited++;
+  if (x?.basis !== "consensus" && !x?.source) {
+    eErrors.push(`${where}: "${x?.basis}" entries need a source`);
+  }
 
   const at = position.get(x?.event);
   if (at === undefined) {
@@ -101,4 +102,3 @@ if (eErrors.length) {
 }
 console.log(`atlas: ${events.length} events OK`);
 console.log(`emergence: ${emergence.length} entries OK`);
-if (uncited) console.warn(`emergence: ${uncited} hypothesis/debated entries still need a source`);
