@@ -13,7 +13,15 @@ pnpm --filter @emerge/atlas print      # human-readable list
 
 ## Emergence layer
 
-[`emergence.yaml`](emergence.yaml) picks events from `foundation.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `foundation.yaml`. The field reference is at the top of that file, and `layer2-review.md` records the selection.
+[`emergence.yaml`](emergence.yaml) picks events from `foundation.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `foundation.yaml`. The field reference is at the top of that file.
+
+An event is included when at least one of these holds, and the reason fits in one line:
+
+1. It introduced or enabled a capability: sensing, signaling, memory, learning, planning, social behavior, language, symbols, tools, computation.
+2. It is a widely argued precondition or amplifier of such a capability, such as energy, body plan, ecology or institutions.
+3. (Science and machine tracks) It changed how intelligence is understood, measured or recreated.
+
+Events with no direct, citable link to intelligence, such as pure geology, chronology or dispersal, are left out. Entries whose basis is `hypothesis` or `debated` need a `source` for the interpretation.
 
 ## Principles
 
