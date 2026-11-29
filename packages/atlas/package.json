@@ -1,5 +1,5 @@
 {
-  "name": "@emerge/core",
+  "name": "@emerge/atlas",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -10,5 +10,12 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     }
+  },
+  "scripts": {
+    "validate": "tsc -b && node dist/validate.js",
+    "print": "tsc -b && node dist/print.js"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
   }
 }
