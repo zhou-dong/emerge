@@ -1,0 +1,1182 @@
+version: 6
+title: Emerge — Master Historical Timeline
+purpose: A scientifically grounded chronological foundation for exploring Earth's history, the evolution
+  of life, the emergence of intelligence, human civilization, and artificial intelligence.
+design_principles:
+- Historical events are the primary records; organisms are examples associated with those events.
+- Include important environmental and geological changes, even when they are not directly related to intelligence.
+- Do not force every biological event to correspond to an AI algorithm.
+- Dates are approximate and should reflect current scientific evidence; indicate uncertainty where appropriate.
+- Evolution is a branching process, not a linear progression toward humans.
+date_conventions:
+  deep_time_units:
+  - billion-years-ago
+  - million-years-ago
+  - years-ago
+  historical_calendar_unit: BCE
+  note: Dates are represented as strings when they are ranges or descriptive estimates. Values are numeric
+    when a single approximate magnitude is useful.
+events:
+- id: event-001
+  title: Earth forms
+  description: Earth forms through accretion of material orbiting the young Sun. Its early surface is
+    extremely hot and geologically active.
+  representative_organisms:
+  - Early Earth
+  - no known life
+  date:
+    value: 4.54
+    unit: billion-years-ago
+    qualifier: approximately
+- id: event-002
+  title: The Moon forms
+  description: A giant impact, likely involving a Mars-sized body, produces debris that eventually forms
+    the Moon.
+  representative_organisms:
+  - Early Earth and the Moon
+  date:
+    value: 4.5
+    unit: billion-years-ago
+    qualifier: approximately
+- id: event-003
+  title: Earth's early crust develops
+  description: Earth's surface gradually cools, allowing a more stable crust to form. Geological evidence
+    suggests liquid water existed relatively early.
+  representative_organisms:
+  - Early Earth
+  date:
+    unit: billion-years-ago
+    qualifier: range
+    range: 4.4–4.0
+- id: event-004
+  title: Early oceans develop
+  description: Water accumulates on Earth's surface, creating aquatic environments that may have supported
+    the chemistry associated with life's origins.
+  representative_organisms:
+  - Early Earth
+  - prebiotic chemical systems
+  date:
+    value: 4.0
+    unit: billion-years-ago
+    qualifier: by
+- id: event-005
+  title: Prebiotic organic chemistry develops
+  description: Organic molecules and increasingly complex chemical systems form through natural processes.
+    The precise pathway from chemistry to life remains unresolved.
+  representative_organisms:
+  - Organic molecules
+  - prebiotic chemical systems
+  date:
+    qualifier: before earliest confirmed life; timing uncertain
+- id: event-006
+  title: The earliest known life appears
+  description: The earliest evidence of life is found in ancient rocks. The first organisms were microscopic
+    and likely simple cells. The exact origin of life remains unknown.
+  representative_organisms:
+  - Early microorganisms
+  date:
+    value: 3.5
+    unit: billion-years-ago
+    qualifier: at-least
+- id: event-007
+  title: Early microbial ecosystems diversify
+  description: Microorganisms occupy different environments and develop diverse metabolisms, transforming
+    Earth's chemistry and ecosystems.
+  representative_organisms:
+  - Bacteria
+  - Archaea
+  date:
+    value: 3.5
+    unit: billion-years-ago
+    qualifier: onward
+- id: event-008
+  title: Early forms of photosynthesis evolve
+  description: Some microorganisms develop photosynthetic processes that capture energy from sunlight.
+    Early photosynthesis may not have produced oxygen.
+  representative_organisms:
+  - Early photosynthetic bacteria
+  date:
+    value: 2.7
+    unit: billion-years-ago
+    qualifier: more-than; exact timing uncertain
+- id: event-009
+  title: Oxygen-producing photosynthesis evolves
+  description: Cyanobacteria and their ancestors develop oxygenic photosynthesis, releasing oxygen as
+    a by-product.
+  representative_organisms:
+  - Cyanobacteria
+  date:
+    value: 2.4
+    unit: billion-years-ago
+    qualifier: by; possibly earlier
+- id: event-010
+  title: The Great Oxidation Event
+  description: Oxygen begins accumulating significantly in Earth's atmosphere, transforming global chemistry
+    and creating new opportunities and challenges for life.
+  representative_organisms:
+  - Cyanobacteria and other microorganisms
+  date:
+    value: 2.4
+    unit: billion-years-ago
+    qualifier: approximately
+- id: event-011
+  title: Earth's oxygen levels fluctuate
+  description: Atmospheric oxygen continues changing over geological time, influencing the evolution and
+    distribution of organisms.
+  representative_organisms:
+  - Microbial ecosystems
+  date:
+    value: 2.4
+    unit: billion-years-ago
+    qualifier: onward
+- id: event-012
+  title: Eukaryotic cells emerge
+  description: Cells with nuclei and complex internal structures evolve. The origin of eukaryotes involves
+    a major evolutionary transition, including endosymbiosis.
+  representative_organisms:
+  - Early eukaryotes
+  date:
+    unit: billion-years-ago
+    qualifier: fossil evidence; origin likely earlier
+    range: 1.8–1.6
+- id: event-013
+  title: Mitochondria become established in eukaryotic cells
+  description: An ancestral relationship between a host cell and a bacterial partner gives rise to mitochondria,
+    enabling new forms of cellular energy metabolism.
+  representative_organisms:
+  - Early eukaryotes
+  date:
+    qualifier: before diversification of modern eukaryotic lineages; exact timing uncertain
+- id: event-014
+  title: Eukaryotic algae diversify
+  description: Photosynthetic eukaryotes become important components of aquatic ecosystems and contribute
+    to global carbon and oxygen cycles.
+  representative_organisms:
+  - Red algae
+  - green algae
+  - other protists
+  date:
+    value: 1.6
+    unit: billion-years-ago
+    qualifier: onward
+- id: event-015
+  title: Multicellularity evolves independently
+  description: Multiple eukaryotic lineages evolve multicellular organization, with cells cooperating
+    and becoming specialized. This happens independently in different groups.
+  representative_organisms:
+  - Multicellular algae and other eukaryotes
+  date:
+    value: 1.2
+    unit: billion-years-ago
+    qualifier: at-least; multiple origins
+- id: event-016
+  title: Early multicellular organisms diversify
+  description: More complex multicellular bodies and patterns of cell specialization emerge in different
+    lineages.
+  representative_organisms:
+  - Multicellular algae and early eukaryotes
+  date:
+    value: 1.0
+    unit: billion-years-ago
+    qualifier: onward
+- id: event-017
+  title: Sexual reproduction becomes established in eukaryotes
+  description: Sexual reproduction and genetic recombination contribute to genetic variation and evolutionary
+    diversification. Its origins are ancient and difficult to date precisely.
+  representative_organisms:
+  - Early eukaryotes
+  date:
+    value: 1.0
+    unit: billion-years-ago
+    qualifier: more-than; exact timing uncertain
+- id: event-018
+  title: Cryogenian global glaciations occur
+  description: Earth experiences extreme glaciations, including episodes often described as Snowball Earth.
+    These environmental changes reshape habitats and ecosystems.
+  representative_organisms:
+  - Microorganisms
+  - early eukaryotes
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 720–635
+- id: event-019
+  title: Early animal lineages emerge
+  description: Animals evolve from ancestral eukaryotic lineages. The precise timing and relationships
+    among the earliest animal groups remain under investigation.
+  representative_organisms:
+  - Early animal relatives
+  - possible early sponges
+  date:
+    value: 600
+    unit: million-years-ago
+    qualifier: before; exact timing debated
+- id: event-020
+  title: Early sponges and other simple animals diversify
+  description: Early animals develop multicellular bodies with specialized cells, feeding systems and
+    responses to their environments.
+  representative_organisms:
+  - Sponges and other early animal lineages
+  date:
+    value: 600
+    unit: million-years-ago
+    qualifier: onward
+- id: event-021
+  title: Ediacaran biota diversify
+  description: Large and diverse organisms appear in marine environments. Many have unusual body forms,
+    and their evolutionary relationships are still debated.
+  representative_organisms:
+  - Dickinsonia
+  - Charnia
+  - Spriggina
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 575–539
+- id: event-022
+  title: Early animal body plans diversify
+  description: Different animal lineages develop distinct body organizations, movement patterns and feeding
+    strategies.
+  representative_organisms:
+  - Ediacaran animals
+  - early bilaterians
+  date:
+    unit: million-years-ago
+    qualifier: especially during Ediacaran
+    range: 575–539
+- id: event-023
+  title: Early nervous systems evolve
+  description: Neurons and nerve-like signaling systems emerge in animal evolution. The origin and evolutionary
+    history of nervous systems remain debated, and different animal lineages have different neural organizations.
+  representative_organisms:
+  - Cnidarians
+  - comb jellies
+  - other early animal lineages
+  date:
+    qualifier: exact timing uncertain; established in early animal lineages
+- id: event-024
+  title: Early bilateral animals diversify
+  description: Animals with distinct front and rear ends and left-right body organization become increasingly
+    diverse. Directional movement and more specialized sensory structures become important in many lineages.
+  representative_organisms:
+  - Early bilaterians and descendants
+  date:
+    value: 539
+    unit: million-years-ago
+    qualifier: before and during Cambrian; major diversification around this date
+- id: event-025
+  title: The Cambrian explosion
+  description: Many major animal groups become prominent in the fossil record over a relatively short
+    geological interval. This is a major diversification, not the sudden appearance of all animal life.
+  representative_organisms:
+  - Trilobites
+  - Anomalocaris
+  - Opabinia
+  - Hallucigenia
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 539–520
+- id: event-026
+  title: Predation and complex ecological interactions expand
+  description: Predator-prey relationships become increasingly important, influencing body armor, movement,
+    sensory systems and behavior.
+  representative_organisms:
+  - Anomalocaris
+  - trilobites
+  - other marine animals
+  date:
+    value: 539
+    unit: million-years-ago
+    qualifier: Cambrian onward
+- id: event-027
+  title: Early vertebrates emerge
+  description: Animals with a vertebral column or its evolutionary precursors appear. Their body organization
+    includes a more centralized nervous system and a distinct head region.
+  representative_organisms:
+  - Haikouichthys
+  - Myllokunmingia
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 520–500
+- id: event-028
+  title: Fish diversify
+  description: Vertebrate fish lineages diversify in aquatic environments, developing different body forms,
+    sensory capabilities and movement strategies.
+  representative_organisms:
+  - Jawless fish
+  - early jawed fish
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 500–420
+- id: event-029
+  title: Jaws evolve in vertebrates
+  description: Jaws develop from structures associated with the ancestral gill arches, transforming feeding
+    strategies and contributing to vertebrate diversification.
+  representative_organisms:
+  - Early jawed fish
+  - placoderms
+  - early sharks
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 430–420
+- id: event-030
+  title: Bony fish diversify
+  description: Bony vertebrates become increasingly diverse. Their descendants eventually include the
+    major lineages of ray-finned and lobe-finned fish.
+  representative_organisms:
+  - Early bony fish
+  date:
+    value: 420
+    unit: million-years-ago
+    qualifier: onward
+- id: event-031
+  title: Early forests develop on land
+  description: Plants evolve increasingly complex structures, including vascular tissues, enabling taller
+    growth and the development of terrestrial ecosystems.
+  representative_organisms:
+  - Early vascular plants
+  - lycophytes
+  - early forests
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 420–360
+- id: event-032
+  title: Arthropods establish complex terrestrial ecosystems
+  description: Invertebrates expand onto land, developing adaptations for movement, feeding and respiration
+    outside aquatic environments.
+  representative_organisms:
+  - Early insects
+  - millipedes
+  - arachnids
+  date:
+    value: 430
+    unit: million-years-ago
+    qualifier: onward
+- id: event-033
+  title: Lobe-finned fish diversify
+  description: Lobe-finned fishes develop robust paired fins supported by internal bones and muscles.
+    Some lineages eventually give rise to tetrapods.
+  representative_organisms:
+  - Eusthenopteron
+  - other sarcopterygians
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 390–380
+- id: event-034
+  title: Fish-like tetrapodomorphs explore shallow-water environments
+  description: Some lobe-finned vertebrates develop features useful for supporting their bodies in shallow
+    water and moving through complex aquatic habitats.
+  representative_organisms:
+  - Tiktaalik and related tetrapodomorphs
+  date:
+    value: 375
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-035
+  title: The first tetrapods emerge
+  description: Vertebrates with limbs and digits evolve from aquatic ancestors. Early forms remain strongly
+    associated with water.
+  representative_organisms:
+  - Acanthostega
+  - Ichthyostega
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 375–360
+- id: event-036
+  title: Tetrapods diversify in terrestrial environments
+  description: Descendants of early tetrapods increasingly exploit land habitats, developing new forms
+    of locomotion, feeding and sensory adaptation.
+  representative_organisms:
+  - Early tetrapods and amphibian-line relatives
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 360–340
+- id: event-037
+  title: The first amniotes emerge
+  description: Vertebrates evolve the amniotic egg and other reproductive adaptations that reduce dependence
+    on water for reproduction. This lineage gives rise to reptiles, birds and mammals.
+  representative_organisms:
+  - Early amniotes, including Hylonomus
+  date:
+    value: 320
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-038
+  title: Amniote lineages diversify
+  description: Amniotes split into major evolutionary branches, including synapsids and sauropsids, which
+    later give rise to mammals and reptiles, respectively.
+  representative_organisms:
+  - Early synapsids
+  - early sauropsids
+  date:
+    value: 320
+    unit: million-years-ago
+    qualifier: onward
+- id: event-039
+  title: Early synapsids diversify
+  description: The lineage leading toward mammals develops distinctive skull and jaw characteristics,
+    alongside changes in feeding and physiology.
+  representative_organisms:
+  - Early synapsids, including Dimetrodon
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 310–270
+- id: event-040
+  title: The Permian-Triassic mass extinction
+  description: The largest known mass extinction dramatically reshapes terrestrial and marine ecosystems,
+    opening ecological opportunities for surviving lineages.
+  representative_organisms:
+  - Surviving synapsids
+  - reptiles
+  - marine organisms
+  date:
+    value: 252
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-041
+  title: Early dinosaurs emerge
+  description: Dinosaurs evolve within the archosaur lineage and begin diversifying in terrestrial ecosystems.
+  representative_organisms:
+  - Early dinosaurs, including Coelophysis
+  date:
+    value: 233
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-042
+  title: Early mammaliaforms emerge
+  description: Small mammal-line relatives develop increasingly mammal-like features, including changes
+    in jaws, teeth and hearing.
+  representative_organisms:
+  - Morganucodon
+  - other early mammaliaforms
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 225–200
+- id: event-043
+  title: Mammalian characteristics become established
+  description: Mammal-line evolution includes the development of specialized teeth, differentiated middle-ear
+    bones, hair and other defining characteristics. These features emerge across an extended evolutionary
+    history.
+  representative_organisms:
+  - Early mammaliaforms and mammals
+  date:
+    unit: million-years-ago
+    qualifier: Late Triassic to Jurassic; approximate range
+    range: 220–160
+- id: event-044
+  title: Dinosaurs diversify and dominate terrestrial ecosystems
+  description: Dinosaurs diversify into many ecological roles, becoming dominant large terrestrial vertebrates
+    in numerous environments.
+  representative_organisms:
+  - Coelophysis
+  - Stegosaurus
+  - Triceratops
+  - Tyrannosaurus rex
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 230–66
+- id: event-045
+  title: Early birds evolve from theropod dinosaurs
+  description: Birds emerge from feathered theropod dinosaur lineages. Flight-related adaptations evolve
+    over an extended period.
+  representative_organisms:
+  - Archaeopteryx
+  - other early avialans
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 160–150
+- id: event-046
+  title: Flowering plants emerge
+  description: Angiosperms evolve and diversify, eventually transforming terrestrial ecosystems and creating
+    new ecological relationships with insects and other animals.
+  representative_organisms:
+  - Early flowering plants
+  date:
+    unit: million-years-ago
+    qualifier: by; approximate range
+    range: 140–130
+- id: event-047
+  title: Mammals diversify alongside dinosaurs
+  description: Mammals occupy a variety of ecological niches, including small-bodied, nocturnal and specialized
+    forms.
+  representative_organisms:
+  - Early mammals and mammaliaforms
+  date:
+    qualifier: Jurassic and Cretaceous periods
+- id: event-048
+  title: Non-avian dinosaurs go extinct
+  description: A major asteroid impact contributes to a mass extinction that eliminates non-avian dinosaurs
+    and many other organisms. Birds survive as the only living dinosaur lineage.
+  representative_organisms:
+  - Non-avian dinosaurs
+  - surviving birds and mammals
+  date:
+    value: 66
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-049
+  title: Mammals undergo major diversification
+  description: Following the Cretaceous-Paleogene extinction, mammals expand into many ecological roles
+    and diversify across terrestrial, aquatic and aerial environments.
+  representative_organisms:
+  - Early primates
+  - horses
+  - whales
+  - elephants
+  - carnivorans
+  date:
+    value: 66
+    unit: million-years-ago
+    qualifier: onward
+- id: event-050
+  title: Early primates emerge
+  description: Early primates develop combinations of grasping hands and feet, visual adaptations and
+    other characteristics associated with life in arboreal environments.
+  representative_organisms:
+  - Teilhardina and other early primates
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 56–55
+- id: event-051
+  title: Early primates diversify
+  description: Primates develop varied locomotor strategies, diets and sensory adaptations across different
+    habitats.
+  representative_organisms:
+  - Early monkeys
+  - tarsier relatives
+  - other primates
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 55–35
+- id: event-052
+  title: Early apes emerge and diversify
+  description: Ape lineages develop distinctive anatomical and locomotor characteristics. Their evolutionary
+    history includes many extinct branches.
+  representative_organisms:
+  - Proconsul and other Miocene apes
+  date:
+    value: 23
+    unit: million-years-ago
+    qualifier: onward
+- id: event-053
+  title: Great ape lineages diversify
+  description: The evolutionary branches leading to modern great apes become increasingly distinct over
+    the Miocene.
+  representative_organisms:
+  - Early relatives of orangutans, gorillas, chimpanzees and humans
+  date:
+    unit: million-years-ago
+    qualifier: onward
+    range: 20–10
+- id: event-054
+  title: Human and chimpanzee lineages diverge
+  description: The ancestral populations leading to humans and chimpanzees separate. This is a population-level
+    evolutionary divergence, not a split between two individual animals.
+  representative_organisms:
+  - Ancestral African apes
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 7–6
+- id: event-055
+  title: Early hominins develop bipedal characteristics
+  description: Some early hominin lineages show evidence of adaptations associated with upright posture
+    and bipedal movement. The extent and frequency of bipedality vary among species.
+  representative_organisms:
+  - Sahelanthropus
+  - Orrorin
+  - Ardipithecus
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 7–4.4
+- id: event-056
+  title: Habitual bipedalism becomes established
+  description: Upright walking becomes a regular form of locomotion in some hominin lineages, accompanied
+    by changes in the pelvis, legs, feet and spine.
+  representative_organisms:
+  - Australopithecus, including A. afarensis
+  date:
+    unit: million-years-ago
+    qualifier: strong evidence from this interval
+    range: 4.2–3.7
+- id: event-057
+  title: Early hominins diversify
+  description: Several hominin species coexist and evolve different anatomical and ecological adaptations.
+    Human evolution is characterized by multiple branches, not a single straight lineage.
+  representative_organisms:
+  - Australopithecus
+  - Paranthropus
+  - other hominins
+  date:
+    unit: million-years-ago
+    qualifier: range
+    range: 4–2
+- id: event-058
+  title: Earliest known stone tools are produced
+  description: Hominins produce deliberately shaped stone tools, demonstrating early forms of material
+    manipulation and toolmaking. The makers are not known with certainty and may predate Homo.
+  representative_organisms:
+  - Unknown hominin toolmakers
+  - Lomekwi 3 tools
+  date:
+    value: 3.3
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-059
+  title: Genus Homo emerges
+  description: Early members of the genus Homo appear, with changes in anatomy, diet, brain size and behavior.
+  representative_organisms:
+  - Early Homo populations
+  date:
+    value: 2.8
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-060
+  title: Oldowan stone-tool technology develops
+  description: A recognizable stone-tool tradition spreads, involving repeated production of flakes and
+    cores for cutting and processing materials.
+  representative_organisms:
+  - Early Homo and possibly other hominins
+  date:
+    value: 2.6
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-061
+  title: Homo erectus emerges
+  description: Homo erectus develops a more human-like body plan, with adaptations for efficient long-distance
+    walking and possibly running.
+  representative_organisms:
+  - Homo erectus
+  date:
+    value: 1.9
+    unit: million-years-ago
+    qualifier: approximately
+- id: event-062
+  title: Homo erectus expands beyond Africa
+  description: Early human populations spread into parts of Eurasia, demonstrating the ability to adapt
+    to different environments and travel across large distances.
+  representative_organisms:
+  - Homo erectus and closely related populations
+  date:
+    value: 1.9
+    unit: million-years-ago
+    qualifier: from this date
+- id: event-063
+  title: Acheulean tool technology develops
+  description: More standardized stone tools, including hand axes, become widespread. Their production
+    involves more complex sequences of actions and skilled manipulation.
+  representative_organisms:
+  - Homo erectus and other Homo populations
+  date:
+    value: 1.76
+    unit: million-years-ago
+    qualifier: from this date
+- id: event-064
+  title: Human brain size and organization evolve
+  description: Different Homo lineages show changes in brain size and organization over time. Brain evolution
+    is gradual and variable rather than a single sudden event.
+  representative_organisms:
+  - Homo erectus
+  - Homo heidelbergensis
+  - other Homo populations
+  date:
+    value: 2
+    unit: million-years-ago
+    qualifier: onward
+- id: event-065
+  title: Evidence of controlled fire use appears
+  description: Archaeological evidence suggests some early human populations controlled fire. The timing
+    and frequency of habitual fire use remain debated.
+  representative_organisms:
+  - Early Homo populations
+  date:
+    value: 1
+    unit: million-years-ago
+    qualifier: evidence by this date; earlier claims debated
+- id: event-066
+  title: Fire use becomes increasingly important
+  description: More regular use of fire provides warmth, protection and new ways to process food, potentially
+    changing social life and daily activity.
+  representative_organisms:
+  - Later Homo populations
+  date:
+    value: 400000
+    unit: years-ago
+    qualifier: onward; timing varies by region
+- id: event-067
+  title: Neanderthals and other archaic humans diversify
+  description: Different human lineages evolve in Africa and Eurasia, adapting to distinct environments
+    and developing complex behaviors.
+  representative_organisms:
+  - Neanderthals
+  - Denisovans
+  - other archaic Homo populations
+  date:
+    value: 400000
+    unit: years-ago
+    qualifier: onward
+- id: event-068
+  title: Homo sapiens emerges in Africa
+  description: Anatomically recognizable Homo sapiens populations appear in Africa. Modern human characteristics
+    develop through a complex population history.
+  representative_organisms:
+  - Early Homo sapiens
+  date:
+    value: 300000
+    unit: years-ago
+    qualifier: approximately
+- id: event-069
+  title: Early symbolic and complex cultural behaviors develop
+  description: Evidence of pigments, ornaments, engravings and other behaviors suggests increasingly complex
+    symbolic expression. These behaviors emerge gradually and are not exclusive to one sudden cultural
+    revolution.
+  representative_organisms:
+  - Homo sapiens
+  - some evidence from Neanderthals
+  date:
+    value: 160000
+    unit: years-ago
+    qualifier: at-least; onward
+- id: event-070
+  title: Homo sapiens expands beyond Africa
+  description: Human populations spread into Eurasia and eventually other continents, interacting and
+    sometimes interbreeding with archaic human populations.
+  representative_organisms:
+  - Homo sapiens
+  - Neanderthals
+  - Denisovans
+  date:
+    unit: years-ago
+    qualifier: major expansions; earlier dispersals also occurred
+    range: 70000–50000
+- id: event-071
+  title: Complex language and cultural transmission develop
+  description: Human communication and cultural learning support the accumulation and transmission of
+    increasingly complex knowledge. The origins of language are difficult to establish archaeologically.
+  representative_organisms:
+  - Homo sapiens
+  date:
+    qualifier: gradual development; exact timing unknown
+- id: event-072
+  title: Upper Paleolithic technologies diversify
+  description: Tools, ornaments, art and specialized technologies become increasingly diverse in many
+    regions. Knowledge and skills are transmitted across generations.
+  representative_organisms:
+  - Homo sapiens
+  date:
+    value: 50000
+    unit: years-ago
+    qualifier: onward; regional variation
+- id: event-073
+  title: Humans settle in diverse environments
+  description: Human populations adapt to a wide range of environments, including deserts, forests, islands
+    and high-latitude regions.
+  representative_organisms:
+  - Homo sapiens
+  date:
+    qualifier: tens of thousands of years ago onward
+- id: event-074
+  title: Agriculture emerges independently in different regions
+  description: Humans begin domesticating plants and animals and developing more settled ways of life.
+    This transition occurs at different times in different regions.
+  representative_organisms:
+  - Humans
+  - early domesticated plants and animals
+  date:
+    value: 12000
+    unit: years-ago
+    qualifier: from this date
+- id: event-075
+  title: Permanent settlements and villages expand
+  description: More settled communities develop, supporting population growth, specialized activities
+    and new forms of social organization.
+  representative_organisms:
+  - Early agricultural communities
+  date:
+    unit: years-ago
+    qualifier: onward
+    range: 12000–8000
+- id: event-076
+  title: Animal domestication expands
+  description: Humans selectively breed animals for food, labor, transport and companionship, creating
+    long-term relationships between human societies and other species.
+  representative_organisms:
+  - Dogs
+  - sheep
+  - goats
+  - cattle
+  - pigs
+  date:
+    value: 15000
+    unit: years-ago
+    qualifier: dogs earlier than 15,000 years ago; several livestock species around 11,000 years ago
+- id: event-077
+  title: Early cities and complex societies emerge
+  description: Population concentration, specialized labor, trade and administration contribute to the
+    emergence of cities and early states.
+  representative_organisms:
+  - Early urban human societies
+  date:
+    unit: years-ago
+    qualifier: range
+    range: 6000–5000
+- id: event-078
+  title: Writing systems emerge
+  description: Humans develop systems for recording information, supporting administration, communication
+    and the accumulation of knowledge beyond individual memory.
+  representative_organisms:
+  - Early Mesopotamian and Egyptian societies
+  date:
+    value: 3400–3200
+    unit: BCE
+    qualifier: range
+- id: event-079
+  title: Mathematics and formal knowledge systems develop
+  description: Mathematical practices and systematic methods of recording, measuring and reasoning develop
+    across different civilizations.
+  representative_organisms:
+  - Mesopotamian
+  - Egyptian
+  - Indian
+  - Chinese
+  - Greek and other scholars
+  date:
+    qualifier: ancient history onward
+- id: event-080
+  title: Philosophy and formal reasoning develop
+  description: Different intellectual traditions develop systematic approaches to logic, knowledge, nature
+    and human reasoning.
+  representative_organisms:
+  - Ancient philosophers and scholars across civilizations
+  date:
+    qualifier: ancient history onward
+- id: event-081
+  title: Scientific methods gradually develop
+  description: Observation, experimentation, measurement and mathematical description become increasingly
+    systematic across different intellectual traditions.
+  representative_organisms:
+  - Scholars and scientists across civilizations
+  date:
+    qualifier: ancient history onward; major transformations during 16th–17th centuries
+- id: event-082
+  title: The Scientific Revolution
+  description: New approaches to observation, experimentation and mathematical modeling transform the
+    study of nature.
+  representative_organisms:
+  - Copernicus
+  - Galileo
+  - Kepler
+  - Newton and other scientists
+  date:
+    value: 16th–17th
+    unit: centuries
+    qualifier: range
+- id: event-083
+  title: Foundations of modern mathematics and logic develop
+  description: Advances in algebra, calculus, formal logic and mathematical foundations provide tools
+    for describing complex systems and computation.
+  representative_organisms:
+  - Leibniz
+  - Boole
+  - Frege
+  - Cantor
+  - Hilbert and others
+  date:
+    value: 17th–early 20th
+    unit: centuries
+    qualifier: range
+- id: event-084
+  title: Mechanical computation is explored
+  description: Inventors and mathematicians design machines intended to perform arithmetic and general-purpose
+    calculations.
+  representative_organisms:
+  - Pascal
+  - Leibniz
+  - Charles Babbage
+  - Ada Lovelace
+  date:
+    value: 17th–19th
+    unit: centuries
+    qualifier: range
+- id: event-085
+  title: Foundations of information theory and computation develop
+  description: Formal models of computation and information establish theoretical foundations for modern
+    computers.
+  representative_organisms:
+  - Alan Turing
+  - Claude Shannon and other mathematicians
+  date:
+    value: 1930s–1940s
+    unit: CE
+    qualifier: range
+- id: event-086
+  title: Mathematical models of artificial neurons emerge
+  description: Researchers propose simplified mathematical models of neurons and explore how networks
+    of artificial neurons might process information.
+  representative_organisms:
+  - Warren McCulloch
+  - Walter Pitts and other researchers
+  date:
+    value: '1943'
+    unit: CE
+    qualifier: year
+- id: event-087
+  title: Early theories of learning through neural connections develop
+  description: Donald Hebb proposes a theory of how changes in connections between neurons may support
+    learning.
+  representative_organisms:
+  - Donald Hebb and early neural-network researchers
+  date:
+    value: '1949'
+    unit: CE
+    qualifier: year
+- id: event-088
+  title: The Turing Test is proposed
+  description: Alan Turing introduces the imitation game as a way to discuss whether a machine can exhibit
+    behavior indistinguishable from human conversation.
+  representative_organisms:
+  - Alan Turing
+  date:
+    value: '1950'
+    unit: CE
+    qualifier: year
+- id: event-089
+  title: Artificial Intelligence becomes a formal research field
+  description: The Dartmouth Summer Research Project helps establish artificial intelligence as a named
+    research field.
+  representative_organisms:
+  - John McCarthy
+  - Marvin Minsky
+  - Claude Shannon
+  - Nathaniel Rochester and others
+  date:
+    value: '1956'
+    unit: CE
+    qualifier: year
+- id: event-090
+  title: Early symbolic AI systems develop
+  description: Researchers build programs that use symbols, rules and search procedures to solve problems
+    and perform logical reasoning.
+  representative_organisms:
+  - Logic Theorist
+  - General Problem Solver and other early AI systems
+  date:
+    value: 1950s–1960s
+    unit: CE
+    qualifier: range
+- id: event-091
+  title: Perceptrons and early machine learning develop
+  description: Artificial neural networks begin learning simple patterns from examples, providing an early
+    approach to machine learning.
+  representative_organisms:
+  - Frank Rosenblatt and perceptron researchers
+  date:
+    value: 1957–1958
+    unit: CE
+    qualifier: onward
+- id: event-092
+  title: Search and game-playing AI advance
+  description: AI researchers develop search strategies and evaluation methods for games and structured
+    problem-solving tasks.
+  representative_organisms:
+  - Early chess and game-playing programs
+  date:
+    value: 1950s–1970s
+    unit: CE
+    qualifier: range
+- id: event-093
+  title: Expert systems emerge
+  description: Systems encode specialized human knowledge as rules and use inference mechanisms to solve
+    problems in specific domains.
+  representative_organisms:
+  - DENDRAL
+  - MYCIN and other expert systems
+  date:
+    value: 1960s–1980s
+    unit: CE
+    qualifier: range
+- id: event-094
+  title: Neural-network research faces limitations and setbacks
+  description: Limitations of early neural networks, combined with research and funding trends, contribute
+    to periods of reduced interest in connectionist approaches.
+  representative_organisms:
+  - Perceptrons and early neural-network systems
+  date:
+    value: late 1960s–1970s
+    unit: CE
+    qualifier: range
+- id: event-095
+  title: Backpropagation advances multilayer neural networks
+  description: Backpropagation becomes an influential method for training multilayer neural networks by
+    adjusting their internal parameters.
+  representative_organisms:
+  - Neural-network researchers, including Rumelhart
+  - Hinton
+  - Williams
+  date:
+    value: 1980s
+    unit: CE
+    qualifier: influential publication in 1986
+- id: event-096
+  title: Convolutional neural networks develop
+  description: Neural networks designed to process spatial patterns become increasingly important for
+    image recognition and other visual tasks.
+  representative_organisms:
+  - LeNet and other CNN systems
+  date:
+    value: 1980s–1990s
+    unit: CE
+    qualifier: range
+- id: event-097
+  title: Recurrent neural networks and LSTM develop
+  description: Neural networks designed to process sequences evolve, with LSTM addressing some limitations
+    of learning long-range dependencies.
+  representative_organisms:
+  - RNNs
+  - Long Short-Term Memory networks
+  date:
+    value: 1980s–1990s
+    unit: CE
+    qualifier: LSTM introduced in 1997
+- id: event-098
+  title: Statistical machine learning expands
+  description: Probabilistic methods, statistical learning theory and kernel methods become influential
+    approaches to learning from data.
+  representative_organisms:
+  - Support vector machines
+  - Bayesian networks and other statistical models
+  date:
+    value: 1990s–2000s
+    unit: CE
+    qualifier: range
+- id: event-099
+  title: Deep learning research advances
+  description: Researchers develop methods for training deeper neural networks and learning increasingly
+    complex representations.
+  representative_organisms:
+  - Deep belief networks and other deep neural architectures
+  date:
+    value: '2006'
+    unit: CE
+    qualifier: onward
+- id: event-100
+  title: Large-scale deep learning achieves major breakthroughs
+  description: Increased computing power, data availability and improved training methods lead to major
+    advances in deep neural networks.
+  representative_organisms:
+  - AlexNet and other deep CNNs
+  date:
+    value: '2012'
+    unit: CE
+    qualifier: onward
+- id: event-101
+  title: Generative adversarial networks are introduced
+  description: Two neural networks are trained in competition, creating a new approach to generative modeling.
+  representative_organisms:
+  - GANs
+  date:
+    value: '2014'
+    unit: CE
+    qualifier: year
+- id: event-102
+  title: Deep reinforcement learning achieves major results
+  description: Systems combine deep neural networks with reinforcement learning to learn complex behaviors
+    through interaction and feedback.
+  representative_organisms:
+  - DeepMind Atari agents
+  - AlphaGo
+  date:
+    value: 2013–2016
+    unit: CE
+    qualifier: range
+- id: event-103
+  title: The Transformer architecture is introduced
+  description: The Transformer uses attention mechanisms to process sequences and becomes a foundational
+    architecture for many modern AI systems.
+  representative_organisms:
+  - Transformer models
+  date:
+    value: '2017'
+    unit: CE
+    qualifier: year
+- id: event-104
+  title: Large language models scale
+  description: Increasing model size, training data and computing resources lead to powerful language
+    models with increasingly broad capabilities.
+  representative_organisms:
+  - GPT
+  - BERT and other large language models
+  date:
+    value: '2018'
+    unit: CE
+    qualifier: onward
+- id: event-105
+  title: Diffusion models advance generative image synthesis
+  description: Diffusion-based methods become a major approach to generating images and other forms of
+    data.
+  representative_organisms:
+  - Denoising diffusion models and image-generation systems
+  date:
+    value: '2020'
+    unit: CE
+    qualifier: onward
+- id: event-106
+  title: Multimodal AI systems advance
+  description: Models increasingly process and generate combinations of text, images, audio and other
+    modalities.
+  representative_organisms:
+  - Multimodal foundation models
+  date:
+    value: 2020s
+    unit: CE
+    qualifier: decade
+- id: event-107
+  title: Conversational generative AI becomes widely accessible
+  description: ChatGPT and other conversational AI systems bring large language models to a broad public
+    audience.
+  representative_organisms:
+  - ChatGPT and other conversational AI products
+  date:
+    value: '2022'
+    unit: CE
+    qualifier: onward
+- id: event-108
+  title: AI agents and tool-using systems advance
+  description: AI systems increasingly combine language models with external tools, planning, memory and
+    multi-step task execution.
+  representative_organisms:
+  - Tool-using language models and AI agents
+  date:
+    value: '2023'
+    unit: CE
+    qualifier: onward
+interpretation_notes:
+- Dates are not equally certain. Geological dates may be well established, while the origins of life,
+  nervous systems, language and some behavioral capabilities remain uncertain.
+- An event is not necessarily a single moment. Many evolutionary transitions occurred gradually across
+  populations and millions of years.
+- Representative organisms are examples, not necessarily direct ancestors. Some are close relatives or
+  illustrative members of a broader lineage.
+- Evolution is branching. Extinct lineages, parallel adaptations and independent evolutionary origins
+  are important parts of the history.
+- Intelligence is not a single trait. Sensing, movement, learning, memory, planning, social behavior and
+  language evolved in different forms and at different times.
+- The AI section records humanity's attempts to understand and recreate aspects of intelligence; it is
+  not the final stage of biological evolution.
+guiding_principle: First, understand what happened in the natural world. Then discover how intelligence
+  emerged from it. Finally, explore how humans recreate intelligence artificially.
