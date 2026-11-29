@@ -50,11 +50,11 @@ export function parseYear(value: unknown): Year | null {
 export function formatYear({ year, approximate, uncertain }: Year): string {
   const tilde = approximate ? "~" : "";
   const q = uncertain ? "?" : "";
-  const ago = -year;
-  if (ago >= 1e9) return `${tilde}${+(ago / 1e9).toFixed(2)} billion years ago${q}`;
-  if (ago >= 1e6) return `${tilde}${+(ago / 1e6).toFixed(2)} million years ago${q}`;
-  if (ago >= 1e4) return `${tilde}${ago.toLocaleString("en-US")} years ago${q}`;
-  return year < 0 ? `${tilde}${ago} BCE${q}` : `${tilde}${year} CE${q}`;
+  const bp = 1950 - year; // years before 1950, the convention used for "years ago" dates
+  if (bp >= 1e9) return `${tilde}${+(bp / 1e9).toFixed(2)} billion years ago${q}`;
+  if (bp >= 1e6) return `${tilde}${+(bp / 1e6).toFixed(2)} million years ago${q}`;
+  if (bp >= 1.2e4) return `${tilde}${bp.toLocaleString("en-US")} years ago${q}`;
+  return year < 0 ? `${tilde}${-year} BCE${q}` : `${tilde}${year} CE${q}`;
 }
 
 export const eventsPath = new URL("../events.yaml", import.meta.url);

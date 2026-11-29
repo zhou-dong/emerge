@@ -10,6 +10,9 @@
 #              ?   uncertain: the date itself is doubtful or disputed, e.g. ?1450
 #              ?~  both, e.g. ?~-4200000000
 #            no prefix means the year is exact
+#            Dates given as years ago are converted with 1950 as the base for events
+#            younger than about 100,000 years, so 12,000 years ago is about -10000. For
+#            older events the offset is smaller than the uncertainty and is ignored.
 #   end      optional, same format. Only for an event's real duration, such as a
 #            glaciation or a period of development. NOT for "we are not sure when":
 #            put the range of estimates in `note` and use the ? prefix instead.
@@ -46,6 +49,7 @@
   title: The Moon forms
   summary: A giant impact, likely involving a Mars-sized body, produces debris that eventually forms the Moon.
   start: ~-4500000000
+  note: age estimates range from about 4.43 to 4.51 billion years
   source: Canup & Asphaug, Nature 412, 2001
 
 - id: early-crust-forms
@@ -59,7 +63,7 @@
   title: Early oceans develop
   summary: Water accumulates on Earth's surface, creating aquatic environments that may have supported the chemistry associated with the origin of life.
   start: ?~-4400000000
-  note: zircons show liquid-water evidence from about 4.4 billion years ago; widespread oceans by about 4.0 billion years ago
+  note: zircons show liquid-water evidence from about 4.4 billion years ago
   source: Wilde et al., Nature 409, 2001
 
 - id: last-universal-common-ancestor
@@ -73,8 +77,8 @@
 - id: earliest-known-life
   title: The earliest known life appears
   summary: The earliest evidence of life is found in ancient rocks. The first organisms were microscopic and likely simple cells. How life began remains unknown.
-  start: ~-3500000000
-  note: at least this old; some microfossil claims are contested and chemical evidence may be older
+  start: ~-3430000000
+  note: the Strelley Pool stromatolites are about 3.43 billion years old; older claims, such as 3.7 billion years at Isua, are contested
   examples: [Early microorganisms, stromatolite-building microbial communities]
   source: Allwood et al., Nature 441, 2006
 
@@ -89,8 +93,8 @@
 - id: oxygenic-photosynthesis
   title: Oxygen-producing photosynthesis evolves
   summary: Cyanobacteria and their ancestors develop oxygenic photosynthesis, releasing oxygen as a by-product.
-  start: ?~-2400000000
-  note: by this date; geochemical evidence suggests it may be much earlier
+  start: ?~-2950000000
+  note: Planavsky et al. report geochemical evidence from about 2.95 billion years ago; the Great Oxidation Event follows at about 2.4 billion
   examples: [Cyanobacteria]
   source: Planavsky et al., Nature Geoscience 7, 2014
 
@@ -121,18 +125,18 @@
 - id: multicellularity-evolves
   title: Multicellularity evolves independently
   summary: Multiple eukaryotic lineages evolve multicellular organization, with cells cooperating and becoming specialized. It arises independently in different groups and diversifies over time.
-  start: ?~-1200000000
-  note: at least this old; multiple independent origins and earlier fossil claims
+  start: ?~-1560000000
+  note: multicellular eukaryotes about 1.56 billion years old are known (Zhu et al. 2016); multiple independent origins are reviewed by Grosberg & Strathmann 2007
   examples: [Multicellular algae and other eukaryotes]
-  source: Grosberg & Strathmann, Annual Review of Ecology, Evolution, and Systematics 38, 2007
+  source: Zhu et al., Nature Communications 7, 2016
 
 - id: sexual-reproduction
   title: Sexual reproduction becomes established in eukaryotes
   summary: Sexual reproduction and genetic recombination contribute to genetic variation and evolutionary diversification.
   start: ?~-1050000000
-  note: earliest fossil evidence (Bangiomorpha); the origin is ancient and hard to date
+  note: Bangiomorpha was first dated to about 1.2 billion years ago (Butterfield 2000) and later re-dated to about 1.05 billion; the origin of sex is probably older
   examples: [Bangiomorpha, early eukaryotes]
-  source: Butterfield, Paleobiology 26, 2000
+  source: Gibson et al., Geology 46, 2018  # VERIFY
 
 - id: cryogenian-glaciations
   title: Cryogenian global glaciations occur
@@ -146,7 +150,7 @@
   title: Early animal lineages emerge
   summary: Animals evolve from ancestral eukaryotic lineages and develop multicellular bodies with specialized cells. Early sponges and other simple animals diversify.
   start: ?~-600000000
-  note: timing and relationships among the earliest groups debated
+  note: molecular clocks place the divergence of the main animal groups in the Cryogenian, many tens of millions of years before the first fossils (Erwin et al. 2011); timing and relationships debated
   examples: [Early sponges, early animal relatives]
   source: Erwin et al., Science 334, 2011
 
@@ -154,7 +158,7 @@
   title: Early nervous systems evolve
   summary: Neurons and nerve-like signaling systems emerge in animal evolution. Different animal lineages have different neural organizations.
   start: ?~-600000000
-  note: origin debated, including whether nervous systems evolved once or more than once
+  note: origin debated, including whether nervous systems evolved once or more than once; Moroz et al. 2014 argue that ctenophore nervous systems evolved independently but give no date, so this date follows early-animals
   examples: [Cnidarians, comb jellies]
   source: Moroz et al., Nature 510, 2014
 
@@ -193,15 +197,15 @@
   title: Jaws evolve in vertebrates
   summary: Jaws develop from structures associated with the ancestral gill arches, transforming feeding strategies and contributing to vertebrate diversification.
   start: ~-430000000
-  note: dated to about 430 to 420 million years ago; earlier fossil teeth have been reported
+  note: Entelognathus shows jaws by about 419 million years ago (Zhu et al. 2013); the oldest jawed-vertebrate teeth, from Qianodus, are about 439 million years old (Andreev et al. 2022)
   examples: [Early jawed fish, placoderms, early sharks]
   source: Zhu et al., Nature 502, 2013
 
 - id: arthropods-colonize-land
-  title: Arthropods establish complex terrestrial ecosystems
-  summary: Invertebrates expand onto land, developing adaptations for movement, feeding and respiration outside aquatic environments.
-  start: ~-430000000
-  note: the age of Pneumodesmus is disputed, about 428 million years old (Wilson & Anderson 2004) versus about 414 million (Suarez et al. 2017)
+  title: Arthropods move onto land
+  summary: Arthropods expand onto land, developing adaptations for movement, feeding and respiration outside aquatic environments.
+  start: ?~-430000000
+  note: the age of Pneumodesmus is disputed, about 428 million years old (Wilson & Anderson 2004) or about 414 million (Suarez et al. 2017), and Wellman et al. 2023 argue for the older age
   examples: [Pneumodesmus, early insects, arachnids]
   source: Wilson & Anderson, Journal of Paleontology 78, 2004
 
@@ -212,13 +216,13 @@
   examples: [Guiyu, early bony fish]
   source: Zhu et al., Nature 458, 2009
 
-- id: early-forests
-  title: Early forests develop on land
-  summary: Plants evolve vascular tissues and taller growth, enabling the development of terrestrial ecosystems and the first forests.
-  start: ~-420000000
-  end: ~-360000000
-  examples: [Early vascular plants, lycophytes, Gilboa trees]
-  source: Stein et al., Nature 446, 2007
+- id: first-tetrapods
+  title: The first tetrapods emerge
+  summary: Vertebrates with limbs and digits evolve from aquatic ancestors. Early forms remain strongly associated with water, and tetrapods then diversify on land.
+  start: ?~-395000000
+  note: trackways from Poland date to about 395 million years ago (Niedzwiedzki et al. 2010), though their identification is contested; the oldest tetrapod body fossils are about 375 to 360 million years old
+  examples: [Acanthostega, Ichthyostega]
+  source: Niedzwiedzki et al., Nature 463, 2010
 
 - id: lobe-finned-fish
   title: Lobe-finned fish diversify
@@ -228,6 +232,15 @@
   examples: [Eusthenopteron, other sarcopterygians]
   source: Jarvik, Basic Structure and Evolution of Vertebrates, 1980  # VERIFY
 
+- id: early-forests
+  title: Early forests develop on land
+  summary: Plants evolve vascular tissues and taller growth, enabling the development of terrestrial ecosystems and the first forests.
+  start: ~-385000000
+  end: ~-360000000
+  note: the Gilboa forest is about 385 million years old (Stein et al. 2007); the first vascular plants appear by about 420 million years ago
+  examples: [Early vascular plants, lycophytes, Gilboa trees]
+  source: Stein et al., Nature 446, 2007
+
 - id: tiktaalik
   title: Fish-like tetrapodomorphs explore shallow water
   summary: Lobe-finned vertebrates such as Tiktaalik develop features for supporting their bodies in shallow water and moving through complex aquatic habitats.
@@ -235,27 +248,19 @@
   examples: [Tiktaalik]
   source: Daeschler, Shubin & Jenkins, Nature 440, 2006
 
-- id: first-tetrapods
-  title: The first tetrapods emerge
-  summary: Vertebrates with limbs and digits evolve from aquatic ancestors. Early forms remain strongly associated with water, and tetrapods then diversify on land.
-  start: ~-375000000
-  note: fossils date to about 375 to 360 million years ago; trackways from Poland suggest tetrapods may be about 395 million years old
-  examples: [Acanthostega, Ichthyostega]
-  source: Niedzwiedzki et al., Nature 463, 2010
-
 - id: first-amniotes
   title: The first amniotes emerge
   summary: Vertebrates evolve the amniotic egg and other reproductive adaptations that reduce dependence on water. This lineage gives rise to reptiles, birds and mammals.
-  start: ~-320000000
-  note: Hylonomus sets a minimum age of about 312 million years; the soft maximum is about 330 million
+  start: ?~-320000000
+  note: Hylonomus sets a minimum age of about 312 million years (Benton & Donoghue 2007); Long et al. 2025 interpret Australian trackways as a crown amniote 35 to 40 million years older, though the trackmaker is contested
   examples: [Hylonomus]
   source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007  # VERIFY
 
 - id: synapsid-sauropsid-split
   title: Amniotes split into synapsid and sauropsid lineages
   summary: Amniotes divide into synapsids, which later give rise to mammals, and sauropsids, which give rise to reptiles and birds. Early synapsids diversify.
-  start: ~-320000000
-  note: minimum age about 312 million years and soft maximum about 330 million, the same node as the origin of amniotes
+  start: ?~-320000000
+  note: minimum age about 312 million years (Benton & Donoghue 2007), the same node as the origin of amniotes; Long et al. 2025 suggest a much older origin, though their trackmaker is contested
   examples: [Early synapsids, Dimetrodon, early sauropsids]
   source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007  # VERIFY
 
@@ -277,9 +282,10 @@
 - id: early-dinosaurs
   title: Early dinosaurs emerge
   summary: Dinosaurs evolve within the archosaur lineage and begin diversifying in terrestrial ecosystems.
-  start: ~-233000000
+  start: ~-231000000
+  note: the Ischigualasto beds that yield Eoraptor (Sereno et al. 1993) are about 231 to 229 million years old; older dinosauromorphs are debated
   examples: [Eoraptor, Herrerasaurus]
-  source: Sereno et al., Nature 361, 1993
+  source: Martinez et al., Science 331, 2011  # VERIFY
 
 - id: early-mammaliaforms
   title: Early mammaliaforms emerge
@@ -300,8 +306,8 @@
 - id: early-birds
   title: Early birds evolve from theropod dinosaurs
   summary: Birds emerge from feathered theropod dinosaur lineages. Flight-related adaptations evolve over an extended period.
-  start: ~-160000000
-  note: earliest bird-line fossils date to about 160 to 150 million years ago
+  start: ?~-160000000
+  note: Archaeopteryx's place as the earliest bird is debated, and Xu et al. 2011 place it among deinonychosaurs; earliest bird-line fossils date to about 160 to 150 million years ago
   examples: [Archaeopteryx, other early avialans]
   source: Xu et al., Nature 475, 2011
 
@@ -309,9 +315,9 @@
   title: Flowering plants emerge
   summary: Angiosperms evolve and diversify, eventually transforming terrestrial ecosystems and creating new relationships with insects and other animals.
   start: ~-140000000
-  note: earliest pollen and fossils date to about 140 to 130 million years ago; the origin may be earlier
+  note: monosulcate pollen first appears in the Valanginian, about 140 to 133 million years ago; molecular dating often gives Triassic or Jurassic origins, and Triassic angiosperm-like pollen has been reported (Hochuli & Feist-Burkhardt 2013)
   examples: [Early flowering plants]
-  source: Hochuli & Feist-Burkhardt, Frontiers in Plant Science 4, 2013  # VERIFY: the cited paper reports Triassic pollen, not this date
+  source: Coiro, Doyle & Hilton, New Phytologist 223, 2019
 
 - id: cretaceous-paleogene-extinction
   title: Non-avian dinosaurs go extinct
@@ -321,8 +327,8 @@
   source: Schulte et al., Science 327, 2010
 
 - id: mammal-radiation
-  title: Mammals undergo major diversification
-  summary: After the Cretaceous-Paleogene extinction, mammals expand into many ecological roles across terrestrial, aquatic and aerial environments.
+  title: Placental mammals diversify after the extinction
+  summary: After the Cretaceous-Paleogene extinction, placental mammals expand into many ecological roles across terrestrial, aquatic and aerial environments.
   start: ~-66000000
   examples: [Horses, whales, elephants, carnivorans]
   source: O'Leary et al., Science 339, 2013
@@ -331,7 +337,7 @@
   title: Early primates emerge
   summary: Early primates develop grasping hands and feet, visual adaptations and other traits associated with life in trees, then diversify into varied habitats and diets.
   start: ~-56000000
-  note: earliest fossils date to about 56 to 55 million years ago
+  note: Teilhardina, about 55.5 million years ago, is among the earliest euprimates; the stem primate Purgatorius is about 66 million years old (Wilson Mantilla et al. 2021)
   examples: [Teilhardina, early monkeys, tarsier relatives]
   source: Smith, Rose & Gingerich, PNAS 103, 2006
 
@@ -339,38 +345,39 @@
   title: Corvids and parrots evolve advanced cognition
   summary: Several bird lineages, notably corvids and parrots, evolve large forebrains and flexible behavior, including tool use and planning. Their neural organization differs from the mammalian cortex, so this intelligence evolves independently of primate intelligence.
   start: ?~-55000000
-  note: bird lineages diversify over about 55 to 10 million years ago; when advanced cognition evolved is uncertain
+  note: Emery & Clayton 2004 support the convergent evolution of corvid and ape intelligence but give no date; the start is the approximate start of bird lineage diversification, and when advanced cognition evolved is uncertain
   examples: [Crows, ravens, jays, parrots]
   source: Emery & Clayton, Science 306, 2004
 
 - id: early-apes
   title: Early apes emerge and diversify
-  summary: Ape lineages develop distinctive anatomical and locomotor traits. Branches leading to modern great apes become distinct over the Miocene, alongside many extinct lineages.
-  start: ~-23000000
-  examples: [Proconsul, other Miocene apes]
-  source: Begun, The Real Planet of the Apes, 2016  # VERIFY
+  summary: Ape lineages develop distinctive anatomical and locomotor traits. The oldest known fossil ape, Rukwapithecus, is about 25 million years old, and branches leading to modern great apes become distinct over the Miocene alongside many extinct lineages.
+  start: ~-25000000
+  examples: [Rukwapithecus, Proconsul, other Miocene apes]
+  source: Stevens et al., Nature 497, 2013
 
 - id: human-chimp-divergence
   title: Human and chimpanzee lineages diverge
   summary: The ancestral populations leading to humans and chimpanzees separate. This is a population-level divergence, not a split between two individuals.
   start: ~-7000000
-  note: estimates range from about 7 to 6 million years ago
+  note: estimates range from about 7 to 6 million years ago; Patterson et al. place the final split at less than 6.3 million years ago after a period of hybridization
   examples: [Ancestral African apes]
   source: Patterson et al., Nature 441, 2006
 
 - id: early-hominin-bipedalism
   title: Early hominins develop bipedal characteristics
   summary: Some early hominin lineages show adaptations for upright posture and bipedal movement. The extent of bipedality varies among species.
-  start: ~-7000000
+  start: ?~-7000000
   end: ~-4400000
+  note: bipedality of the earliest candidates, such as Sahelanthropus, is debated; Brunet et al. 2002 describe the skull and do not themselves establish bipedality
   examples: [Sahelanthropus, Orrorin, Ardipithecus]
   source: Brunet et al., Nature 418, 2002
 
 - id: habitual-bipedalism
   title: Habitual bipedalism becomes established
   summary: Upright walking becomes a regular form of locomotion in some hominin lineages, with changes in the pelvis, legs, feet and spine.
-  start: ~-4200000
-  note: the strongest evidence dates to about 4.2 to 3.7 million years ago
+  start: ~-3600000
+  note: the Laetoli footprints are about 3.6 million years old (Leakey & Hay 1979); skeletal evidence for upright walking in Australopithecus anamensis goes back to about 4.2 million years ago
   examples: [Australopithecus afarensis]
   source: Leakey & Hay, Nature 278, 1979
 
@@ -405,8 +412,9 @@
   title: Homo erectus expands beyond Africa
   summary: Early human populations spread into parts of Eurasia, showing the ability to adapt to different environments and travel large distances.
   start: ~-1850000
+  note: Dmanisi is dated to 1.85 to 1.78 million years ago; stone tools from Shangchen, China, are about 2.1 million years old (Zhu et al. 2018), though no fossils are associated with them
   examples: [Homo erectus, Dmanisi hominins]
-  source: Gabunia et al., Science 288, 2000
+  source: Ferring et al., PNAS 108, 2011
 
 - id: acheulean-handaxes
   title: Earliest Acheulean handaxes
@@ -424,8 +432,8 @@
   source: Berna et al., PNAS 109, 2012
 
 - id: controlled-fire-gesher
-  title: Earliest evidence of controlled fire use
-  summary: Burned flint and wood at Gesher Benot Ya'aqov, Israel, indicate repeated use of fire.
+  title: Evidence of repeated fire use at Gesher Benot Ya'aqov
+  summary: Burned flint and wood at Gesher Benot Ya'aqov, Israel, are suggestive of the control and repeated use of fire by about 790,000 years ago.
   start: ~-790000
   source: Goren-Inbar et al., Science 304, 2004
 
@@ -433,6 +441,7 @@
   title: Neanderthals and other archaic humans diversify
   summary: Different human lineages evolve in Africa and Eurasia, adapting to distinct environments and developing complex behaviors.
   start: ~-400000
+  note: genetic evidence shows the Neanderthal and Denisovan lineages had already split by about 430,000 years ago (Meyer et al. 2016)
   examples: [Neanderthals, Denisovans, other archaic Homo populations]
   source: Meyer et al., Nature 531, 2016
 
@@ -440,12 +449,13 @@
   title: Earliest known Homo sapiens fossils
   summary: Fossils and tools from Jebel Irhoud, Morocco, push back the origin of our species. Modern characteristics develop through a complex population history.
   start: ~-315000
+  note: assigned to early Homo sapiens, with a mix of modern facial and more archaic braincase features
   examples: [Early Homo sapiens]
   source: Hublin et al., Nature 546, 2017
 
 - id: early-symbolic-behavior
   title: Early symbolic and complex cultural behaviors develop
-  summary: Pigments, ornaments, engravings and other behaviors suggest increasingly complex symbolic expression. These behaviors emerge gradually and are not tied to one sudden cultural revolution.
+  summary: Pigment use by about 164,000 years ago, and later ornaments and engravings, suggest increasingly complex symbolic expression. These behaviors emerge gradually and are not tied to one sudden cultural revolution.
   start: ~-160000
   note: at least this old; some evidence from Neanderthals
   examples: [Homo sapiens, Neanderthals]
@@ -455,51 +465,53 @@
   title: Complex language and cultural transmission develop
   summary: Human communication and cultural learning support the accumulation and transmission of increasingly complex knowledge. When language emerged is hard to establish archaeologically.
   start: ?~-100000
-  note: highly uncertain; proposals range from several hundred thousand to about fifty thousand years ago, and Berwick et al. argue for within the past 100,000 years
+  note: highly uncertain; Berwick et al. argue for roughly 100,000 years ago, while other proposals are much older or younger
   examples: [Homo sapiens]
   source: Berwick et al., Trends in Cognitive Sciences 17, 2013  # VERIFY
 
 - id: blombos-engraved-ochre
   title: Engraved ochre at Blombos Cave
   summary: Deliberate abstract engravings on ochre are among the earliest evidence of symbolic behavior.
-  start: ~-77000
+  start: ~-75000
   source: Henshilwood et al., Science 295, 2002
 
 - id: sapiens-leaves-africa
   title: Homo sapiens expands beyond Africa
   summary: Human populations spread into Eurasia and eventually other continents, interacting and sometimes interbreeding with archaic human populations.
-  start: ~-70000
-  end: ~-50000
+  start: ~-68000
+  end: ~-48000
   note: major expansions; earlier dispersals also occurred
   examples: [Homo sapiens, Neanderthals, Denisovans]
-  source: Nielsen et al., Nature 541, 2017
+  source: Nielsen et al., Nature 541, 2017  # VERIFY
+
+- id: sulawesi-figurative-art
+  title: Oldest dated narrative cave art in Sulawesi
+  summary: A painted scene of a pig and human-like figures at Leang Karampuang, Sulawesi, has a minimum age of 51,200 years. It is interpreted as a narrative scene.
+  start: ~-49200
+  note: minimum age, so the painting is at least this old; the earlier Tedongnge pig is at least 45,500 years old (Brumm et al. 2021); a hand stencil on Muna Island, Sulawesi, is at least 67,800 years old but is not figurative
+  source: Oktaviana et al., Nature 631, 2024
 
 - id: upper-paleolithic-technologies
   title: Upper Paleolithic technologies diversify
   summary: Tools, ornaments, art and specialized technologies become increasingly diverse in many regions, and skills are transmitted across generations.
-  start: ~-50000
-  note: regional variation; an abrupt change is contested because modern behaviors appear earlier in Africa
+  start: ~-48000
+  note: regional variation; Klein argues for an abrupt change around this time, but others contest it because modern behaviors appear earlier in Africa
   examples: [Homo sapiens]
   source: Klein, The Human Career, 2009  # VERIFY
-
-- id: sulawesi-figurative-art
-  title: Earliest dated figurative cave art
-  summary: A painted warty pig in Leang Tedongnge, Sulawesi, is at least 45,500 years old.
-  start: ~-45500
-  source: Brumm et al., Science Advances 7, 2021
 
 - id: animal-domestication
   title: Animal domestication expands
   summary: Humans selectively breed animals for food, labor, transport and companionship, creating long-term relationships between human societies and other species.
-  start: ~-15000
-  note: dogs at least this old; several livestock species around 11,000 years ago
+  start: ?~-13000
+  note: dogs are at least about 15,000 years old and possibly much older; several livestock species were domesticated about 11,000 years ago; Frantz et al. date the split between East and West Eurasian dog lineages to about 14,000 to 6,400 years ago
   examples: [Dogs, sheep, goats, cattle, pigs]
-  source: Frantz et al., Science 352, 2016
+  source: Frantz et al., Science 352, 2016  # VERIFY
 
 - id: agriculture-emerges
   title: Agriculture emerges independently in different regions
   summary: Humans begin domesticating plants and animals and developing settled ways of life, with villages supporting population growth and new forms of social organization. Timing differs by region.
-  start: ~-12000
+  start: ~-10000
+  note: about 12,000 years ago; Zeder 2008 covers the Mediterranean basin only, and independent origins elsewhere, such as in China and the Americas, are documented separately
   examples: [Early domesticated plants and animals, early agricultural communities]
   source: Zeder, PNAS 105, 2008
 
@@ -520,9 +532,9 @@
 - id: alphabet
   title: The alphabet develops
   summary: Writing based on a small set of symbols for individual sounds emerges from earlier scripts, making literacy easier to learn and spread. Phoenician and Greek alphabets descend from this development.
-  start: ~-1900
+  start: ?~-1900
   end: ~-1050
-  note: from the earliest alphabetic inscriptions to the Phoenician alphabet
+  note: Darnell et al. date the Wadi el-Hol inscriptions to the late Middle Kingdom, about 1850 to 1700 BCE, with an invention around 1900 BCE proposed; the Phoenician alphabet is from about 1050 BCE
   examples: [Early Semitic-speaking communities, Phoenicians, Greeks]
   source: Darnell et al., Annual of the American Schools of Oriental Research 59, 2005  # VERIFY
 
@@ -530,6 +542,7 @@
   title: Plimpton 322 tablet
   summary: A Babylonian clay tablet lists Pythagorean triples, evidence of advanced mathematics.
   start: ~-1800
+  note: its purpose is debated; some historians read it as a teaching table, not a list of Pythagorean triples
   source: Neugebauer & Sachs, Mathematical Cuneiform Texts, 1945
 
 - id: plato-academy
@@ -540,7 +553,7 @@
 
 - id: aristotle-syllogistic-logic
   title: Aristotle formalizes logic
-  summary: The Prior Analytics sets out syllogistic reasoning, the first formal system of logic.
+  summary: The Prior Analytics sets out syllogistic reasoning, the first formal system of logic in the Western tradition.
   start: ~-350
   source: Aristotle, Prior Analytics
 
@@ -562,23 +575,24 @@
   summary: New approaches to observation, experimentation and mathematical modeling transform the study of nature.
   start: ~1543
   end: ~1687
-  note: conventional bounds, from Copernicus to Newton
+  note: conventional bounds, from Copernicus to Newton; historians dispute whether it was a single coherent event
   examples: [Copernicus, Galileo, Kepler, Newton]
   source: Shapin, The Scientific Revolution, 1996
+
+- id: mechanical-computation
+  title: Mechanical computation is explored
+  summary: Inventors and mathematicians design machines intended to perform arithmetic and general-purpose calculations.
+  start: ~1623
+  end: ~1843
+  note: Schickard built a calculating clock in 1623, earlier than Pascal's machine of 1642
+  examples: [Wilhelm Schickard, Pascal, Leibniz, Charles Babbage, Ada Lovelace]
+  source: Swade, The Cogwheel Brain, 2000  # VERIFY
 
 - id: descartes-discourse-on-method
   title: Descartes publishes Discourse on Method
   summary: Argues for reason as the basis of knowledge and frames the mind-body distinction.
   start: 1637
   source: Descartes, Discours de la méthode, 1637
-
-- id: mechanical-computation
-  title: Mechanical computation is explored
-  summary: Inventors and mathematicians design machines intended to perform arithmetic and general-purpose calculations.
-  start: ~1642
-  end: ~1843
-  examples: [Pascal, Leibniz, Charles Babbage, Ada Lovelace]
-  source: Swade, The Cogwheel Brain, 2000  # VERIFY
 
 - id: newton-principia
   title: Newton publishes Principia
@@ -604,6 +618,7 @@
   title: Broca links a brain region to speech
   summary: Studying the patient "Tan", Broca ties articulate speech to the left frontal lobe. It is an early demonstration that specific mental functions depend on specific brain regions.
   start: 1861
+  note: Marc Dax reported similar observations in 1836, which is the usual priority caveat
   examples: [Paul Broca, Louis Victor Leborgne]
   source: Broca, Bulletin de la Société d'anthropologie de Paris, 1861
 
@@ -620,19 +635,19 @@
   source: Frege, Begriffsschrift, 1879
 
 - id: wundt-psychology-lab
-  title: Wundt founds the first psychology laboratory
-  summary: The Leipzig lab begins experimental psychology as a discipline separate from philosophy.
+  title: Wundt founds an experimental psychology laboratory at Leipzig
+  summary: The Leipzig lab, usually counted as the first dedicated psychology research laboratory, begins experimental psychology as a discipline separate from philosophy.
   start: 1879
+  note: William James opened a demonstration laboratory at Harvard around 1875, and the university officially recognized the Leipzig lab only in 1883
   source: Boring, A History of Experimental Psychology, 1929
 
 - id: neuron-doctrine
   title: The neuron doctrine establishes neurons as the units of the nervous system
   summary: Santiago Ramón y Cajal, using Camillo Golgi's staining method, shows that the nervous system is made of separate nerve cells. Wilhelm von Waldeyer-Hartz names them neurons in 1891.
   start: 1888
-  end: 1891
-  note: Cajal's 1888 article on bird cerebellum is the earliest statement; Waldeyer names the neuron in 1891; Golgi and Cajal share the 1906 Nobel Prize while disagreeing about this view
+  note: Cajal's 1888 article on bird cerebellum is an early statement; Waldeyer coined the term neuron in 1891; Golgi and Cajal share the 1906 Nobel Prize while disagreeing about this view
   examples: [Santiago Ramón y Cajal, Camillo Golgi, Wilhelm von Waldeyer-Hartz]
-  source: Waldeyer, Deutsche Medizinische Wochenschrift 17, 1891
+  source: Ramon y Cajal, Revista Trimestral de Histologia Normal y Patologica 1, 1888  # VERIFY
 
 - id: spearman-general-intelligence
   title: Spearman proposes general intelligence (g)
@@ -644,6 +659,7 @@
   title: Binet and Simon publish the first practical intelligence test
   summary: A scale for measuring children's mental level, the ancestor of modern IQ tests.
   start: 1905
+  note: the volume is dated 1904 on its own record; 1905 is the conventional date
   source: Binet & Simon, L'Année psychologique 11, 1905
 
 - id: iq-score-introduced
@@ -662,7 +678,7 @@
 
 - id: piaget-origins-of-intelligence
   title: Piaget publishes The Origins of Intelligence in Children
-  summary: Describes intelligence as developing through stages in childhood.
+  summary: Describes how intelligence develops during infancy, in stages.
   start: 1936
   source: Piaget, La naissance de l'intelligence chez l'enfant, 1936
 
@@ -684,6 +700,7 @@
   title: The transistor is invented
   summary: John Bardeen and Walter Brattain demonstrate the first working transistor at Bell Labs, working with William Shockley's group. Transistors replace vacuum tubes and make small, fast, low-power computers possible.
   start: 1947
+  note: the first working device was demonstrated in December 1947; the cited paper was published in 1948
   examples: [John Bardeen, Walter Brattain, William Shockley]
   source: Bardeen & Brattain, Physical Review 74, 1948
 
@@ -697,6 +714,7 @@
   title: Hebb publishes The Organization of Behavior
   summary: Proposes that connections strengthen with joint activity, a basis for learning.
   start: 1949
+  note: Hebb described the general idea as an old one
   source: Hebb, The Organization of Behavior, 1949
 
 - id: turing-computing-machinery
@@ -707,13 +725,13 @@
 
 - id: dartmouth-workshop
   title: Dartmouth summer workshop on artificial intelligence
-  summary: McCarthy, Minsky, Rochester and Shannon bring researchers together and the term "artificial intelligence" is adopted.
+  summary: McCarthy, Minsky, Rochester and Shannon propose the workshop in 1955, and the term artificial intelligence is coined in that proposal. The workshop runs in the summer of 1956.
   start: 1956
   source: McCarthy et al., A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, 1955
 
 - id: miller-magical-number-seven
   title: Miller publishes "The Magical Number Seven, Plus or Minus Two"
-  summary: Short-term memory capacity is shown to be limited, an early cognitive-science result.
+  summary: Miller argues that immediate memory is limited by the number of chunks, roughly seven, rather than by the amount of information.
   start: 1956
   source: Miller, Psychological Review 63, 1956
 
@@ -721,7 +739,7 @@
   title: The cognitive revolution reshapes the study of the mind
   summary: Psychology, linguistics, computer science and neuroscience converge on the idea that the mind can be studied as an information-processing system, moving psychology beyond strict behaviorism. A 1956 symposium at MIT is often cited as a starting point.
   start: 1956
-  note: the shift runs from the mid-1950s through the 1960s
+  note: the shift runs from the mid-1950s through the 1960s; whether it was a sudden revolution or a gradual shift is debated
   examples: [George Miller, Noam Chomsky, Allen Newell, Herbert Simon]
   source: Miller, Trends in Cognitive Sciences 7, 2003
 
@@ -735,7 +753,7 @@
 
 - id: chomsky-syntactic-structures
   title: Chomsky publishes Syntactic Structures
-  summary: Argues language rests on innate formal structure, shifting linguistics and psychology.
+  summary: Argues for an autonomous formal theory of syntax built on transformational rules, shifting linguistics and psychology.
   start: 1957
   source: Chomsky, Syntactic Structures, 1957
 
@@ -747,7 +765,7 @@
 
 - id: hubel-wiesel-visual-cortex
   title: Hubel and Wiesel record from visual cortex neurons
-  summary: Neurons respond to oriented edges, revealing hierarchical visual processing.
+  summary: Neurons in the cat visual cortex respond to oriented edges of light, a first step toward understanding how the visual system detects features.
   start: 1959
   source: Hubel & Wiesel, Journal of Physiology 148, 1959
 
@@ -757,7 +775,7 @@
   start: ~1965
   note: from DENDRAL in the mid-1960s, widely used through the 1980s
   examples: [DENDRAL, MYCIN]
-  source: Lindsay et al., Applications of Artificial Intelligence for Organic Chemistry, 1980  # VERIFY
+  source: Lindsay et al., Applications of Artificial Intelligence for Organic Chemistry, 1980
 
 - id: neural-network-setbacks
   title: Neural-network research faces limitations and setbacks
@@ -771,12 +789,13 @@
   summary: ARPANET sends its first message in 1969. TCP/IP is adopted in 1983, and the World Wide Web is created at CERN between 1989 and 1991, connecting computers into a global system for sharing information.
   start: 1969
   examples: [ARPANET, TCP/IP, World Wide Web]
-  source: Leiner et al., ACM SIGCOMM Computer Communication Review 39, 2009  # VERIFY
+  source: Leiner et al., ACM SIGCOMM Computer Communication Review 39, 2009
 
 - id: flynn-effect
   title: Flynn documents rising IQ scores
-  summary: Average IQ test scores increased across generations in many countries during the 20th century.
+  summary: Average IQ test scores in the United States rose substantially from 1932 to 1978.
   start: 1984
+  note: Flynn's 1987 paper extends the finding to 14 nations
   source: Flynn, Psychological Bulletin 95, 1984
 
 - id: backpropagation-paper
@@ -830,6 +849,7 @@
   summary: Systems combine deep neural networks with reinforcement learning to learn complex behaviors through interaction and feedback.
   start: 2013
   end: 2016
+  note: begins with the December 2013 arXiv preprint on Atari; the Nature paper appeared in 2015; ends with AlphaGo in 2016
   examples: [DeepMind Atari agents, AlphaGo]
   source: Mnih et al., Nature 518, 2015
 
@@ -852,8 +872,8 @@
   source: Vaswani et al., NeurIPS 2017
 
 - id: large-language-models
-  title: Large language models scale
-  summary: Increasing model size, training data and computing resources lead to language models with increasingly broad capabilities.
+  title: Large pretrained language models emerge
+  summary: Pretraining on large amounts of unlabeled text and then fine-tuning becomes the standard approach for language models. Later models scale this up in size, data and computing resources.
   start: 2018
   examples: [GPT, BERT]
   source: Radford et al., Improving Language Understanding by Generative Pre-Training, OpenAI, 2018
@@ -872,9 +892,9 @@
   source: OpenAI, "Introducing ChatGPT", 2022
 
 - id: language-model-agents
-  title: Language models become tool-using agents
+  title: Language models are combined with reasoning and tool use
   summary: Systems combine language models with reasoning, external tools and multi-step action, as in the ReAct approach.
   start: 2022
-  note: arXiv preprint in October 2022; presented at ICLR 2023
+  note: arXiv preprint in October 2022; presented at ICLR 2023; related earlier and parallel work includes WebGPT (2021) and MRKL (2022)
   examples: [ReAct, tool-using language models]
   source: Yao et al., ICLR 2023

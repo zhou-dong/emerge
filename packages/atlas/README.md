@@ -33,4 +33,5 @@ pnpm --filter @emerge/atlas print      # human-readable list
 - Position in the list is the index. No index number is stored, so events can be inserted or removed freely.
 - `id` is a stable slug. Curated timelines reference events by `id`, never by position.
 - The list is ordered by `start`. The validator enforces this.
+- `start` is a calendar year. Dates given as years ago are converted with 1950 as the base for events younger than about 100,000 years. For older events the offset is smaller than the uncertainty and is ignored.
 - A trailing `# VERIFY` on a source means it was written from memory and needs checking.
