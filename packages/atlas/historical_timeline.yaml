@@ -16,6 +16,28 @@ date_conventions:
   note: Dates are represented as strings when they are ranges or descriptive estimates. Values are numeric
     when a single approximate magnitude is useful.
 events:
+- id: big-bang
+  title: The universe begins with the Big Bang
+  description: The observable universe expands from an extremely hot, dense early state. Over time it
+    cools, and the first atoms, stars and galaxies form.
+  representative_organisms:
+  - The early universe
+  - no known life
+  date:
+    value: 13.8
+    unit: billion-years-ago
+    qualifier: approximately
+- id: sun-and-solar-system-form
+  title: The Sun and Solar System form
+  description: A collapsing cloud of gas and dust forms the Sun and a surrounding disk, from which the
+    planets, moons and asteroids accrete.
+  representative_organisms:
+  - The young Sun and its protoplanetary disk
+  - no known life
+  date:
+    value: 4.57
+    unit: billion-years-ago
+    qualifier: approximately
 - id: event-001
   title: Earth forms
   description: Earth forms through accretion of material orbiting the young Sun. Its early surface is
@@ -67,6 +89,17 @@ events:
   - prebiotic chemical systems
   date:
     qualifier: before earliest confirmed life; timing uncertain
+- id: last-universal-common-ancestor
+  title: The last universal common ancestor lives
+  description: All living cells descend from a common ancestral population, often called LUCA. It is
+    inferred from genes shared across life today, not from fossils, and estimates of when it lived vary
+    widely.
+  representative_organisms:
+  - Inferred ancestral population of Bacteria and Archaea
+  date:
+    unit: billion-years-ago
+    qualifier: inferred from genetics; estimates vary widely
+    range: 4.2–3.5
 - id: event-006
   title: The earliest known life appears
   description: The earliest evidence of life is found in ancient rocks. The first organisms were microscopic
@@ -429,6 +462,19 @@ events:
     unit: million-years-ago
     qualifier: range
     range: 310–270
+- id: cephalopod-intelligence
+  title: Cephalopods evolve complex brains
+  description: Coleoid cephalopods such as octopuses, squid and cuttlefish evolve large, centralized
+    nervous systems and flexible behavior. This intelligence evolves independently of vertebrates, from
+    a distant common ancestor with a much simpler nervous system.
+  representative_organisms:
+  - Octopuses
+  - cuttlefish
+  - squid
+  date:
+    value: 300
+    unit: million-years-ago
+    qualifier: coleoid lineage established by roughly this time; timing of complex brains uncertain
 - id: event-040
   title: The Permian-Triassic mass extinction
   description: The largest known mass extinction dramatically reshapes terrestrial and marine ecosystems,
@@ -561,6 +607,20 @@ events:
     unit: million-years-ago
     qualifier: range
     range: 55–35
+- id: bird-intelligence-corvids-parrots
+  title: Corvids and parrots evolve advanced cognition
+  description: Several bird lineages, notably corvids and parrots, evolve large forebrains and flexible
+    behavior, including tool use and planning. Their neural organization differs from the mammalian
+    cortex, so this intelligence evolves independently of primate intelligence.
+  representative_organisms:
+  - Crows
+  - ravens
+  - jays
+  - parrots
+  date:
+    unit: million-years-ago
+    qualifier: lineages diversify over this interval; timing of advanced cognition uncertain
+    range: 55–10
 - id: event-052
   title: Early apes emerge and diversify
   description: Ape lineages develop distinctive anatomical and locomotor characteristics. Their evolutionary
@@ -844,6 +904,19 @@ events:
     value: 3400–3200
     unit: BCE
     qualifier: range
+- id: alphabet
+  title: The alphabet develops
+  description: Writing based on a small set of symbols for individual sounds emerges from earlier
+    scripts, making literacy easier to learn and spread. Later alphabets such as Phoenician and Greek
+    descend from this development.
+  representative_organisms:
+  - Early Semitic-speaking communities
+  - Phoenicians
+  - Greeks
+  date:
+    unit: BCE
+    qualifier: earliest alphabetic inscriptions to the Phoenician alphabet; approximate range
+    range: 1900–1050
 - id: event-079
   title: Mathematics and formal knowledge systems develop
   description: Mathematical practices and systematic methods of recording, measuring and reasoning develop
@@ -872,6 +945,18 @@ events:
   - Scholars and scientists across civilizations
   date:
     qualifier: ancient history onward; major transformations during 16th–17th centuries
+- id: printing-press
+  title: Movable-type printing spreads in Europe
+  description: Johannes Gutenberg develops a printing system using movable metal type in Mainz. Books
+    become much cheaper to produce, accelerating the spread of knowledge. Movable type had been used
+    earlier in East Asia.
+  representative_organisms:
+  - Johannes Gutenberg
+  - early European printers
+  date:
+    value: '1450'
+    unit: CE
+    qualifier: approximately
 - id: event-082
   title: The Scientific Revolution
   description: New approaches to observation, experimentation and mathematical modeling transform the
@@ -912,6 +997,58 @@ events:
     value: 17th–19th
     unit: centuries
     qualifier: range
+- id: darwin-natural-selection
+  title: Darwin publishes the theory of evolution by natural selection
+  description: Charles Darwin publishes On the Origin of Species, arguing that species change over time
+    through natural selection. Alfred Russel Wallace had independently reached a similar idea. The theory
+    later becomes the basis for studying how brains and behavior evolved.
+  representative_organisms:
+  - Charles Darwin
+  - Alfred Russel Wallace
+  date:
+    value: '1859'
+    unit: CE
+    qualifier: year
+- id: broca-language-area
+  title: Broca links a brain region to speech
+  description: Paul Broca reports that damage to part of the left frontal lobe is associated with loss of
+    articulate speech, in a patient known as Tan. It is an early demonstration that specific mental
+    functions depend on specific regions of the brain.
+  representative_organisms:
+  - Paul Broca
+  - the patient Louis Victor Leborgne, known as Tan
+  date:
+    value: '1861'
+    unit: CE
+    qualifier: year
+- id: neuron-doctrine
+  title: The neuron doctrine establishes neurons as the units of the nervous system
+  description: Santiago Ramón y Cajal, using Camillo Golgi's staining method, shows that the nervous
+    system is made of separate nerve cells. Wilhelm von Waldeyer-Hartz names them neurons in 1891. Golgi
+    and Cajal share the 1906 Nobel Prize while disagreeing about this view.
+  representative_organisms:
+  - Santiago Ramón y Cajal
+  - Camillo Golgi
+  - Wilhelm von Waldeyer-Hartz
+  date:
+    unit: CE
+    qualifier: range
+    range: 1888–1891
+- id: intelligence-testing
+  title: Intelligence testing is developed
+  description: Charles Spearman proposes a general factor of intelligence, called g, in 1904. Alfred Binet
+    and Theodore Simon publish the first practical intelligence test in 1905, and the IQ score is
+    introduced and popularized in the following years. The tests become widely used and widely debated.
+  representative_organisms:
+  - Alfred Binet
+  - Theodore Simon
+  - Charles Spearman
+  - William Stern
+  - Lewis Terman
+  date:
+    unit: CE
+    qualifier: range
+    range: 1904–1916
 - id: event-085
   title: Foundations of information theory and computation develop
   description: Formal models of computation and information establish theoretical foundations for modern
@@ -932,6 +1069,32 @@ events:
   - Walter Pitts and other researchers
   date:
     value: '1943'
+    unit: CE
+    qualifier: year
+- id: electronic-computer
+  title: The first general-purpose electronic computers are built
+  description: ENIAC, completed in 1945 and publicly announced in 1946, is one of the first
+    general-purpose electronic digital computers. Stored-program machines follow, such as the Manchester
+    Baby in 1948, making software-based computation practical.
+  representative_organisms:
+  - ENIAC
+  - Manchester Baby
+  - John von Neumann and early computer designers
+  date:
+    value: '1945'
+    unit: CE
+    qualifier: ENIAC completed; stored-program machines follow by 1948
+- id: transistor
+  title: The transistor is invented
+  description: John Bardeen and Walter Brattain demonstrate the first working transistor at Bell Labs,
+    working with William Shockley's group. Transistors replace vacuum tubes and make small, fast,
+    low-power computers possible.
+  representative_organisms:
+  - John Bardeen
+  - Walter Brattain
+  - William Shockley
+  date:
+    value: '1947'
     unit: CE
     qualifier: year
 - id: event-087
@@ -967,6 +1130,20 @@ events:
     value: '1956'
     unit: CE
     qualifier: year
+- id: cognitive-revolution
+  title: The cognitive revolution reshapes the study of the mind
+  description: Psychology, linguistics, computer science and neuroscience converge on the idea that the
+    mind can be studied as an information-processing system. This moves psychology beyond strict
+    behaviorism. A 1956 symposium at MIT is often cited as a starting point.
+  representative_organisms:
+  - George Miller
+  - Noam Chomsky
+  - Allen Newell
+  - Herbert Simon
+  date:
+    value: '1956'
+    unit: CE
+    qualifier: onward; mid-1950s to 1960s
 - id: event-090
   title: Early symbolic AI systems develop
   description: Researchers build programs that use symbols, rules and search procedures to solve problems
@@ -1019,6 +1196,19 @@ events:
     value: late 1960s–1970s
     unit: CE
     qualifier: range
+- id: internet
+  title: The internet emerges
+  description: ARPANET sends its first message in 1969. The TCP/IP protocols are adopted in 1983, and the
+    World Wide Web is created at CERN between 1989 and 1991. Networking connects computers into a global
+    system for sharing information.
+  representative_organisms:
+  - ARPANET
+  - TCP/IP
+  - World Wide Web
+  date:
+    value: '1969'
+    unit: CE
+    qualifier: onward; TCP/IP adopted 1983, World Wide Web 1989–1991
 - id: event-095
   title: Backpropagation advances multilayer neural networks
   description: Backpropagation becomes an influential method for training multilayer neural networks by
