@@ -1,0 +1,614 @@
+# Emergence layer: which Layer 1 events mattered for the emergence of intelligence.
+#
+# This file only interprets. It never repeats or changes facts; those live in foundation.yaml.
+# Entries are in the same order as foundation.yaml. Run `pnpm --filter @emerge/atlas validate`
+# after editing.
+#
+# Fields
+#   event         id of an event in foundation.yaml
+#   track         life | animal | human | science | machine
+#                 independent routes, not one ladder toward humans
+#   capability    sensing | signaling | memory | learning | planning | social |
+#                 language | symbols | tools | computation | energy | body
+#   role          precondition: made the capability possible
+#                 step: the capability itself arose or was advanced
+#                 amplifier: made it grow or spread
+#   basis         consensus | hypothesis | debated
+#   contribution  one line: what this event added
+#   source        citation for the interpretation; required in the end for
+#                 hypothesis and debated entries (the validator counts the missing ones)
+
+- event: last-universal-common-ancestor
+  track: life
+  capability: memory
+  role: precondition
+  basis: consensus
+  contribution: "Heredity and a shared genetic code are the base of all later information processing"
+
+- event: great-oxidation-event
+  track: life
+  capability: energy
+  role: precondition
+  basis: hypothesis
+  contribution: "Oxygen enables high-energy metabolism, but the link to intelligence is indirect"
+
+- event: mitochondria-endosymbiosis
+  track: life
+  capability: energy
+  role: precondition
+  basis: hypothesis
+  contribution: "Energy per gene makes large, complex cells possible (Lane & Martin)"
+
+- event: eukaryotes-emerge
+  track: life
+  capability: signaling
+  role: precondition
+  basis: consensus
+  contribution: "Cytoskeleton, internal compartments and cell signaling underlie neurons"
+
+- event: multicellularity-evolves
+  track: life
+  capability: body
+  role: precondition
+  basis: consensus
+  contribution: "Specialized cells allow dedicated sensing and signaling cells"
+
+- event: nervous-systems-evolve
+  track: animal
+  capability: signaling
+  role: step
+  basis: debated
+  contribution: "First dedicated fast cell-to-cell signaling; single versus multiple origins is debated"
+
+- event: bilaterians-diversify
+  track: animal
+  capability: body
+  role: step
+  basis: hypothesis
+  contribution: "Bilateral body plan goes with head-end concentration of neurons"
+
+- event: cambrian-explosion
+  track: animal
+  capability: sensing
+  role: amplifier
+  basis: debated
+  contribution: "Eyes and predator-prey arms race (Parker's light-switch hypothesis is debated)"
+
+- event: early-vertebrates
+  track: animal
+  capability: body
+  role: step
+  basis: consensus
+  contribution: "Vertebrate brain with its main divisions"
+
+- event: first-image-forming-eyes
+  track: animal
+  capability: sensing
+  role: step
+  basis: consensus
+  contribution: "Detailed image-forming vision"
+
+- event: jaws-evolve
+  track: animal
+  capability: body
+  role: amplifier
+  basis: debated
+  contribution: "Active predation raised demands on sensing and control"
+
+- event: cephalopod-intelligence
+  track: animal
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Large, distributed brain evolved independently of vertebrates"
+
+- event: early-mammaliaforms
+  track: animal
+  capability: sensing
+  role: step
+  basis: hypothesis
+  contribution: "Endothermy, enlarged olfactory and sensory brain regions (Rowe et al.)"
+
+- event: mammaliaform-brain-expansion
+  track: animal
+  capability: sensing
+  role: step
+  basis: hypothesis
+  contribution: "Enlarged neocortex, inferred from endocasts"
+
+- event: early-primates
+  track: animal
+  capability: sensing
+  role: step
+  basis: consensus
+  contribution: "Grasping hands and forward-facing eyes, with relatively larger brains"
+
+- event: bird-intelligence-corvids-parrots
+  track: animal
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Cognition convergent with apes, independent route"
+
+- event: early-apes
+  track: human
+  capability: body
+  role: precondition
+  basis: hypothesis
+  contribution: "Larger brains and flexible locomotion in the ape line"
+
+- event: human-chimp-divergence
+  track: human
+  capability: body
+  role: precondition
+  basis: consensus
+  contribution: "Start of the human lineage"
+
+- event: early-hominin-bipedalism
+  track: human
+  capability: tools
+  role: precondition
+  basis: debated
+  contribution: "Freed hands; bipedalism of earliest candidates is debated"
+
+- event: habitual-bipedalism
+  track: human
+  capability: tools
+  role: precondition
+  basis: consensus
+  contribution: "Upright walking established"
+
+- event: lomekwi-stone-tools
+  track: human
+  capability: tools
+  role: step
+  basis: debated
+  contribution: "Earliest known tools; toolmaker identity debated"
+
+- event: hominin-brain-expansion
+  track: human
+  capability: body
+  role: amplifier
+  basis: consensus
+  contribution: "Larger brains across hominins"
+
+- event: genus-homo
+  track: human
+  capability: body
+  role: precondition
+  basis: hypothesis
+  contribution: "Start of the genus, but no single capability attached"
+
+- event: oldowan-tools-gona
+  track: human
+  capability: tools
+  role: step
+  basis: consensus
+  contribution: "Systematic stone toolmaking"
+
+- event: homo-erectus
+  track: human
+  capability: body
+  role: step
+  basis: consensus
+  contribution: "Larger brain and body, modern proportions"
+
+- event: acheulean-handaxes
+  track: human
+  capability: planning
+  role: step
+  basis: hypothesis
+  contribution: "Shaped, symmetric tools imply planning and social learning"
+
+- event: fire-evidence
+  track: human
+  capability: energy
+  role: amplifier
+  basis: debated
+  contribution: "Cooking may have raised energy for brains (Wrangham); timing disputed"
+
+- event: controlled-fire-gesher
+  track: human
+  capability: energy
+  role: amplifier
+  basis: debated
+  contribution: "Same claim as fire-evidence; keep one or both"
+
+- event: early-symbolic-behavior
+  track: human
+  capability: symbols
+  role: step
+  basis: consensus
+  contribution: "Pigment, ornaments, engraving"
+
+- event: language-origin
+  track: human
+  capability: language
+  role: step
+  basis: debated
+  contribution: "Date and mode highly uncertain"
+
+- event: blombos-engraved-ochre
+  track: human
+  capability: symbols
+  role: step
+  basis: consensus
+  contribution: "Abstract engraving"
+
+- event: neanderthal-cave-art
+  track: human
+  capability: symbols
+  role: step
+  basis: debated
+  contribution: "Minimum ages, attribution contested"
+
+- event: sulawesi-figurative-art
+  track: human
+  capability: symbols
+  role: step
+  basis: consensus
+  contribution: "Narrative figurative art"
+
+- event: upper-paleolithic-technologies
+  track: human
+  capability: tools
+  role: amplifier
+  basis: debated
+  contribution: "Diversified toolkits and cultural accumulation; \"revolution\" is contested"
+
+- event: agriculture-emerges
+  track: human
+  capability: social
+  role: amplifier
+  basis: consensus
+  contribution: "Surplus, sedentism, specialization"
+
+- event: early-cities
+  track: human
+  capability: social
+  role: amplifier
+  basis: consensus
+  contribution: "Institutions and division of labor"
+
+- event: proto-cuneiform-uruk
+  track: human
+  capability: memory
+  role: step
+  basis: consensus
+  contribution: "External memory in writing"
+
+- event: alphabet
+  track: human
+  capability: symbols
+  role: amplifier
+  basis: consensus
+  contribution: "Simpler writing, wider literacy"
+
+- event: aristotle-syllogistic-logic
+  track: science
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "First formal logic, ancestor of mechanized reasoning"
+
+- event: printing-press
+  track: human
+  capability: memory
+  role: amplifier
+  basis: consensus
+  contribution: "Cheap copying of knowledge"
+
+- event: scientific-revolution
+  track: science
+  capability: learning
+  role: amplifier
+  basis: debated
+  contribution: "Method of systematic inquiry; whether a single event is debated"
+
+- event: mechanical-computation
+  track: science
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "Calculation done by machines"
+
+- event: descartes-discourse-on-method
+  track: science
+  capability: learning
+  role: step
+  basis: hypothesis
+  contribution: "Mechanistic view of the body, mind-body question"
+
+- event: boole-laws-of-thought
+  track: science
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "Logic as algebra, basis for digital circuits"
+
+- event: darwin-natural-selection
+  track: science
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Explains how mind evolved"
+
+- event: broca-language-area
+  track: science
+  capability: language
+  role: step
+  basis: consensus
+  contribution: "First link between brain region and function"
+
+- event: frege-begriffsschrift
+  track: science
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "Formal logic notation, precursor to computability"
+
+- event: wundt-psychology-lab
+  track: science
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Experimental study of mind"
+
+- event: neuron-doctrine
+  track: science
+  capability: signaling
+  role: step
+  basis: consensus
+  contribution: "Neuron as the unit of the nervous system"
+
+- event: binet-simon-test
+  track: science
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Measuring intelligence, redundant with IQ"
+
+- event: turing-computable-numbers
+  track: science
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "Defines computation"
+
+- event: piaget-origins-of-intelligence
+  track: science
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Development of intelligence in infancy"
+
+- event: mcculloch-pitts-neuron
+  track: machine
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "First formal neuron model"
+
+- event: electronic-computer
+  track: machine
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "Hardware for running programs"
+
+- event: transistor
+  track: machine
+  capability: computation
+  role: amplifier
+  basis: consensus
+  contribution: "Scaled computing"
+
+- event: shannon-information-theory
+  track: science
+  capability: signaling
+  role: step
+  basis: consensus
+  contribution: "Formal theory of information"
+
+- event: wiener-cybernetics
+  track: science
+  capability: signaling
+  role: step
+  basis: consensus
+  contribution: "Feedback and control in animals and machines"
+
+- event: hebb-organization-of-behavior
+  track: science
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Learning rule for synapses"
+
+- event: turing-computing-machinery
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Frames the question of machine intelligence"
+
+- event: hodgkin-huxley-action-potential
+  track: science
+  capability: signaling
+  role: step
+  basis: consensus
+  contribution: "How nerve impulses work"
+
+- event: dartmouth-workshop
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Founds AI as a field"
+
+- event: miller-magical-number-seven
+  track: science
+  capability: memory
+  role: step
+  basis: consensus
+  contribution: "Limits of working memory"
+
+- event: cognitive-revolution
+  track: science
+  capability: learning
+  role: amplifier
+  basis: debated
+  contribution: "Reframes mind as information processing"
+
+- event: symbolic-ai
+  track: machine
+  capability: planning
+  role: step
+  basis: consensus
+  contribution: "Reasoning programs"
+
+- event: chomsky-syntactic-structures
+  track: science
+  capability: language
+  role: step
+  basis: debated
+  contribution: "Formal theory of syntax, influential and contested"
+
+- event: hm-memory-loss
+  track: science
+  capability: memory
+  role: step
+  basis: consensus
+  contribution: "Hippocampus and memory"
+
+- event: rosenblatt-perceptron
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "First learning neural machine"
+
+- event: hubel-wiesel-visual-cortex
+  track: science
+  capability: sensing
+  role: step
+  basis: consensus
+  contribution: "Feature detection in cortex, inspired CNNs"
+
+- event: expert-systems
+  track: machine
+  capability: memory
+  role: step
+  basis: consensus
+  contribution: "Commercial knowledge-based AI"
+
+- event: neural-network-setbacks
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Limits shaped the later research path"
+
+- event: internet
+  track: machine
+  capability: memory
+  role: amplifier
+  basis: consensus
+  contribution: "Source of data for later training"
+
+- event: backpropagation-paper
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Training multilayer networks"
+
+- event: convolutional-networks
+  track: machine
+  capability: sensing
+  role: step
+  basis: consensus
+  contribution: "Vision networks"
+
+- event: dunbar-social-brain
+  track: science
+  capability: social
+  role: step
+  basis: debated
+  contribution: "Neocortex size and group size"
+
+- event: statistical-machine-learning
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Different route to learning"
+
+- event: deep-blue-beats-kasparov
+  track: machine
+  capability: planning
+  role: step
+  basis: consensus
+  contribution: "Search-based game play"
+
+- event: lstm
+  track: machine
+  capability: memory
+  role: step
+  basis: consensus
+  contribution: "Long-range memory in networks"
+
+- event: deep-learning-revival
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Renewed deep networks"
+
+- event: alexnet
+  track: machine
+  capability: sensing
+  role: step
+  basis: consensus
+  contribution: "Deep vision breakthrough"
+
+- event: deep-reinforcement-learning
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Learning from reward at scale"
+
+- event: alphago-beats-lee-sedol
+  track: machine
+  capability: planning
+  role: step
+  basis: consensus
+  contribution: "Combines search and learning"
+
+- event: transformer-architecture
+  track: machine
+  capability: language
+  role: step
+  basis: consensus
+  contribution: "Architecture of current models"
+
+- event: large-language-models
+  track: machine
+  capability: language
+  role: step
+  basis: consensus
+  contribution: "Pretrained language models"
+
+- event: chatgpt-release
+  track: machine
+  capability: language
+  role: amplifier
+  basis: consensus
+  contribution: "Public access to language models"
+
+- event: language-model-agents
+  track: machine
+  capability: planning
+  role: step
+  basis: consensus
+  contribution: "Models using reasoning and tools"

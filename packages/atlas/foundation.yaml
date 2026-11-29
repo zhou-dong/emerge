@@ -193,6 +193,14 @@
   examples: [Haikouichthys, Myllokunmingia]
   source: Shu et al., Nature 402, 1999
 
+- id: first-image-forming-eyes
+  title: Compound eyes with sophisticated optics are preserved in Cambrian arthropods
+  summary: Fossil arthropods from the Emu Bay Shale in Australia preserve compound eyes with thousands of lenses, showing that advanced image-forming vision had evolved.
+  start: ~-515000000
+  note: eyes of some kind probably appeared earlier, but this is direct evidence of the detailed optics
+  examples: [Redlichiid trilobites, other Cambrian arthropods]
+  source: Lee et al., Nature 474, 2011
+
 - id: jaws-evolve
   title: Jaws evolve in vertebrates
   summary: Jaws develop from structures associated with the ancestral gill arches, transforming feeding strategies and contributing to vertebrate diversification.
@@ -303,6 +311,14 @@
   examples: [Stegosaurus, Triceratops, Tyrannosaurus rex]
   source: Brusatte et al., Earth-Science Reviews 101, 2010
 
+- id: mammaliaform-brain-expansion
+  title: Mammaliaform brains expand, including the neocortex
+  summary: Skull casts of early mammaliaforms show brain size increasing relative to body size, along with enlargement of the olfactory regions, neocortex and cerebellum.
+  start: ?~-200000000
+  note: inferred from skull endocasts, not from preserved brain tissue; Morganucodon and Hadrocodium are Early Jurassic and the increase happened in stages
+  examples: [Morganucodon, Hadrocodium]
+  source: Rowe, Macrini & Luo, Science 332, 2011
+
 - id: early-birds
   title: Early birds evolve from theropod dinosaurs
   summary: Birds emerge from feathered theropod dinosaur lineages. Flight-related adaptations evolve over an extended period.
@@ -386,6 +402,14 @@
   summary: Knapped stone tools at Lomekwi 3, Kenya, predate the genus Homo. The makers are not known with certainty.
   start: ~-3300000
   source: Harmand et al., Nature 521, 2015
+
+- id: hominin-brain-expansion
+  title: Hominin brain size rises gradually
+  summary: Endocranial volume increases across hominin fossils, driven mainly by change within lineages and also by the appearance of larger-brained Homo species.
+  start: ~-3200000
+  end: ~-500000
+  note: the span is the range of fossils analyzed; the increase was strongest within lineages at about 1.7 to 1.4, 1.1 to 0.8 and 0.5 to 0.2 million years ago, and larger-brained Homo appear mostly between about 2.3 and 1.7 million years ago
+  source: Du et al., Proceedings of the Royal Society B 285, 2018
 
 - id: genus-homo
   title: Genus Homo emerges
@@ -483,6 +507,14 @@
   note: major expansions; earlier dispersals also occurred
   examples: [Homo sapiens, Neanderthals, Denisovans]
   source: Nielsen et al., Nature 541, 2017  # VERIFY
+
+- id: neanderthal-cave-art
+  title: Possible Neanderthal cave art in Iberia
+  summary: Uranium-thorium dating of carbonate crusts over paintings at La Pasiega, Maltravieso and Ardales gives minimum ages of at least 64,800 years, which the authors link to Neanderthals.
+  start: ?~-63000
+  note: minimum ages, since the crusts formed over the paintings; the attribution to Neanderthals rests on the dates preceding the arrival of modern humans in Europe and is contested
+  examples: [Neanderthals]
+  source: Hoffmann et al., Science 359, 2018
 
 - id: sulawesi-figurative-art
   title: Oldest dated narrative cave art in Sulawesi
@@ -710,6 +742,12 @@
   start: 1948
   source: Shannon, Bell System Technical Journal 27, 1948
 
+- id: wiener-cybernetics
+  title: Wiener publishes Cybernetics
+  summary: Wiener presents feedback and control as a common framework for communication in animals and machines.
+  start: 1948
+  source: Wiener, Cybernetics, 1948  # VERIFY
+
 - id: hebb-organization-of-behavior
   title: Hebb publishes The Organization of Behavior
   summary: Proposes that connections strengthen with joint activity, a basis for learning.
@@ -722,6 +760,12 @@
   summary: Poses the question "Can machines think?" and proposes the imitation game.
   start: 1950
   source: Turing, Mind 59, 1950
+
+- id: hodgkin-huxley-action-potential
+  title: Hodgkin and Huxley model the action potential
+  summary: A quantitative model of ion currents explains how nerve fibers conduct electrical impulses.
+  start: 1952
+  source: Hodgkin & Huxley, Journal of Physiology 117, 1952  # VERIFY
 
 - id: dartmouth-workshop
   title: Dartmouth summer workshop on artificial intelligence
@@ -756,6 +800,12 @@
   summary: Argues for an autonomous formal theory of syntax built on transformational rules, shifting linguistics and psychology.
   start: 1957
   source: Chomsky, Syntactic Structures, 1957
+
+- id: hm-memory-loss
+  title: Scoville and Milner report memory loss after hippocampal removal
+  summary: Patient H.M. loses the ability to form new long-term memories after bilateral removal of the medial temporal lobes, linking the hippocampus to memory.
+  start: 1957
+  source: Scoville & Milner, Journal of Neurology, Neurosurgery and Psychiatry 20, 1957  # VERIFY
 
 - id: rosenblatt-perceptron
   title: Rosenblatt introduces the perceptron
@@ -810,6 +860,13 @@
   start: 1989
   examples: [LeNet]
   source: LeCun et al., Neural Computation 1, 1989
+
+- id: dunbar-social-brain
+  title: Dunbar links primate neocortex size to social group size
+  summary: Dunbar reports that the relative size of the neocortex across primates correlates with the size of the social group, a basis for the social brain hypothesis.
+  start: 1992
+  note: the causal interpretation is debated
+  source: Dunbar, Journal of Human Evolution 22, 1992  # VERIFY
 
 - id: statistical-machine-learning
   title: Support vector machines advance statistical machine learning
