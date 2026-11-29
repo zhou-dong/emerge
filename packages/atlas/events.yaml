@@ -17,8 +17,9 @@
 #   note     optional hedge, e.g. the range of published estimates
 #   examples optional list of organisms, people, systems
 #
-# A trailing "# VERIFY" after a source means it was written from memory and
-# should be checked against the original before the event is relied on.
+# A trailing "# VERIFY" after a source means it is not yet confirmed against the
+# original (written from memory, or checked only through search summaries) and
+# should be checked before the event is relied on.
 #
 # Position in this list is the index; no index number is stored.
 # Run `pnpm --filter @emerge/atlas validate` after editing.
@@ -105,9 +106,9 @@
   title: Mitochondria become established in eukaryotic cells
   summary: A host cell and a bacterial partner enter a lasting relationship that gives rise to mitochondria, enabling new forms of cellular energy metabolism.
   start: ?~-2000000000
-  note: exact timing uncertain
+  note: Betts et al. estimate a window of about 2.05 to 1.21 billion years ago; exact timing uncertain
   examples: [Early eukaryotes]
-  source: Sagan, Journal of Theoretical Biology 14, 1967  # VERIFY
+  source: Betts et al., Nature Ecology & Evolution 2, 2018
 
 - id: eukaryotes-emerge
   title: Eukaryotic cells emerge
@@ -123,7 +124,7 @@
   start: ?~-1200000000
   note: at least this old; multiple independent origins and earlier fossil claims
   examples: [Multicellular algae and other eukaryotes]
-  source: Grosberg & Strathmann, Annual Review of Ecology, Evolution, and Systematics 38, 2007  # VERIFY
+  source: Grosberg & Strathmann, Annual Review of Ecology, Evolution, and Systematics 38, 2007
 
 - id: sexual-reproduction
   title: Sexual reproduction becomes established in eukaryotes
@@ -200,8 +201,9 @@
   title: Arthropods establish complex terrestrial ecosystems
   summary: Invertebrates expand onto land, developing adaptations for movement, feeding and respiration outside aquatic environments.
   start: ~-430000000
+  note: the age of Pneumodesmus is disputed, about 428 million years old (Wilson & Anderson 2004) versus about 414 million (Suarez et al. 2017)
   examples: [Pneumodesmus, early insects, arachnids]
-  source: Wilson & Anderson, Journal of Paleontology 78, 2004  # VERIFY
+  source: Wilson & Anderson, Journal of Paleontology 78, 2004
 
 - id: bony-fish
   title: Bony fish diversify
@@ -245,15 +247,17 @@
   title: The first amniotes emerge
   summary: Vertebrates evolve the amniotic egg and other reproductive adaptations that reduce dependence on water. This lineage gives rise to reptiles, birds and mammals.
   start: ~-320000000
+  note: Hylonomus sets a minimum age of about 312 million years; the soft maximum is about 330 million
   examples: [Hylonomus]
-  source: Muller & Reisz, BioScience 55, 2005  # VERIFY
+  source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007  # VERIFY
 
 - id: synapsid-sauropsid-split
   title: Amniotes split into synapsid and sauropsid lineages
   summary: Amniotes divide into synapsids, which later give rise to mammals, and sauropsids, which give rise to reptiles and birds. Early synapsids diversify.
   start: ~-320000000
+  note: minimum age about 312 million years and soft maximum about 330 million, the same node as the origin of amniotes
   examples: [Early synapsids, Dimetrodon, early sauropsids]
-  source: Muller & Reisz, BioScience 55, 2005  # VERIFY
+  source: Benton & Donoghue, Molecular Biology and Evolution 24, 2007  # VERIFY
 
 - id: cephalopod-intelligence
   title: Cephalopods evolve complex brains
@@ -275,7 +279,7 @@
   summary: Dinosaurs evolve within the archosaur lineage and begin diversifying in terrestrial ecosystems.
   start: ~-233000000
   examples: [Eoraptor, Herrerasaurus]
-  source: Sereno et al., Nature 361, 1993  # VERIFY
+  source: Sereno et al., Nature 361, 1993
 
 - id: early-mammaliaforms
   title: Early mammaliaforms emerge
@@ -291,7 +295,7 @@
   start: ~-201000000
   end: ~-66000000
   examples: [Stegosaurus, Triceratops, Tyrannosaurus rex]
-  source: Brusatte et al., Earth-Science Reviews 101, 2010  # VERIFY
+  source: Brusatte et al., Earth-Science Reviews 101, 2010
 
 - id: early-birds
   title: Early birds evolve from theropod dinosaurs
@@ -307,7 +311,7 @@
   start: ~-140000000
   note: earliest pollen and fossils date to about 140 to 130 million years ago; the origin may be earlier
   examples: [Early flowering plants]
-  source: Hochuli & Feist-Burkhardt, Frontiers in Plant Science 4, 2013  # VERIFY
+  source: Hochuli & Feist-Burkhardt, Frontiers in Plant Science 4, 2013  # VERIFY: the cited paper reports Triassic pollen, not this date
 
 - id: cretaceous-paleogene-extinction
   title: Non-avian dinosaurs go extinct
@@ -337,7 +341,7 @@
   start: ?~-55000000
   note: bird lineages diversify over about 55 to 10 million years ago; when advanced cognition evolved is uncertain
   examples: [Crows, ravens, jays, parrots]
-  source: Emery & Clayton, Science 306, 2004  # VERIFY
+  source: Emery & Clayton, Science 306, 2004
 
 - id: early-apes
   title: Early apes emerge and diversify
@@ -451,9 +455,9 @@
   title: Complex language and cultural transmission develop
   summary: Human communication and cultural learning support the accumulation and transmission of increasingly complex knowledge. When language emerged is hard to establish archaeologically.
   start: ?~-100000
-  note: highly uncertain; proposals range from several hundred thousand to about fifty thousand years ago
+  note: highly uncertain; proposals range from several hundred thousand to about fifty thousand years ago, and Berwick et al. argue for within the past 100,000 years
   examples: [Homo sapiens]
-  source: Hauser, Chomsky & Fitch, Science 298, 2002  # VERIFY
+  source: Berwick et al., Trends in Cognitive Sciences 17, 2013  # VERIFY
 
 - id: blombos-engraved-ochre
   title: Engraved ochre at Blombos Cave
@@ -474,7 +478,7 @@
   title: Upper Paleolithic technologies diversify
   summary: Tools, ornaments, art and specialized technologies become increasingly diverse in many regions, and skills are transmitted across generations.
   start: ~-50000
-  note: regional variation
+  note: regional variation; an abrupt change is contested because modern behaviors appear earlier in Africa
   examples: [Homo sapiens]
   source: Klein, The Human Career, 2009  # VERIFY
 
@@ -560,7 +564,7 @@
   end: ~1687
   note: conventional bounds, from Copernicus to Newton
   examples: [Copernicus, Galileo, Kepler, Newton]
-  source: Shapin, The Scientific Revolution, 1996  # VERIFY
+  source: Shapin, The Scientific Revolution, 1996
 
 - id: descartes-discourse-on-method
   title: Descartes publishes Discourse on Method
@@ -607,7 +611,7 @@
   title: Cantor begins set theory
   summary: Georg Cantor's work on infinite sets introduces the foundations of modern set theory, a basis for modern mathematics and logic.
   start: 1874
-  source: Cantor, Journal für die reine und angewandte Mathematik 77, 1874  # VERIFY
+  source: Cantor, Journal für die reine und angewandte Mathematik 77, 1874
 
 - id: frege-begriffsschrift
   title: Frege publishes Begriffsschrift
@@ -626,9 +630,9 @@
   summary: Santiago Ramón y Cajal, using Camillo Golgi's staining method, shows that the nervous system is made of separate nerve cells. Wilhelm von Waldeyer-Hartz names them neurons in 1891.
   start: 1888
   end: 1891
-  note: Golgi and Cajal share the 1906 Nobel Prize while disagreeing about this view
+  note: Cajal's 1888 article on bird cerebellum is the earliest statement; Waldeyer names the neuron in 1891; Golgi and Cajal share the 1906 Nobel Prize while disagreeing about this view
   examples: [Santiago Ramón y Cajal, Camillo Golgi, Wilhelm von Waldeyer-Hartz]
-  source: Waldeyer, Deutsche Medizinische Wochenschrift 17, 1891  # VERIFY
+  source: Waldeyer, Deutsche Medizinische Wochenschrift 17, 1891
 
 - id: spearman-general-intelligence
   title: Spearman proposes general intelligence (g)
@@ -648,7 +652,7 @@
   start: 1912
   end: 1916
   examples: [William Stern, Lewis Terman]
-  source: Stern, Die psychologischen Methoden der Intelligenzprüfung, 1912  # VERIFY
+  source: Stern, Die psychologischen Methoden der Intelligenzprüfung, 1912
 
 - id: turing-computable-numbers
   title: Turing publishes "On Computable Numbers"
@@ -672,8 +676,9 @@
   title: The first general-purpose electronic computers are built
   summary: ENIAC, completed in 1945 and publicly announced in 1946, is one of the first general-purpose electronic digital computers. Stored-program machines follow, such as the Manchester Baby in 1948.
   start: 1945
+  note: completed in 1945 and announced in 1946; Colossus (1943 to 1944) was an earlier but special-purpose electronic computer
   examples: [ENIAC, Manchester Baby]
-  source: Goldstine & Goldstine, Mathematical Tables and Other Aids to Computation 2, 1946  # VERIFY
+  source: Goldstine & Goldstine, Mathematical Tables and Other Aids to Computation 2, 1946
 
 - id: transistor
   title: The transistor is invented
@@ -870,5 +875,6 @@
   title: Language models become tool-using agents
   summary: Systems combine language models with reasoning, external tools and multi-step action, as in the ReAct approach.
   start: 2022
+  note: arXiv preprint in October 2022; presented at ICLR 2023
   examples: [ReAct, tool-using language models]
-  source: Yao et al., ICLR 2023  # VERIFY
+  source: Yao et al., ICLR 2023
