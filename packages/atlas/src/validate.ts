@@ -1,4 +1,5 @@
-import { BASES, CAPABILITIES, loadPathways, loadEvents, parseYear, ROLES, TRACKS } from "./index.js";
+import { ASPECTS, BASES, CAPABILITIES, loadEvents, loadPathways, loadProfiles, parseYear, ROLES, TRACKS } from "./index.js";
+import type { ProfileField } from "./index.js";
 
 const REQUIRED = ["id", "title", "summary", "source"] as const;
 const OPTIONAL_STRING = ["note"] as const;
@@ -102,3 +103,56 @@ if (eErrors.length) {
 }
 console.log(`atlas: ${events.length} events OK`);
 console.log(`pathways: ${pathways.length} entries OK`);
+
+// ---- content/profiles (sourced descriptions of single subjects)
+const pErrors: string[] = [];
+const P_KNOWN = new Set<string>(["subject", "open_questions", ...ASPECTS]);
+const F_KNOWN = new Set(["value", "basis", "source", "alternatives"]);
+const isText = (v: unknown): v is string => typeof v === "string" && v.trim() !== "";
+const profiles = loadProfiles();
+
+for (const [id, p] of profiles) {
+  const where = `profile ${id}`;
+  if (!position.has(id)) pErrors.push(`${where}: file name is not an event id in foundation.yaml`);
+  if (!p || typeof p !== "object") {
+    pErrors.push(`${where}: not a mapping`);
+    continue;
+  }
+  for (const key of Object.keys(p)) {
+    if (!P_KNOWN.has(key)) pErrors.push(`${where}: unknown field "${key}"`);
+  }
+  if (!isText(p.subject)) pErrors.push(`${where}: missing "subject"`);
+  if (p.open_questions !== undefined &&
+      (!Array.isArray(p.open_questions) || p.open_questions.some((q) => !isText(q)))) {
+    pErrors.push(`${where}: "open_questions" must be a list of non-empty strings`);
+  }
+  for (const aspect of ASPECTS) {
+    const fields = p[aspect];
+    if (fields === undefined) continue;
+    if (typeof fields !== "object" || fields === null || Array.isArray(fields)) {
+      pErrors.push(`${where}: "${aspect}" must be a mapping of fields`);
+      continue;
+    }
+    for (const [name, f] of Object.entries(fields as Record<string, Partial<ProfileField>>)) {
+      const at = `${where}.${aspect}.${name}`;
+      for (const key of Object.keys(f ?? {})) {
+        if (!F_KNOWN.has(key)) pErrors.push(`${at}: unknown field "${key}"`);
+      }
+      if (!isText(f?.value)) pErrors.push(`${at}: missing "value"`);
+      if (!(BASES as readonly string[]).includes(f?.basis as string)) {
+        pErrors.push(`${at}: "basis" must be one of ${BASES.join(", ")}`);
+      }
+      if (!isText(f?.source)) pErrors.push(`${at}: missing "source"`);
+      if (f?.alternatives !== undefined &&
+          (!Array.isArray(f.alternatives) || f.alternatives.some((a) => !isText(a)))) {
+        pErrors.push(`${at}: "alternatives" must be a list of non-empty strings`);
+      }
+    }
+  }
+}
+
+if (pErrors.length) {
+  console.error(pErrors.join("\n"));
+  process.exit(1);
+}
+console.log(`profiles: ${profiles.size} OK`);

@@ -1,0 +1,99 @@
+# Profile: a sourced description of one subject from content/foundation.yaml.
+# The file name is the foundation event id. Every field is { value, basis, source,
+# alternatives? }; open_questions lists what is not known. See the README.
+
+subject: A population of cells ancestral to all living bacteria and archaea, not a single lone cell
+
+setting:
+  place:
+    value: A geochemically active, hydrogen-rich environment, such as a hydrothermal vent
+    basis: hypothesis
+    source: Weiss et al., Nature Microbiology 1, 2016
+    alternatives: [Other geochemically active settings]
+  oxygen:
+    value: No free oxygen; the atmosphere was anoxic
+    basis: consensus
+    source: Lyons, Reinhard & Planavsky, Nature 506, 2014
+  temperature:
+    value: Warm to hot (thermophilic)
+    basis: hypothesis
+    source: Weiss et al., Nature Microbiology 1, 2016
+
+body:
+  kind:
+    value: A cell with no nucleus, comparable in genome size to modern prokaryotes
+    basis: hypothesis
+    source: Moody et al., Nature Ecology & Evolution 8, 2024
+  genome_size:
+    value: About 2.75 million base pairs encoding roughly 2,650 proteins
+    basis: hypothesis
+    source: Moody et al., Nature Ecology & Evolution 8, 2024
+  membrane:
+    value: A lipid membrane, possibly mixing the lipid types later split between archaea and bacteria
+    basis: debated
+    source: Lombard, Lopez-Garcia & Moreira, Nature Reviews Microbiology 10, 2012
+    alternatives: [No lipid membrane, or a different kind of boundary]
+
+energy:
+  fuel:
+    value: Hydrogen and carbon dioxide
+    basis: hypothesis
+    source: Weiss et al., Nature Microbiology 1, 2016
+  food:
+    value: Made its own food by fixing carbon through the Wood-Ljungdahl pathway
+    basis: hypothesis
+    source: Moody et al., Nature Ecology & Evolution 8, 2024
+  nitrogen:
+    value: Fixed nitrogen from the environment
+    basis: hypothesis
+    source: Weiss et al., Nature Microbiology 1, 2016
+
+information:
+  code:
+    value: Read a genetic code with ribosomes to build proteins; the same code is used by all life today
+    basis: consensus
+    source: Crick, Journal of Molecular Biology 38, 1968  # VERIFY
+  genome:
+    value: Stored heredity in a genome; whether it was copied with modern DNA-replication machinery is unclear
+    basis: debated
+    source: Leipe, Aravind & Koonin, Nucleic Acids Research 27, 1999
+    alternatives: [A DNA genome copied with machinery later inherited by both lineages, A mixed RNA and DNA system]
+
+behavior:
+  motility:
+    value: Probably had no flagellum or archaellum, since the bacterial and archaeal swimming motors evolved independently
+    basis: hypothesis
+    source: Beeby et al., FEMS Microbiology Reviews 44, 2020
+
+reproduction:
+  division:
+    value: Grew and divided in two; the splitting machinery may have been FtsZ-based
+    basis: hypothesis
+    source: Pende et al., Nature Communications 12, 2021
+    alternatives: [A simpler, less controlled physical splitting]
+  gene_exchange:
+    value: Swapped genes with neighbors, so the population was less a clean lineage than a community
+    basis: debated
+    source: Woese, Proceedings of the National Academy of Sciences 95, 1998  # VERIFY
+
+threats:
+  viruses:
+    value: Defended against viruses with an early, incomplete CRISPR-Cas-like immune system
+    basis: hypothesis
+    source: Moody et al., Nature Ecology & Evolution 8, 2024
+
+community:
+  ecosystem:
+    value: Lived within a microbial ecosystem alongside other organisms, not alone
+    basis: hypothesis
+    source: Moody et al., Nature Ecology & Evolution 8, 2024
+  legacy:
+    value: Its descendants split into the two great domains, bacteria and archaea
+    basis: consensus
+    source: Moody et al., Nature Ecology & Evolution 8, 2024
+
+open_questions:
+  - Whether it could sense chemicals or move toward food; chemotaxis and a flagellum are inferred for the later last bacterial common ancestor (Coleman et al., Science 372, 2021), not for LUCA
+  - Its size, shape and cell wall
+  - Whether it was fixed in place or free-living, and how far it could range
+  - Whether other lineages lived alongside it and have left no descendants

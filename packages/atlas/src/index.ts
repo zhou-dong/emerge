@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
 
 /**
@@ -57,7 +57,7 @@ export function formatYear({ year, approximate, uncertain }: Year): string {
   return year < 0 ? `${tilde}${-year} BCE${q}` : `${tilde}${year} CE${q}`;
 }
 
-export const foundationPath = new URL("../foundation.yaml", import.meta.url);
+export const foundationPath = new URL("../content/foundation.yaml", import.meta.url);
 
 /** Loads events in file order (chronological by start). Index = position in the list. */
 export function loadEvents(): AtlasEvent[] {
@@ -85,9 +85,51 @@ export interface PathwayEntry {
   source?: string;
 }
 
-export const pathwaysPath = new URL("../pathways.yaml", import.meta.url);
+export const pathwaysPath = new URL("../content/pathways.yaml", import.meta.url);
 
 /** Loads pathway entries in file order, which follows the order of foundation.yaml. */
 export function loadPathways(): PathwayEntry[] {
   return parse(readFileSync(pathwaysPath, "utf8")) as PathwayEntry[];
+}
+
+export const ASPECTS = [
+  "setting", "body", "energy", "information", "behavior", "reproduction", "threats", "community",
+] as const;
+
+/** One sourced claim in a profile. */
+export interface ProfileField {
+  value: string;
+  basis: (typeof BASES)[number];
+  /** The work the claim or inference rests on. */
+  source: string;
+  /** Other credible views, as short strings. */
+  alternatives?: string[];
+}
+
+/** A sourced description of one subject; see content/profiles for examples. */
+export interface Profile {
+  subject: string;
+  setting?: Record<string, ProfileField>;
+  body?: Record<string, ProfileField>;
+  energy?: Record<string, ProfileField>;
+  information?: Record<string, ProfileField>;
+  behavior?: Record<string, ProfileField>;
+  reproduction?: Record<string, ProfileField>;
+  threats?: Record<string, ProfileField>;
+  community?: Record<string, ProfileField>;
+  /** What is not known, so a story does not invent it as fact. */
+  open_questions?: string[];
+}
+
+export const profilesPath = new URL("../content/profiles/", import.meta.url);
+
+/** Loads every profile, keyed by its file name, which is a foundation event id. */
+export function loadProfiles(): Map<string, Profile> {
+  const profiles = new Map<string, Profile>();
+  for (const file of readdirSync(profilesPath).sort()) {
+    if (!file.endsWith(".yaml")) continue;
+    const text = readFileSync(new URL(file, profilesPath), "utf8");
+    profiles.set(file.slice(0, -".yaml".length), parse(text) as Profile);
+  }
+  return profiles;
 }
