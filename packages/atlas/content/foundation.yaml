@@ -66,6 +66,13 @@
   note: zircons show liquid-water evidence from about 4.4 billion years ago
   source: Wilde et al., Nature 409, 2001
 
+- id: origin-of-life
+  title: Life originates on Earth
+  summary: Chemistry gives rise to the first self-copying, metabolizing cells. How and where this happened is unknown, and no direct evidence of the first cells survives.
+  start: ?~-4400000000
+  note: evidence bounds the origin between about 4.5 and 3.7 billion years ago (Pearce et al. 2018); the start is set after the early oceans in this file, since life needs liquid water
+  source: Pearce et al., Astrobiology 18, 2018  # VERIFY the bounds come from an abstract summary
+
 - id: last-universal-common-ancestor
   title: The last universal common ancestor lives
   summary: All living cells descend from a common ancestral population, often called LUCA. It is inferred from genes shared across life today, not from fossils.
