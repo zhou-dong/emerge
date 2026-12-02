@@ -20,12 +20,20 @@
 #                 A trailing "# VERIFY" means the citation was seen only in search results
 #                 or does not fit the claim closely, and needs checking.
 
+- event: origin-of-life
+  track: life
+  capability: memory
+  role: precondition
+  basis: hypothesis
+  contribution: "Chemistry becomes self-copying and metabolizing, the first heredity, though how this happened is unknown"
+  source: Joyce, Nature 418, 2002  # VERIFY
+
 - event: last-universal-common-ancestor
   track: life
   capability: memory
   role: precondition
   basis: consensus
-  contribution: "Heredity and a shared genetic code are the base of all later information processing"
+  contribution: "The earliest ancestor we can reconstruct, with a shared genetic code that is the base of all later information processing; earlier life came before it"
 
 - event: great-oxidation-event
   track: life
