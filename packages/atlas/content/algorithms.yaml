@@ -1,0 +1,127 @@
+# Algorithms: a neutral list of well-known algorithms, in chronological order.
+#
+# This file stands alone. It does not link to events, chapters or capabilities.
+# Other files (such as intelligence.yaml) may point to an algorithm by id.
+#
+# Fields
+#   id      stable slug; other files reference an algorithm by id, never by position
+#   name    short name
+#   idea    one plain sentence: how it works
+#   year    signed calendar year of first publication, same prefixes as foundation.yaml
+#           (~ approximate, ? uncertain, ?~ both)
+#   source  one reference supporting the entry
+#   note    optional hedge, e.g. earlier or independent versions
+#
+# A trailing "# VERIFY" after a source means it was written from memory and
+# needs checking before it is relied on.
+
+- id: gradient-descent
+  name: Gradient descent
+  idea: Improve a guess by repeatedly taking a small step in the direction that lowers the error fastest.
+  year: 1847
+  source: Cauchy, Comptes Rendus 25, 1847  # VERIFY
+
+- id: minimax
+  name: Minimax
+  idea: Choose the move that is best assuming the opponent always replies with their best move.
+  year: 1928
+  source: von Neumann, Mathematische Annalen 100, 1928  # VERIFY
+
+- id: mcculloch-pitts-neuron
+  name: McCulloch-Pitts neuron
+  idea: A unit that adds up its inputs and fires if the total passes a threshold; networks of them can compute logic.
+  year: 1943
+  source: McCulloch & Pitts, Bulletin of Mathematical Biophysics 5, 1943
+
+- id: hebbian-learning
+  name: Hebbian learning
+  idea: A connection grows stronger when the units on both sides are active together.
+  year: 1949
+  source: Hebb, The Organization of Behavior, 1949
+
+- id: perceptron
+  name: Perceptron
+  idea: A single neuron-like unit whose weights are adjusted after each mistake until it separates two classes.
+  year: 1958
+  source: Rosenblatt, Psychological Review 65, 1958
+
+- id: a-star
+  name: A* search
+  idea: Find a shortest path by always expanding the option with the lowest cost so far plus an estimate of the cost left.
+  year: 1968
+  source: Hart, Nilsson & Raphael, IEEE Transactions on Systems Science and Cybernetics 4, 1968  # VERIFY
+
+- id: genetic-algorithm
+  name: Genetic algorithm
+  idea: Keep a population of candidate solutions, and breed new ones from the best by mixing and random mutation.
+  year: 1975
+  source: Holland, Adaptation in Natural and Artificial Systems, 1975
+
+- id: backpropagation
+  name: Backpropagation
+  idea: Pass the error backward through a network to work out how much each weight should change.
+  year: 1986
+  source: Rumelhart, Hinton & Williams, Nature 323, 1986
+  note: Earlier versions exist, such as Linnainmaa 1970 and Werbos 1974.
+
+- id: temporal-difference-learning
+  name: Temporal-difference learning
+  idea: Learn to predict future reward by nudging each prediction toward the next, better-informed prediction.
+  year: 1988
+  source: Sutton, Machine Learning 3, 1988
+
+- id: convolutional-network
+  name: Convolutional network
+  idea: Slide small shared filters across an image so the same pattern is detected anywhere in it.
+  year: 1989
+  source: LeCun et al., Neural Computation 1, 1989  # VERIFY
+
+- id: q-learning
+  name: Q-learning
+  idea: Learn the long-term value of each action in each situation, without needing a model of the world.
+  year: 1989
+  source: Watkins & Dayan, Machine Learning 8, 1992  # VERIFY
+  note: Introduced in Watkins's 1989 PhD thesis; the 1992 paper is the published proof.
+
+- id: support-vector-machine
+  name: Support vector machine
+  idea: Separate two classes with the boundary that leaves the widest possible margin.
+  year: 1995
+  source: Cortes & Vapnik, Machine Learning 20, 1995
+
+- id: lstm
+  name: Long short-term memory (LSTM)
+  idea: A recurrent unit with gates that decide what to keep, write and forget, so it can remember across long sequences.
+  year: 1997
+  source: Hochreiter & Schmidhuber, Neural Computation 9, 1997
+
+- id: monte-carlo-tree-search
+  name: Monte Carlo tree search
+  idea: Choose moves by playing many random games from each option and favoring the ones that win more often.
+  year: 2006
+  source: Kocsis & Szepesvári, ECML 2006  # VERIFY
+  note: Coulom published a closely related method the same year.
+
+- id: attention
+  name: Attention
+  idea: Let a model weigh which parts of its input matter most for each output it produces.
+  year: 2014
+  source: Bahdanau, Cho & Bengio, arXiv:1409.0473, 2014
+
+- id: adam
+  name: Adam
+  idea: A gradient-descent variant that adapts the step size for each weight using running averages of past gradients.
+  year: 2014
+  source: Kingma & Ba, arXiv:1412.6980, 2014
+
+- id: transformer
+  name: Transformer
+  idea: A network built from attention alone, in which every position in a sequence looks at all the others in parallel.
+  year: 2017
+  source: Vaswani et al., NeurIPS 30, 2017
+
+- id: rlhf
+  name: Reinforcement learning from human feedback
+  idea: Train a model to score outputs from human preference comparisons, then train the model to earn high scores.
+  year: 2017
+  source: Christiano et al., NeurIPS 30, 2017
