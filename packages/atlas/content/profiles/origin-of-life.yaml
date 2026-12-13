@@ -1,0 +1,55 @@
+# Profile: a sourced description of one subject from content/foundation.yaml.
+# The file name is the foundation event id. Every field is { value, basis, source,
+# alternatives? }; open_questions lists what is not known. See the README.
+#
+# This profile follows ONE published scenario, the alkaline hydrothermal vent account
+# of Martin, Russell, Lane and others. It is a hypothesis, not the established history.
+# Rival accounts are kept under `alternatives` and `open_questions`.
+
+subject: The earliest self-copying chemical systems, as described by the alkaline hydrothermal vent scenario
+
+setting:
+  place:
+    value: A seafloor alkaline hydrothermal vent, within a network of tiny pores in iron-sulfide mineral
+    basis: debated
+    source: Martin & Russell, Philosophical Transactions of the Royal Society B 362, 2007
+    alternatives: [Warm little ponds on land with wet and dry cycles (Pearce et al., PNAS 114, 2017)]
+  chemistry:
+    value: Alkaline, hydrogen-rich vent fluid met more acidic, carbon-dioxide-bearing ocean water across thin mineral walls
+    basis: hypothesis
+    source: Lane & Martin, Cell 151, 2012
+
+body:
+  compartment:
+    value: The first compartments were the mineral pores themselves; free-living cells with their own membranes came later
+    basis: debated
+    source: Martin & Russell, Philosophical Transactions of the Royal Society B 362, 2007
+    alternatives: [Self-assembled fatty-acid vesicles as the first compartments (Hanczyc et al., Science 302, 2003)]
+
+energy:
+  source:
+    value: A natural proton gradient across the pore walls, with hydrogen and carbon dioxide, drove early carbon chemistry before cells had their own pumps
+    basis: hypothesis
+    source: Lane & Martin, Cell 151, 2012
+    alternatives: [Reactions on iron-sulfide mineral surfaces powered by pyrite formation (Wachtershauser, Microbiological Reviews 52, 1988)]
+
+information:
+  heredity:
+    value: Heredity began with self-copying RNA-like molecules that cooperated with one another
+    basis: debated
+    source: Higgs & Lehman, Nature Reviews Genetics 16, 2015
+    alternatives: [A self-sustaining reaction network with no genetic template, where inheritance was the persistence of the network (Wachtershauser, Microbiological Reviews 52, 1988)]
+
+reproduction:
+  copying:
+    value: Simple lipid compartments can grow and divide, which could have produced copies of early cells; whether this happened at the origin is unknown
+    basis: hypothesis
+    source: Hanczyc, Fujikawa & Szostak, Science 302, 2003
+
+open_questions:
+  - How chemistry became self-copying, and what the first heredity was made of
+  - Whether life began once or several times
+  - How long it took, from an estimated 200 to 800 million years once Earth was habitable (Pearce et al., Astrobiology 18, 2018)
+  - Whether it began at a vent or in surface ponds, or in both
+  - How the genetic code and the machinery that reads it arose
+  - How much time, and how many steps, separate the first life from the last universal common ancestor
