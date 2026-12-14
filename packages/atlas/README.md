@@ -23,6 +23,17 @@ An item is included when the reason fits in one line and it:
 
 Items with no direct, citable link to intelligence, such as pure geology, chronology or dispersal, are left out. Items whose `basis` is `hypothesis` or `debated` need a `source` for the interpretation.
 
+### Working on the storyline
+
+The storyline is the central line of the project, and the foundations and profiles grow to serve it. Read it top to bottom and let it show what is missing.
+
+- **Add the fact first.** If a chapter needs something that isn't in `nature.yaml`, `history.yaml` or `algorithms.yaml`, add it there with a datable `start` (or `year`) and a `source`. Then reference it from the chapter by id. The validator rejects a chapter item whose id doesn't exist.
+- **Keep it small.** A chapter holds a few key items, not every related one, so the whole file stays readable in one sitting. Leave a fact in the foundations when it has no one-line reason to be in the story.
+- **Interpret only in the storyline.** Foundations stay neutral. The reason an item matters, and how sure we are of that link, goes in the item's `contribution`, `basis` and `source`.
+- **Add a profile when a chapter leans on a contested subject.** A profile keeps the alternatives and open questions in one place, so the story doesn't present a hypothesis as settled fact.
+- **Chapters are a reading order, not a ladder.** Evolution branches, and some abilities arose several times, so say so in the chapter instead of implying a straight line to humans.
+- **Check before committing:** `pnpm --filter @emerge/atlas validate`.
+
 ## Profiles
 
 [`content/profiles/`](content/profiles/) holds one file per subject, named by its event id, such as `last-universal-common-ancestor.yaml`. A profile describes the subject in sourced fields grouped by aspect: setting, body, energy, information, behavior, reproduction, threats and community. Each field has a `value`, a `basis` (`consensus`, `hypothesis` or `debated`) and a `source`, and may list `alternatives`. Where the evidence supports only a best-fit reconstruction, the field says `hypothesis`. `open_questions` lists what is not known, so a story built from a profile does not invent it as fact.
