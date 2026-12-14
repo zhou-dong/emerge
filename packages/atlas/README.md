@@ -11,17 +11,17 @@ pnpm --filter @emerge/atlas validate   # check ids, fields, dates and ordering
 pnpm --filter @emerge/atlas print      # human-readable list
 ```
 
-## Pathways layer
+## Intelligence path
 
-[`content/pathways.yaml`](content/pathways.yaml) picks events from `nature.yaml` or `history.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `nature.yaml`, then `history.yaml`. The field reference is at the top of that file.
+[`content/intelligence.yaml`](content/intelligence.yaml) is the main storyline: a short list of chapters, each one a step in how intelligence emerged. A chapter lists a few key events and algorithms by id, and gives each a one-line `contribution` saying why it matters. It only interprets and never repeats facts, so the foundations stay neutral. The field reference is at the top of that file.
 
-An event is included when at least one of these holds, and the reason fits in one line:
+An item is included when the reason fits in one line and it:
 
-1. It introduced or enabled a capability: sensing, signaling, memory, learning, planning, social behavior, language, symbols, tools, computation.
-2. It is a widely argued precondition or amplifier of such a capability, such as energy, body plan, ecology or institutions.
-3. (Science and machine tracks) It changed how intelligence is understood, measured or recreated.
+1. introduced or enabled a capability: sensing, signaling, memory, learning, planning, social behavior, language, symbols, tools, computation; or
+2. is a widely argued precondition or amplifier of such a capability, such as energy, body plan, ecology or institutions; or
+3. changed how intelligence is understood, measured or recreated.
 
-Events with no direct, citable link to intelligence, such as pure geology, chronology or dispersal, are left out. Entries whose basis is `hypothesis` or `debated` need a `source` for the interpretation.
+Items with no direct, citable link to intelligence, such as pure geology, chronology or dispersal, are left out. Items whose `basis` is `hypothesis` or `debated` need a `source` for the interpretation.
 
 ## Profiles
 

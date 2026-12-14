@@ -83,34 +83,32 @@ export function loadAlgorithms(): AtlasAlgorithm[] {
   return parse(readFileSync(algorithmsPath, "utf8")) as AtlasAlgorithm[];
 }
 
-export const TRACKS = ["life", "animal", "human", "science", "machine"] as const;
-export const CAPABILITIES = [
-  "sensing", "signaling", "memory", "learning", "planning", "social",
-  "language", "symbols", "tools", "computation", "energy", "body",
-] as const;
-export const ROLES = ["precondition", "step", "amplifier"] as const;
 export const BASES = ["consensus", "hypothesis", "debated"] as const;
 
-/** An interpretation of one Layer 1 event; see pathways.yaml for the field reference. */
-export interface PathwayEntry {
+/** One item in a chapter; see intelligence.yaml for the field reference. */
+export interface ChapterItem {
   /** id of an event in nature.yaml or history.yaml. Exactly one of `event` and `algorithm` is set. */
   event?: string;
   /** id of an algorithm in algorithms.yaml. */
   algorithm?: string;
-  track: (typeof TRACKS)[number];
-  capability: (typeof CAPABILITIES)[number];
-  role: (typeof ROLES)[number];
-  basis: (typeof BASES)[number];
   contribution: string;
-  /** Citation for the interpretation; expected for hypothesis and debated entries. */
+  /** Strength of the link to intelligence; consensus when omitted. */
+  basis?: (typeof BASES)[number];
+  /** Citation for the interpretation; required for hypothesis and debated items. */
   source?: string;
 }
 
-export const pathwaysPath = new URL("../content/pathways.yaml", import.meta.url);
+export interface Chapter {
+  title: string;
+  summary: string;
+  items: ChapterItem[];
+}
 
-/** Loads pathway entries in file order, which follows the event order (nature.yaml, then history.yaml). */
-export function loadPathways(): PathwayEntry[] {
-  return parse(readFileSync(pathwaysPath, "utf8")) as PathwayEntry[];
+export const intelligencePath = new URL("../content/intelligence.yaml", import.meta.url);
+
+/** Loads the chapters of the intelligence path, in reading order. */
+export function loadIntelligence(): Chapter[] {
+  return parse(readFileSync(intelligencePath, "utf8")) as Chapter[];
 }
 
 export const ASPECTS = [

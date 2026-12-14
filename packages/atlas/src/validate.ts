@@ -1,4 +1,4 @@
-import { ASPECTS, BASES, CAPABILITIES, loadAlgorithms, loadEvents, loadPathways, loadProfiles, parseYear, ROLES, TRACKS } from "./index.js";
+import { ASPECTS, BASES, loadAlgorithms, loadEvents, loadIntelligence, loadProfiles, parseYear } from "./index.js";
 import type { ProfileField } from "./index.js";
 
 const REQUIRED = ["id", "title", "summary", "source"] as const;
@@ -57,66 +57,62 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-// ---- pathways.yaml (interpretation layer)
+// ---- intelligence.yaml (the storyline, with the reason each item matters)
 const position = new Map(events.map((e, i) => [e.id, i]));
-const algorithmPosition = new Map(loadAlgorithms().map((a, i) => [a.id, i]));
-const pathways = loadPathways();
-const E_KNOWN = new Set(["event", "algorithm", "track", "capability", "role", "basis", "contribution", "source"]);
-const E_ENUMS = { track: TRACKS, capability: CAPABILITIES, role: ROLES, basis: BASES } as const;
-const eErrors: string[] = [];
-const eSeen = new Set<string>();
-let ePrev = -1;
-let aPrev = -1;
+const algorithmIds = new Set(loadAlgorithms().map((a) => a.id));
+const chapters = loadIntelligence();
+const C_KNOWN = new Set(["title", "summary", "items"]);
+const I_KNOWN = new Set(["event", "algorithm", "contribution", "basis", "source"]);
+const cErrors: string[] = [];
+const isNonEmpty = (v: unknown): v is string => typeof v === "string" && v.trim() !== "";
+let itemCount = 0;
 
-pathways.forEach((x, i) => {
-  const where = `pathways #${i + 1} (${x?.event ?? x?.algorithm ?? "?"})`;
-  for (const key of Object.keys(x ?? {})) {
-    if (!E_KNOWN.has(key)) eErrors.push(`${where}: unknown field "${key}"`);
+chapters.forEach((c, ci) => {
+  const where = `chapter #${ci + 1} (${c?.title ?? "?"})`;
+  for (const key of Object.keys(c ?? {})) {
+    if (!C_KNOWN.has(key)) cErrors.push(`${where}: unknown field "${key}"`);
   }
-  for (const [f, allowed] of Object.entries(E_ENUMS)) {
-    if (!(allowed as readonly string[]).includes((x as unknown as Record<string, string>)?.[f])) {
-      eErrors.push(`${where}: "${f}" must be one of ${allowed.join(", ")}`);
+  if (!isNonEmpty(c?.title)) cErrors.push(`${where}: missing "title"`);
+  if (!isNonEmpty(c?.summary)) cErrors.push(`${where}: missing "summary"`);
+  if (!Array.isArray(c?.items) || c.items.length === 0) {
+    cErrors.push(`${where}: "items" must be a non-empty list`);
+    return;
+  }
+  const seen = new Set<string>();
+  c.items.forEach((x, i) => {
+    itemCount++;
+    const at = `${where} item #${i + 1} (${x?.event ?? x?.algorithm ?? "?"})`;
+    for (const key of Object.keys(x ?? {})) {
+      if (!I_KNOWN.has(key)) cErrors.push(`${at}: unknown field "${key}"`);
     }
-  }
-  if (typeof x?.contribution !== "string" || x.contribution.trim() === "") {
-    eErrors.push(`${where}: missing "contribution"`);
-  }
-  if (x?.source !== undefined && (typeof x.source !== "string" || x.source.trim() === "")) {
-    eErrors.push(`${where}: "source" must be a non-empty string`);
-  }
-  if (x?.basis !== "consensus" && !x?.source) {
-    eErrors.push(`${where}: "${x?.basis}" entries need a source`);
-  }
-
-  if ((x?.event === undefined) === (x?.algorithm === undefined)) {
-    eErrors.push(`${where}: set exactly one of "event" and "algorithm"`);
-    return;
-  }
-  const isEvent = x.event !== undefined;
-  const id = (isEvent ? x.event : x.algorithm) as string;
-  const at = (isEvent ? position : algorithmPosition).get(id);
-  if (at === undefined) {
-    eErrors.push(`${where}: no such ${isEvent ? "event in nature.yaml or history.yaml" : "algorithm in algorithms.yaml"}`);
-    return;
-  }
-  if (eSeen.has(id)) eErrors.push(`${where}: duplicate entry`);
-  eSeen.add(id);
-  if (isEvent) {
-    if (aPrev >= 0) eErrors.push(`${where}: event entries must come before algorithm entries`);
-    if (at < ePrev) eErrors.push(`${where}: out of order, not in event order`);
-    ePrev = at;
-  } else {
-    if (at < aPrev) eErrors.push(`${where}: out of order, not in algorithms.yaml order`);
-    aPrev = at;
-  }
+    if (!isNonEmpty(x?.contribution)) cErrors.push(`${at}: missing "contribution"`);
+    if (x?.basis !== undefined && !(BASES as readonly string[]).includes(x.basis)) {
+      cErrors.push(`${at}: "basis" must be one of ${BASES.join(", ")}`);
+    }
+    if (x?.source !== undefined && !isNonEmpty(x.source)) cErrors.push(`${at}: "source" must be a non-empty string`);
+    if (x?.basis !== undefined && x.basis !== "consensus" && !x?.source) {
+      cErrors.push(`${at}: "${x.basis}" items need a source`);
+    }
+    if ((x?.event === undefined) === (x?.algorithm === undefined)) {
+      cErrors.push(`${at}: set exactly one of "event" and "algorithm"`);
+      return;
+    }
+    const isEvent = x.event !== undefined;
+    const id = (isEvent ? x.event : x.algorithm) as string;
+    if (!(isEvent ? position.has(id) : algorithmIds.has(id))) {
+      cErrors.push(`${at}: no such ${isEvent ? "event in nature.yaml or history.yaml" : "algorithm in algorithms.yaml"}`);
+    }
+    if (seen.has(id)) cErrors.push(`${at}: duplicate within the chapter`);
+    seen.add(id);
+  });
 });
 
-if (eErrors.length) {
-  console.error(eErrors.join("\n"));
+if (cErrors.length) {
+  console.error(cErrors.join("\n"));
   process.exit(1);
 }
 console.log(`atlas: ${events.length} events OK`);
-console.log(`pathways: ${pathways.length} entries OK`);
+console.log(`intelligence: ${chapters.length} chapters, ${itemCount} items OK`);
 
 // ---- content/profiles (sourced descriptions of single subjects)
 const pErrors: string[] = [];
