@@ -1,11 +1,13 @@
 # Pathways layer: which Layer 1 events mattered for the emergence of intelligence.
 #
-# This file only interprets. It never repeats or changes facts; those live in foundation.yaml.
-# Entries are in the same order as foundation.yaml. Run `pnpm --filter @emerge/atlas validate`
+# This file only interprets. It never repeats or changes facts; those live in nature.yaml or history.yaml
+# and algorithms.yaml. Event entries come first, in the same order as nature.yaml or history.yaml;
+# algorithm entries follow, in the same order as algorithms.yaml. Run `pnpm --filter @emerge/atlas validate`
 # after editing.
 #
 # Fields
-#   event         id of an event in foundation.yaml
+#   event         id of an event in nature.yaml or history.yaml, or
+#   algorithm     id of an algorithm in algorithms.yaml (exactly one of the two)
 #   track         life | animal | human | science | machine
 #                 independent routes, not one ladder toward humans
 #   capability    sensing | signaling | memory | learning | planning | social |
@@ -404,13 +406,6 @@
   basis: consensus
   contribution: "Development of intelligence in infancy"
 
-- event: mcculloch-pitts-neuron
-  track: machine
-  capability: computation
-  role: step
-  basis: consensus
-  contribution: "First formal neuron model"
-
 - event: electronic-computer
   track: machine
   capability: computation
@@ -504,13 +499,6 @@
   basis: consensus
   contribution: "Hippocampus and memory"
 
-- event: rosenblatt-perceptron
-  track: machine
-  capability: learning
-  role: step
-  basis: consensus
-  contribution: "First learning neural machine"
-
 - event: hubel-wiesel-visual-cortex
   track: science
   capability: sensing
@@ -539,20 +527,6 @@
   basis: consensus
   contribution: "Source of data for later training"
 
-- event: backpropagation-paper
-  track: machine
-  capability: learning
-  role: step
-  basis: consensus
-  contribution: "Training multilayer networks"
-
-- event: convolutional-networks
-  track: machine
-  capability: sensing
-  role: step
-  basis: consensus
-  contribution: "Vision networks"
-
 - event: dunbar-social-brain
   track: science
   capability: social
@@ -574,13 +548,6 @@
   role: step
   basis: consensus
   contribution: "Search-based game play"
-
-- event: lstm
-  track: machine
-  capability: memory
-  role: step
-  basis: consensus
-  contribution: "Long-range memory in networks"
 
 - event: deep-learning-revival
   track: machine
@@ -610,13 +577,6 @@
   basis: consensus
   contribution: "Combines search and learning"
 
-- event: transformer-architecture
-  track: machine
-  capability: language
-  role: step
-  basis: consensus
-  contribution: "Architecture of current models"
-
 - event: large-language-models
   track: machine
   capability: language
@@ -637,3 +597,45 @@
   role: step
   basis: consensus
   contribution: "Models using reasoning and tools"
+
+- algorithm: mcculloch-pitts-neuron
+  track: machine
+  capability: computation
+  role: step
+  basis: consensus
+  contribution: "First formal neuron model"
+
+- algorithm: perceptron
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "First learning neural machine"
+
+- algorithm: backpropagation
+  track: machine
+  capability: learning
+  role: step
+  basis: consensus
+  contribution: "Training multilayer networks"
+
+- algorithm: convolutional-network
+  track: machine
+  capability: sensing
+  role: step
+  basis: consensus
+  contribution: "Vision networks"
+
+- algorithm: lstm
+  track: machine
+  capability: memory
+  role: step
+  basis: consensus
+  contribution: "Long-range memory in networks"
+
+- algorithm: transformer
+  track: machine
+  capability: language
+  role: step
+  basis: consensus
+  contribution: "Architecture of current models"

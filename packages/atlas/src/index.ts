@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
 
 /**
- * A year as written in foundation.yaml: `1943` (exact), `~-2400000000` (approximate),
+ * A year as written in nature.yaml or history.yaml: `1943` (exact), `~-2400000000` (approximate),
  * `?1450` (uncertain) or `?~-2400000000` (approximate and uncertain).
  */
 export type YearValue = number | string;
@@ -57,11 +57,30 @@ export function formatYear({ year, approximate, uncertain }: Year): string {
   return year < 0 ? `${tilde}${-year} BCE${q}` : `${tilde}${year} CE${q}`;
 }
 
-export const foundationPath = new URL("../content/foundation.yaml", import.meta.url);
+export const naturePath = new URL("../content/nature.yaml", import.meta.url);
+export const historyPath = new URL("../content/history.yaml", import.meta.url);
 
-/** Loads events in file order (chronological by start). Index = position in the list. */
+/** Loads nature.yaml then history.yaml: one list in chronological order by start. Index = position in it. */
 export function loadEvents(): AtlasEvent[] {
-  return parse(readFileSync(foundationPath, "utf8")) as AtlasEvent[];
+  return [naturePath, historyPath].flatMap((p) => parse(readFileSync(p, "utf8")) as AtlasEvent[]);
+}
+
+export interface AtlasAlgorithm {
+  /** Stable slug, e.g. "backpropagation". */
+  id: string;
+  name: string;
+  idea: string;
+  /** Year of first publication, same format as an event's `start`. */
+  year: YearValue;
+  source: string;
+  note?: string;
+}
+
+export const algorithmsPath = new URL("../content/algorithms.yaml", import.meta.url);
+
+/** Loads algorithms in file order (chronological by year). */
+export function loadAlgorithms(): AtlasAlgorithm[] {
+  return parse(readFileSync(algorithmsPath, "utf8")) as AtlasAlgorithm[];
 }
 
 export const TRACKS = ["life", "animal", "human", "science", "machine"] as const;
@@ -74,8 +93,10 @@ export const BASES = ["consensus", "hypothesis", "debated"] as const;
 
 /** An interpretation of one Layer 1 event; see pathways.yaml for the field reference. */
 export interface PathwayEntry {
-  /** id of an event in foundation.yaml. */
-  event: string;
+  /** id of an event in nature.yaml or history.yaml. Exactly one of `event` and `algorithm` is set. */
+  event?: string;
+  /** id of an algorithm in algorithms.yaml. */
+  algorithm?: string;
   track: (typeof TRACKS)[number];
   capability: (typeof CAPABILITIES)[number];
   role: (typeof ROLES)[number];
@@ -87,7 +108,7 @@ export interface PathwayEntry {
 
 export const pathwaysPath = new URL("../content/pathways.yaml", import.meta.url);
 
-/** Loads pathway entries in file order, which follows the order of foundation.yaml. */
+/** Loads pathway entries in file order, which follows the event order (nature.yaml, then history.yaml). */
 export function loadPathways(): PathwayEntry[] {
   return parse(readFileSync(pathwaysPath, "utf8")) as PathwayEntry[];
 }
@@ -123,7 +144,7 @@ export interface Profile {
 
 export const profilesPath = new URL("../content/profiles/", import.meta.url);
 
-/** Loads every profile, keyed by its file name, which is a foundation event id. */
+/** Loads every profile, keyed by its file name, which is an event id. */
 export function loadProfiles(): Map<string, Profile> {
   const profiles = new Map<string, Profile>();
   for (const file of readdirSync(profilesPath).sort()) {

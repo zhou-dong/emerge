@@ -1,4 +1,4 @@
-import { ASPECTS, BASES, CAPABILITIES, loadEvents, loadPathways, loadProfiles, parseYear, ROLES, TRACKS } from "./index.js";
+import { ASPECTS, BASES, CAPABILITIES, loadAlgorithms, loadEvents, loadPathways, loadProfiles, parseYear, ROLES, TRACKS } from "./index.js";
 import type { ProfileField } from "./index.js";
 
 const REQUIRED = ["id", "title", "summary", "source"] as const;
@@ -59,15 +59,17 @@ if (errors.length) {
 }
 // ---- pathways.yaml (interpretation layer)
 const position = new Map(events.map((e, i) => [e.id, i]));
+const algorithmPosition = new Map(loadAlgorithms().map((a, i) => [a.id, i]));
 const pathways = loadPathways();
-const E_KNOWN = new Set(["event", "track", "capability", "role", "basis", "contribution", "source"]);
+const E_KNOWN = new Set(["event", "algorithm", "track", "capability", "role", "basis", "contribution", "source"]);
 const E_ENUMS = { track: TRACKS, capability: CAPABILITIES, role: ROLES, basis: BASES } as const;
 const eErrors: string[] = [];
 const eSeen = new Set<string>();
 let ePrev = -1;
+let aPrev = -1;
 
 pathways.forEach((x, i) => {
-  const where = `pathways #${i + 1} (${x?.event ?? "?"})`;
+  const where = `pathways #${i + 1} (${x?.event ?? x?.algorithm ?? "?"})`;
   for (const key of Object.keys(x ?? {})) {
     if (!E_KNOWN.has(key)) eErrors.push(`${where}: unknown field "${key}"`);
   }
@@ -86,15 +88,27 @@ pathways.forEach((x, i) => {
     eErrors.push(`${where}: "${x?.basis}" entries need a source`);
   }
 
-  const at = position.get(x?.event);
-  if (at === undefined) {
-    eErrors.push(`${where}: no such event in foundation.yaml`);
+  if ((x?.event === undefined) === (x?.algorithm === undefined)) {
+    eErrors.push(`${where}: set exactly one of "event" and "algorithm"`);
     return;
   }
-  if (eSeen.has(x.event)) eErrors.push(`${where}: duplicate event`);
-  eSeen.add(x.event);
-  if (at < ePrev) eErrors.push(`${where}: out of order, not in foundation.yaml order`);
-  ePrev = at;
+  const isEvent = x.event !== undefined;
+  const id = (isEvent ? x.event : x.algorithm) as string;
+  const at = (isEvent ? position : algorithmPosition).get(id);
+  if (at === undefined) {
+    eErrors.push(`${where}: no such ${isEvent ? "event in nature.yaml or history.yaml" : "algorithm in algorithms.yaml"}`);
+    return;
+  }
+  if (eSeen.has(id)) eErrors.push(`${where}: duplicate entry`);
+  eSeen.add(id);
+  if (isEvent) {
+    if (aPrev >= 0) eErrors.push(`${where}: event entries must come before algorithm entries`);
+    if (at < ePrev) eErrors.push(`${where}: out of order, not in event order`);
+    ePrev = at;
+  } else {
+    if (at < aPrev) eErrors.push(`${where}: out of order, not in algorithms.yaml order`);
+    aPrev = at;
+  }
 });
 
 if (eErrors.length) {
@@ -113,7 +127,7 @@ const profiles = loadProfiles();
 
 for (const [id, p] of profiles) {
   const where = `profile ${id}`;
-  if (!position.has(id)) pErrors.push(`${where}: file name is not an event id in foundation.yaml`);
+  if (!position.has(id)) pErrors.push(`${where}: file name is not an event id in nature.yaml or history.yaml`);
   if (!p || typeof p !== "object") {
     pErrors.push(`${where}: not a mapping`);
     continue;
