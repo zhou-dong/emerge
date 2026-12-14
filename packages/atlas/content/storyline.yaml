@@ -1,0 +1,156 @@
+# Storyline: the main path of how intelligence emerged, as a short list of chapters.
+#
+# Read top to bottom. Each chapter is one step in how intelligence emerged, and its items
+# are the facts that carry it, each with the reason it matters. This file only interprets.
+# It adds no facts; those live in foundations/nature.yaml, foundations/history.yaml and
+# foundations/algorithms.yaml.
+#
+# Fields
+#   title    short name of the chapter
+#   summary  one sentence: what new ability appears, and why the next chapter needs it
+#   items    a few key items, not all. Each item has:
+#     event | algorithm   id of an event (nature.yaml or history.yaml) or of an algorithm
+#                         (algorithms.yaml); exactly one of the two
+#     contribution        one line: what this item added to the emergence of intelligence
+#     basis               optional: consensus (default) | hypothesis | debated. For the link to
+#                         intelligence, not for the fact itself
+#     source              citation for the interpretation; required when basis is hypothesis
+#                         or debated. A trailing "# VERIFY" means the citation was seen only in
+#                         search results or does not fit the claim closely, and needs checking.
+#
+# An item may appear in more than one chapter, but only once within a chapter.
+# Caution: evolution branches. Chapters are a reading order, not a ladder toward humans.
+# Chapter 4 in particular happened in several separate lineages.
+# Run `pnpm --filter @emerge/atlas validate` after editing.
+
+- title: Chemistry that copies itself
+  summary: Life begins with heredity, the first memory, so everything later can build on what came before.
+  items:
+    - event: origin-of-life
+      contribution: "Chemistry becomes self-copying and metabolizing, the first heredity, though how this happened is unknown"
+      basis: hypothesis
+      source: Joyce, Nature 418, 2002  # VERIFY
+    - event: last-universal-common-ancestor
+      contribution: "The earliest ancestor we can reconstruct, with a shared genetic code that is the base of all later information processing; earlier life came before it"
+
+- title: Cells with energy and signals
+  summary: More energy and cells that signal each other make large, coordinated bodies possible.
+  items:
+    - event: great-oxidation-event
+      contribution: "Oxygen makes high-energy aerobic metabolism possible, a permissive condition for large, active animals; the link to intelligence is indirect"
+      basis: hypothesis
+      source: Catling et al., Astrobiology 5, 2005
+    - event: mitochondria-endosymbiosis
+      contribution: "Mitochondria raise the energy available per gene, which Lane & Martin argue made large genomes and complex cells possible"
+      basis: hypothesis
+      source: Lane & Martin, Nature 467, 2010
+    - event: eukaryotes-emerge
+      contribution: "Cytoskeleton, internal compartments and cell signaling underlie neurons"
+    - event: multicellularity-evolves
+      contribution: "Specialized cells allow dedicated sensing and signaling cells"
+
+- title: Nerves and senses
+  summary: Nervous systems and eyes let animals sense the world and react to it quickly.
+  items:
+    - event: nervous-systems-evolve
+      contribution: "First dedicated fast cell-to-cell signaling; whether neurons arose once or independently in ctenophores is debated"
+      basis: debated
+      source: Moroz & Kohn, Philosophical Transactions of the Royal Society B 371, 2016
+    - event: cambrian-explosion
+      contribution: "Predation and a more complex environment favored eyes and other sense organs; Parker's light-switch hypothesis for the role of vision is debated"
+      basis: debated
+      source: Plotnick, Dornbos & Chen, Paleobiology 36, 2010
+    - event: first-image-forming-eyes
+      contribution: "Detailed image-forming vision"
+
+- title: Brains that learn
+  summary: Several separate lineages (mammals, birds, cephalopods) evolve brains that learn from experience.
+  items:
+    - event: cephalopod-intelligence
+      contribution: "Large, distributed brain evolved independently of vertebrates"
+    - event: mammaliaform-brain-expansion
+      contribution: "Endocasts show brain size, olfactory regions, neocortex and cerebellum enlarging in stages; inferred from skull casts, not brain tissue"
+      basis: hypothesis
+      source: Rowe, Macrini & Luo, Science 332, 2011
+    - event: early-primates
+      contribution: "Grasping hands and forward-facing eyes, with relatively larger brains"
+    - event: bird-intelligence-corvids-parrots
+      contribution: "Cognition convergent with apes, independent route"
+
+- title: Hands, tools and bigger brains
+  summary: Walking upright frees the hands, tools and fire follow, and brains grow.
+  items:
+    - event: habitual-bipedalism
+      contribution: "Upright walking established"
+    - event: oldowan-tools-gona
+      contribution: "Systematic stone toolmaking"
+    - event: hominin-brain-expansion
+      contribution: "Larger brains across hominins"
+    - event: acheulean-handaxes
+      contribution: "Shaped, symmetric handaxes need multi-step action sequences, read as evidence of planning and skill learning (interpretive)"
+      basis: hypothesis
+      source: Stout, Philosophical Transactions of the Royal Society B 366, 2011
+    - event: controlled-fire-gesher
+      contribution: "Burned flint across several occupation layers is argued to show repeated fire-making about 790,000 years ago; whether fire was made or only kept is debated"
+      basis: debated
+      source: Alperson-Afil, Quaternary Science Reviews 27, 2008  # VERIFY abstract not read
+
+- title: Language and symbols
+  summary: Shared symbols let minds pass ideas to each other.
+  items:
+    - event: language-origin
+      contribution: "Berwick et al. argue a uniquely human computational capacity emerged about 100,000 years ago; date and mode are contested"
+      basis: debated
+      source: Berwick et al., Trends in Cognitive Sciences 17, 2013
+    - event: early-symbolic-behavior
+      contribution: "Pigment, ornaments, engraving"
+    - event: blombos-engraved-ochre
+      contribution: "Abstract engraving"
+
+- title: Memory outside the head
+  summary: Farming, cities, writing and printing store knowledge beyond one lifetime.
+  items:
+    - event: agriculture-emerges
+      contribution: "Surplus, sedentism, specialization"
+    - event: proto-cuneiform-uruk
+      contribution: "External memory in writing"
+    - event: alphabet
+      contribution: "Simpler writing, wider literacy"
+    - event: printing-press
+      contribution: "Cheap copying of knowledge"
+
+- title: Studying thought as computation
+  summary: Logic, calculation and brain science start to describe thinking in precise terms.
+  items:
+    - event: boole-laws-of-thought
+      contribution: "Logic as algebra, basis for digital circuits"
+    - event: turing-computable-numbers
+      contribution: "Defines computation"
+    - event: neuron-doctrine
+      contribution: "Neuron as the unit of the nervous system"
+    - algorithm: mcculloch-pitts-neuron
+      contribution: "First formal neuron model"
+
+- title: Machines that learn
+  summary: Computers are built, then taught to learn, see and plan.
+  items:
+    - event: electronic-computer
+      contribution: "Hardware for running programs"
+    - event: dartmouth-workshop
+      contribution: "Founds AI as a field"
+    - event: alexnet
+      contribution: "Deep vision breakthrough"
+    - event: alphago-beats-lee-sedol
+      contribution: "Combines search and learning"
+    - algorithm: backpropagation
+      contribution: "Training multilayer networks"
+
+- title: Machines that use language
+  summary: Language models bring machine intelligence into everyday human communication.
+  items:
+    - event: large-language-models
+      contribution: "Pretrained language models"
+    - event: chatgpt-release
+      contribution: "Public access to language models"
+    - algorithm: transformer
+      contribution: "Architecture of current models"

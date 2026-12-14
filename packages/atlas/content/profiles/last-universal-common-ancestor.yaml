@@ -1,5 +1,5 @@
-# Profile: a sourced description of one subject from content/foundation.yaml.
-# The file name is the foundation event id. Every field is { value, basis, source,
+# Profile: a sourced description of one subject from content/nature.yaml or content/history.yaml.
+# The file name is an event id. Every field is { value, basis, source,
 # alternatives? }; open_questions lists what is not known. See the README.
 
 subject: A population of cells ancestral to all living bacteria and archaea, not a single lone cell

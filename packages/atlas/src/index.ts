@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
 
 /**
- * A year as written in foundation.yaml: `1943` (exact), `~-2400000000` (approximate),
+ * A year as written in nature.yaml or history.yaml: `1943` (exact), `~-2400000000` (approximate),
  * `?1450` (uncertain) or `?~-2400000000` (approximate and uncertain).
  */
 export type YearValue = number | string;
@@ -57,39 +57,58 @@ export function formatYear({ year, approximate, uncertain }: Year): string {
   return year < 0 ? `${tilde}${-year} BCE${q}` : `${tilde}${year} CE${q}`;
 }
 
-export const foundationPath = new URL("../content/foundation.yaml", import.meta.url);
+export const naturePath = new URL("../content/foundations/nature.yaml", import.meta.url);
+export const historyPath = new URL("../content/foundations/history.yaml", import.meta.url);
 
-/** Loads events in file order (chronological by start). Index = position in the list. */
+/** Loads nature.yaml then history.yaml: one list in chronological order by start. Index = position in it. */
 export function loadEvents(): AtlasEvent[] {
-  return parse(readFileSync(foundationPath, "utf8")) as AtlasEvent[];
+  return [naturePath, historyPath].flatMap((p) => parse(readFileSync(p, "utf8")) as AtlasEvent[]);
 }
 
-export const TRACKS = ["life", "animal", "human", "science", "machine"] as const;
-export const CAPABILITIES = [
-  "sensing", "signaling", "memory", "learning", "planning", "social",
-  "language", "symbols", "tools", "computation", "energy", "body",
-] as const;
-export const ROLES = ["precondition", "step", "amplifier"] as const;
+export interface AtlasAlgorithm {
+  /** Stable slug, e.g. "backpropagation". */
+  id: string;
+  name: string;
+  idea: string;
+  /** Year of first publication, same format as an event's `start`. */
+  year: YearValue;
+  source: string;
+  note?: string;
+}
+
+export const algorithmsPath = new URL("../content/foundations/algorithms.yaml", import.meta.url);
+
+/** Loads algorithms in file order (chronological by year). */
+export function loadAlgorithms(): AtlasAlgorithm[] {
+  return parse(readFileSync(algorithmsPath, "utf8")) as AtlasAlgorithm[];
+}
+
 export const BASES = ["consensus", "hypothesis", "debated"] as const;
 
-/** An interpretation of one Layer 1 event; see pathways.yaml for the field reference. */
-export interface PathwayEntry {
-  /** id of an event in foundation.yaml. */
-  event: string;
-  track: (typeof TRACKS)[number];
-  capability: (typeof CAPABILITIES)[number];
-  role: (typeof ROLES)[number];
-  basis: (typeof BASES)[number];
+/** One item in a chapter; see storyline.yaml for the field reference. */
+export interface ChapterItem {
+  /** id of an event in nature.yaml or history.yaml. Exactly one of `event` and `algorithm` is set. */
+  event?: string;
+  /** id of an algorithm in algorithms.yaml. */
+  algorithm?: string;
   contribution: string;
-  /** Citation for the interpretation; expected for hypothesis and debated entries. */
+  /** Strength of the link to intelligence; consensus when omitted. */
+  basis?: (typeof BASES)[number];
+  /** Citation for the interpretation; required for hypothesis and debated items. */
   source?: string;
 }
 
-export const pathwaysPath = new URL("../content/pathways.yaml", import.meta.url);
+export interface Chapter {
+  title: string;
+  summary: string;
+  items: ChapterItem[];
+}
 
-/** Loads pathway entries in file order, which follows the order of foundation.yaml. */
-export function loadPathways(): PathwayEntry[] {
-  return parse(readFileSync(pathwaysPath, "utf8")) as PathwayEntry[];
+export const storylinePath = new URL("../content/storyline.yaml", import.meta.url);
+
+/** Loads the chapters of the storyline, in reading order. */
+export function loadStoryline(): Chapter[] {
+  return parse(readFileSync(storylinePath, "utf8")) as Chapter[];
 }
 
 export const ASPECTS = [
@@ -123,7 +142,7 @@ export interface Profile {
 
 export const profilesPath = new URL("../content/profiles/", import.meta.url);
 
-/** Loads every profile, keyed by its file name, which is a foundation event id. */
+/** Loads every profile, keyed by its file name, which is an event id. */
 export function loadProfiles(): Map<string, Profile> {
   const profiles = new Map<string, Profile>();
   for (const file of readdirSync(profilesPath).sort()) {

@@ -1,13 +1,13 @@
 # Algorithms: a neutral list of well-known algorithms, in chronological order.
 #
 # This file stands alone. It does not link to events, chapters or capabilities.
-# Other files (such as intelligence.yaml) may point to an algorithm by id.
+# Other files (such as storyline.yaml) may point to an algorithm by id.
 #
 # Fields
 #   id      stable slug; other files reference an algorithm by id, never by position
 #   name    short name
 #   idea    one plain sentence: how it works
-#   year    signed calendar year of first publication, same prefixes as foundation.yaml
+#   year    signed calendar year of first publication, same prefixes as nature.yaml
 #           (~ approximate, ? uncertain, ?~ both)
 #   source  one reference supporting the entry
 #   note    optional hedge, e.g. earlier or independent versions

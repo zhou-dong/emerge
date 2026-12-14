@@ -1,31 +1,31 @@
 # @emerge/atlas
 
-A foundation layer of dated, sourced facts: Earth's history, the evolution of life, the emergence of intelligence, human civilization, and artificial intelligence. Curated timelines pick events out of it by `id`.
+A foundation layer of dated, sourced facts, in three neutral lists: physical events ([`nature.yaml`](content/foundations/nature.yaml): the cosmos, Earth, life, animals and early humans), human and machine events ([`history.yaml`](content/foundations/history.yaml): culture, science and AI) and [`algorithms.yaml`](content/foundations/algorithms.yaml). Curated timelines pick events out of it by `id`.
 
 First understand what happened in the natural world. Then see how intelligence emerged from it. Finally, see how humans recreate intelligence artificially.
 
-All events live in [`content/foundation.yaml`](content/foundation.yaml). The field reference is at the top of that file.
+Events live in `nature.yaml` and `history.yaml`, which together form one list ordered by date. The field reference is at the top of `nature.yaml`.
 
 ```bash
 pnpm --filter @emerge/atlas validate   # check ids, fields, dates and ordering
 pnpm --filter @emerge/atlas print      # human-readable list
 ```
 
-## Pathways layer
+## Storyline
 
-[`content/pathways.yaml`](content/pathways.yaml) picks events from `foundation.yaml` by id and says how each mattered for the emergence of intelligence: its `track`, `capability`, `role` and `basis`. It only interprets and never repeats facts, so Layer 1 stays neutral. Entries follow the order of `foundation.yaml`. The field reference is at the top of that file.
+[`content/storyline.yaml`](content/storyline.yaml) is the main storyline: a short list of chapters, each one a step in how intelligence emerged. A chapter lists a few key events and algorithms by id, and gives each a one-line `contribution` saying why it matters. It only interprets and never repeats facts, so the foundations stay neutral. The field reference is at the top of that file.
 
-An event is included when at least one of these holds, and the reason fits in one line:
+An item is included when the reason fits in one line and it:
 
-1. It introduced or enabled a capability: sensing, signaling, memory, learning, planning, social behavior, language, symbols, tools, computation.
-2. It is a widely argued precondition or amplifier of such a capability, such as energy, body plan, ecology or institutions.
-3. (Science and machine tracks) It changed how intelligence is understood, measured or recreated.
+1. introduced or enabled a capability: sensing, signaling, memory, learning, planning, social behavior, language, symbols, tools, computation; or
+2. is a widely argued precondition or amplifier of such a capability, such as energy, body plan, ecology or institutions; or
+3. changed how intelligence is understood, measured or recreated.
 
-Events with no direct, citable link to intelligence, such as pure geology, chronology or dispersal, are left out. Entries whose basis is `hypothesis` or `debated` need a `source` for the interpretation.
+Items with no direct, citable link to intelligence, such as pure geology, chronology or dispersal, are left out. Items whose `basis` is `hypothesis` or `debated` need a `source` for the interpretation.
 
 ## Profiles
 
-[`content/profiles/`](content/profiles/) holds one file per subject, named by its `foundation.yaml` event id, such as `last-universal-common-ancestor.yaml`. A profile describes the subject in sourced fields grouped by aspect: setting, body, energy, information, behavior, reproduction, threats and community. Each field has a `value`, a `basis` (`consensus`, `hypothesis` or `debated`) and a `source`, and may list `alternatives`. Where the evidence supports only a best-fit reconstruction, the field says `hypothesis`. `open_questions` lists what is not known, so a story built from a profile does not invent it as fact.
+[`content/profiles/`](content/profiles/) holds one file per subject, named by its event id, such as `last-universal-common-ancestor.yaml`. A profile describes the subject in sourced fields grouped by aspect: setting, body, energy, information, behavior, reproduction, threats and community. Each field has a `value`, a `basis` (`consensus`, `hypothesis` or `debated`) and a `source`, and may list `alternatives`. Where the evidence supports only a best-fit reconstruction, the field says `hypothesis`. `open_questions` lists what is not known, so a story built from a profile does not invent it as fact.
 
 ## Principles
 
