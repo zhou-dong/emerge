@@ -1,4 +1,4 @@
-import { ASPECTS, BASES, loadAlgorithms, loadEvents, loadIntelligence, loadProfiles, parseYear } from "./index.js";
+import { ASPECTS, BASES, loadAlgorithms, loadEvents, loadStoryline, loadProfiles, parseYear } from "./index.js";
 import type { ProfileField } from "./index.js";
 
 const REQUIRED = ["id", "title", "summary", "source"] as const;
@@ -57,10 +57,10 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-// ---- intelligence.yaml (the storyline, with the reason each item matters)
+// ---- storyline.yaml (the storyline, with the reason each item matters)
 const position = new Map(events.map((e, i) => [e.id, i]));
 const algorithmIds = new Set(loadAlgorithms().map((a) => a.id));
-const chapters = loadIntelligence();
+const chapters = loadStoryline();
 const C_KNOWN = new Set(["title", "summary", "items"]);
 const I_KNOWN = new Set(["event", "algorithm", "contribution", "basis", "source"]);
 const cErrors: string[] = [];
@@ -112,7 +112,7 @@ if (cErrors.length) {
   process.exit(1);
 }
 console.log(`atlas: ${events.length} events OK`);
-console.log(`intelligence: ${chapters.length} chapters, ${itemCount} items OK`);
+console.log(`storyline: ${chapters.length} chapters, ${itemCount} items OK`);
 
 // ---- content/profiles (sourced descriptions of single subjects)
 const pErrors: string[] = [];

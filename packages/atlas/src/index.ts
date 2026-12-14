@@ -85,7 +85,7 @@ export function loadAlgorithms(): AtlasAlgorithm[] {
 
 export const BASES = ["consensus", "hypothesis", "debated"] as const;
 
-/** One item in a chapter; see intelligence.yaml for the field reference. */
+/** One item in a chapter; see storyline.yaml for the field reference. */
 export interface ChapterItem {
   /** id of an event in nature.yaml or history.yaml. Exactly one of `event` and `algorithm` is set. */
   event?: string;
@@ -104,11 +104,11 @@ export interface Chapter {
   items: ChapterItem[];
 }
 
-export const intelligencePath = new URL("../content/intelligence.yaml", import.meta.url);
+export const storylinePath = new URL("../content/storyline.yaml", import.meta.url);
 
-/** Loads the chapters of the intelligence path, in reading order. */
-export function loadIntelligence(): Chapter[] {
-  return parse(readFileSync(intelligencePath, "utf8")) as Chapter[];
+/** Loads the chapters of the storyline, in reading order. */
+export function loadStoryline(): Chapter[] {
+  return parse(readFileSync(storylinePath, "utf8")) as Chapter[];
 }
 
 export const ASPECTS = [

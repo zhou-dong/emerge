@@ -11,9 +11,9 @@ pnpm --filter @emerge/atlas validate   # check ids, fields, dates and ordering
 pnpm --filter @emerge/atlas print      # human-readable list
 ```
 
-## Intelligence path
+## Storyline
 
-[`content/intelligence.yaml`](content/intelligence.yaml) is the main storyline: a short list of chapters, each one a step in how intelligence emerged. A chapter lists a few key events and algorithms by id, and gives each a one-line `contribution` saying why it matters. It only interprets and never repeats facts, so the foundations stay neutral. The field reference is at the top of that file.
+[`content/storyline.yaml`](content/storyline.yaml) is the main storyline: a short list of chapters, each one a step in how intelligence emerged. A chapter lists a few key events and algorithms by id, and gives each a one-line `contribution` saying why it matters. It only interprets and never repeats facts, so the foundations stay neutral. The field reference is at the top of that file.
 
 An item is included when the reason fits in one line and it:
 
