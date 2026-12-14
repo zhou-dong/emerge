@@ -1,6 +1,6 @@
 # @emerge/atlas
 
-A foundation layer of dated, sourced facts, in three neutral lists: physical events ([`nature.yaml`](content/nature.yaml): the cosmos, Earth, life, animals and early humans), human and machine events ([`history.yaml`](content/history.yaml): culture, science and AI) and [`algorithms.yaml`](content/algorithms.yaml). Curated timelines pick events out of it by `id`.
+A foundation layer of dated, sourced facts, in three neutral lists: physical events ([`nature.yaml`](content/foundations/nature.yaml): the cosmos, Earth, life, animals and early humans), human and machine events ([`history.yaml`](content/foundations/history.yaml): culture, science and AI) and [`algorithms.yaml`](content/foundations/algorithms.yaml). Curated timelines pick events out of it by `id`.
 
 First understand what happened in the natural world. Then see how intelligence emerged from it. Finally, see how humans recreate intelligence artificially.
 

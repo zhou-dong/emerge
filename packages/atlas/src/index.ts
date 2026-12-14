@@ -57,8 +57,8 @@ export function formatYear({ year, approximate, uncertain }: Year): string {
   return year < 0 ? `${tilde}${-year} BCE${q}` : `${tilde}${year} CE${q}`;
 }
 
-export const naturePath = new URL("../content/nature.yaml", import.meta.url);
-export const historyPath = new URL("../content/history.yaml", import.meta.url);
+export const naturePath = new URL("../content/foundations/nature.yaml", import.meta.url);
+export const historyPath = new URL("../content/foundations/history.yaml", import.meta.url);
 
 /** Loads nature.yaml then history.yaml: one list in chronological order by start. Index = position in it. */
 export function loadEvents(): AtlasEvent[] {
@@ -76,7 +76,7 @@ export interface AtlasAlgorithm {
   note?: string;
 }
 
-export const algorithmsPath = new URL("../content/algorithms.yaml", import.meta.url);
+export const algorithmsPath = new URL("../content/foundations/algorithms.yaml", import.meta.url);
 
 /** Loads algorithms in file order (chronological by year). */
 export function loadAlgorithms(): AtlasAlgorithm[] {
